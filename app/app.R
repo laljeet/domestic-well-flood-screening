@@ -84,8 +84,8 @@ fit_js <- "Shiny.addCustomMessageHandler('fit', function(b) { setTimeout(functio
 }, 150); });"
 
 ui <- page_navbar(
-  title = div("After the flood: domestic wells in and near flood zones", span(class = "place", "Kern, Kings and Tulare counties, California")),
-  window_title = "Domestic wells in and near flood zones", id = "tab", lang = "en",
+  title = div("Flood Exposure of Domestic Wells in the Southern San Joaquin Valley", span(class = "place", "Kern, Kings and Tulare counties, California")),
+  window_title = "Flood Exposure of Domestic Wells in the Southern San Joaquin Valley", id = "tab", lang = "en",
   theme = bs_theme(version = 5, primary = "#2b4a6f", base_font = font_collection("Times New Roman", "Times", "serif"), font_scale = 1.08), navbar_options = navbar_options(bg = "#2b4a6f", theme = "dark"),
   header = tags$head(tags$style(HTML(css)), tags$script(HTML(fit_js))),
 

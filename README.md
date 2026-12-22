@@ -1,4 +1,4 @@
-# Domestic wells in and near flood zones
+# Flood Exposure of Domestic Wells in the Southern San Joaquin Valley
 
 A flood screening of domestic wells and drinking water systems in Kern, Kings and Tulare counties, California, by
 Laljeet Sangha, University of California Agriculture and Natural Resources (UC ANR).
@@ -151,8 +151,8 @@ The code is under the [MIT License](LICENSE). The data keep the terms of the age
 and access dates are in `data-raw/provenance.csv`. The radar layers contain modified Copernicus Sentinel data (2016,
 2017, 2022, 2023).
 
-Cite as: Sangha, L. (2026). *After the flood: domestic wells in and near flood zones. A screening of Kern, Kings and
-Tulare counties.* University of California Agriculture and Natural Resources. https://github.com/laljeet/domestic-well-flood-screening
+Cite as: Sangha, L. (2026). *Flood Exposure of Domestic Wells in the Southern San Joaquin Valley: a screening
+of Kern, Kings and Tulare counties.* University of California Agriculture and Natural Resources. https://github.com/laljeet/domestic-well-flood-screening
 
 ## FIM forecast archive
 

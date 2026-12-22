@@ -12,9 +12,9 @@ execute:
 ---
 
 ```{=typst}
-#set document(title: "After the flood: domestic wells in and near flood zones", author: "Laljeet Sangha")
+#set document(title: "Flood Exposure of Domestic Wells in the Southern San Joaquin Valley", author: "Laljeet Sangha")
 #align(center)[
-  #text(size: 17pt, weight: "bold")[After the flood: domestic wells in and near flood zones] \
+  #text(size: 17pt, weight: "bold")[Flood Exposure of Domestic Wells in the Southern San Joaquin Valley] \
   #text(size: 12pt)[A screening of Kern, Kings and Tulare counties] \
   #text(size: 11pt)[Laljeet Sangha, University of California Agriculture and Natural Resources (UC ANR)]
 ]
