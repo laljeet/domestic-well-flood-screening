@@ -209,7 +209,8 @@ default:
   # Results app (scripts/25_app_data.R): hazard layers are simplified for drawing only; the tiers come from outputs/.
   app:
     simplify_m: 50
-    # Radar water is a background layer only; patches smaller than this are not drawn (about 6% of the area).
+    # Radar water is a background layer only; patches smaller than this are not drawn
+    # (about 6% of the area) and gaps smaller than this are filled (about 2 to 3%), so the layers load quickly online.
     min_patch_ha: 1
     max_bundle_mb: 15
 

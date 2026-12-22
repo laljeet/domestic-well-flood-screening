@@ -5,6 +5,18 @@ tier_ids <- c("1", "2", "known damage")
 
 # Tier colors, checked for color blindness and contrast on a street map; the brief's map uses the same ones.
 tier_palette <- function() c("1" = "#9e1428", "2" = "#e0a020", "known damage" = "#4a86c8", "not listed" = "#c9c7c0")
+# On the map each tier runs from light to dark by the share of the square in or near its flood zone, so the places to
+# start stand out. Shading only: tiers, shares and the order of the list are unchanged. Sections outside the zones
+# (known damage, not listed) have no such share and keep one color.
+tier_ramp <- list("1" = c("#f3aeb2", "#d6544f", "#7d0b1c"), "2" = c("#fff0a0", "#f0cf45", "#d4a800"))
+shade <- function(tier, share) {
+  out <- unname(tier_palette()[tier])
+  for (t in names(tier_ramp)) { k <- tier == t; out[k] <- colorRampPalette(tier_ramp[[t]], space = "Lab")(101)[round(100 * pmin(share[k], 1)) + 1] }
+  out
+}
+# Color key of a group: its ramp, or its one color.
+tier_key <- function(t) if (t %in% names(tier_ramp)) sprintf("linear-gradient(to right,%s)", paste(tier_ramp[[t]], collapse = ",")) else tier_palette()[[t]]
+key_badge <- function(text, t) sprintf('<span class="badge-key"><i class="ramp" style="background:%s"></i>%s</span>', tier_key(t), esc(text))
 bin_palette <- function() c("High" = "#4a2a86", "Medium" = "#8a63c4", "Low" = "#c0a6e0", "Not exposed" = "#dddbd5")
 
 # Plain names: high-risk is the 1% annual chance zone (FEMA or DWR), moderate-risk is FEMA's 0.2% zone outside it.
@@ -30,6 +42,9 @@ badge <- function(text, fill) sprintf('<span class="badge-key"><i style="backgro
 rows <- function(x) paste0("<dl>", paste0("<dt>", esc(names(x)), "</dt><dd>", esc(unlist(x)), "</dd>", collapse = ""), "</dl>")
 at_dist <- function(row, v, d) row[[sprintf("%s_%dm", v, d)]]
 
+# Middle of a section as coordinates and a Google Maps link.
+maps_link <- function(lat, lon, text) sprintf('<a href="https://www.google.com/maps/search/?api=1&amp;query=%.5f,%.5f" target="_blank" rel="noopener">%s</a>', lat, lon, text)
+
 # Card for one domestic-well section at distance d (50, 100 or 250).
 section_card <- function(row, d) {
   t <- at_dist(row, "tier", d)
@@ -44,7 +59,8 @@ section_card <- function(row, d) {
   x[["State water-quality risk rating"]] <- risk_text(row$combined_risk)
   x[["Tier at 50 / 100 / 250 m"]] <- paste(vapply(ds, function(k) sub("^Tier ", "", tier_name(at_dist(row, "tier", k))), ""), collapse = " / ")
   paste0("<h3>Section near ", esc(row$nearest_place), "</h3><p class='sub'>", esc(row$county), " County, section ", esc(row$section_id), "</p>",
-         "<p class='lead'>", badge(tier_name(t), tier_palette()[[t]]), " ", esc(tier_what[[t]]), "</p>", rows(x),
+         "<p class='lead'>", badge(tier_name(t), shade(t, at_dist(row, "share", d))), " ", esc(tier_what[[t]]), "</p>",
+         sprintf("<p>Middle of the square:<br><strong>%.5f, %.5f</strong><br>%s</p>", row$latitude, row$longitude, maps_link(row$latitude, row$longitude, "Open in Google Maps")), rows(x),
          "<p class='note'>One square mile of land. Wells are mapped to the section, so these results describe the section as a whole.</p>")
 }
 
@@ -93,7 +109,8 @@ testing_list <- function(sections, d) {
   x <- as.data.frame(sections)
   x <- data.frame(tier = at_dist(x, "tier", d), nearest_place = x$nearest_place, county = x$county, section_id = x$section_id,
                   share = at_dist(x, "share", d), dac = x$dac, domestic_wells = x$domestic_wells, year_median = x$year_median,
-                  combined_risk = x$combined_risk, flood_zone = x$flood_zone, flood_damage_2023 = x$flood_damage_2023)
+                  combined_risk = x$combined_risk, flood_zone = x$flood_zone, flood_damage_2023 = x$flood_damage_2023,
+                  latitude = x$latitude, longitude = x$longitude)
   x$damage <- x$flood_damage_2023 == "damage found"
   x <- x[x$tier != "not listed", ]
   x <- x[order(match(x$tier, tier_ids), -x$share, x$year_median, x$section_id), ]
@@ -143,24 +160,24 @@ start_page <- function(sections, meta, actions) {
   n <- function(v) format(v, big.mark = ",")
   in30 <- function(p) round(1 / (1 - (1 - p)^30))   # one chance in ... of at least one flood in 30 years
   link <- function(text, url) h$a(text, href = url, target = "_blank", rel = "noopener", .noWS = "outside")
-  row <- function(id, name, todo, text) h$tr(h$td(class = "name", htmltools::HTML(badge(name, tier_palette()[[id]]))), h$td(todo), h$td(text),
+  row <- function(id, name, todo, text) h$tr(h$td(class = "name", htmltools::HTML(key_badge(name, id))), h$td(todo), h$td(text),
                                              h$td(class = "text-end", n(sum(t == id))), h$td(class = "text-end", n(sum(x$domestic_wells[t == id]))))
   htmltools::div(class = "start",
     h$h1("Which private wells should be tested first after a flood?"),
-    h$p(class = "lead", "Floodwater can carry germs into a drinking water well. Private wells, also called domestic wells, supply thousands of homes in Kern, Kings and Tulare counties, and each owner is responsible for testing. This map shows where to start."),
+    h$p(class = "lead", "Floodwater can carry harmful bacteria into a drinking water well. Private wells, also called domestic wells, supply thousands of homes in Kern, Kings and Tulare counties, and each owner is responsible for testing. This map shows where to start."),
     h$ul(
       h$li(sprintf("The state counts %s private wells in the three counties.", n(sum(x$domestic_wells)))),
       h$li(sprintf("About %s of them, nearly 1 in 4, are likely in or near a high-risk flood zone.", n(round(f$wells_near_high, -2)))),
-      h$li(sprintf("Testing can start in %s map squares, each about one square mile.", n(sum(t == "1"))))),
+      h$li("Start with the darkest red squares on the map, where nearly all of the land is in or near a high-risk zone. Each square is about one square mile.")),
     actions,
 
     h$h2("What the colors mean"),
-    h$p("After a flood, start with tier 1 and work down."),
+    h$p("After a flood, start with tier 1 and work down. Within a tier, start with the darkest squares: more of their land is in or near the flood zone, so a well there is more likely to be too."),
     h$div(class = "table-responsive", h$table(class = "table tier-table", h$thead(h$tr(h$th("Group"), h$th("What to do"), h$th("What it means"), h$th(class = "text-end", "Squares"), h$th(class = "text-end", "Wells"))), h$tbody(
       row("1", "Tier 1", "Test first", "In or near a high-risk flood zone. Land in that zone has at least a 1 in 100 chance of flooding every year."),
-      row("2", "Tier 2", "Test next", "In or near a moderate-risk flood zone. The yearly chance there is lower, from 1 in 500 up to 1 in 100."),
-      row("known damage", "Known damage", "Test next", "Outside the mapped flood zones, but state inspectors found flood damage here after the 2023 flood."),
-      row("not listed", "Not on the list", "Test if flooded", "Outside the mapped flood zones. Test a well here if floodwater reached it.")))),
+      row("2", "Tier 2", "Second", "In or near a moderate-risk flood zone. The yearly chance there is lower, from 1 in 500 up to 1 in 100."),
+      row("known damage", "Known damage", "Third", "Outside the mapped flood zones, but state inspectors found flood damage here after the 2023 flood."),
+      row("not listed", "Not on the list", "Only if flooded", "Outside the mapped flood zones. Test a well here if floodwater reached it.")))),
     h$p(class = "count", sprintf("A square joins a tier when at least %s of it is in or near the zone. Tier 1 squares therefore hold more wells than the %s likely to be in or near the zone itself.",
                                  pct(meta$area_min_share), n(round(f$wells_near_high, -2)))),
 
@@ -173,7 +190,7 @@ start_page <- function(sections, meta, actions) {
 
     h$h2("How to read the map"),
     h$dl(
-      h$dt("Square"), h$dd("About one square mile of land, called a section. Public records give a well's square but not its exact spot, so the color describes the whole square."),
+      h$dt("Square"), h$dd("About one square mile of land, called a section. Public records give a well's square but not its exact spot, so the color describes the whole square. Click a square for its coordinates and a Google Maps link."),
       h$dt("Near"), h$dd(sprintf("Within %s meters (%s feet) of a flood zone, about the length of a football field. The map can also use %s or %s meters.", near, feet(near), min(meta$distances), max(meta$distances))),
       h$dt("Share near the zone"), h$dd("The chance that a well in the square is in or near the flood zone. The list is ordered by this share, so a small community counts as much as a large one."),
       h$dt("Disadvantaged community"), h$dd("A community or area with a median household income below 80% of the state's, as listed by DWR.")),
@@ -234,6 +251,7 @@ screening_methodology <- function(sections, systems, meta, has_brief) {
     tiers,
     h$p("Within a tier, sections and communities are ordered by the share of their wells in or near the zone, so every household counts equally whatever the size of its community. ",
         sprintf("With wells equally likely anywhere in a section, that share is the fraction of the section in or within %s m of the zone. ", near),
+        "The map shades each tier by this share, from light to dark. Known-damage sections lie outside the zones and have one color. ",
         "The number of wells, disadvantaged-community status (DWR, 2023) and the 2023 inspection result are listed beside the order for planning test kits and outreach."),
 
     h$h2("Distance to the zone"),
@@ -253,7 +271,7 @@ screening_methodology <- function(sections, systems, meta, has_brief) {
     h$h2("Background layers"),
     h$p("The map can also show surface water mapped from Sentinel-1 radar images in early 2017 and early 2023, each compared with the dry season before it. ",
         "Buildings, trees and short floods hide water from this method, and routine winter water can look like flood water. ",
-        "The layers serve as background to the flood zones, and they trace broad, open water well, such as the refilled Tulare Lake bed in 2023."),
+        "The layers serve as background to the flood zones, and they trace broad, open water well, such as the refilled Tulare Lake bed in 2023. Patches and gaps under one hectare (2.5 acres) are smoothed out of the drawing."),
 
     h$h2("Water system priority"),
     h$p(sprintf("Water systems have an operator responsible for monitoring their water, so the %s systems are ranked on a separate list. ", n(nrow(systems))),

@@ -87,6 +87,11 @@ stopifnot(has(lp, "Tier 1", "Tier 2", "Known damage", "Not on the list", "1% zon
               "About 1 in 4 or more", "About 1 in 17 up to 1 in 4", paste("About", big(round(all$near_high, -2)), "of them, nearly 1 in 4"), "Did floodwater reach your well?"),
           round(100 * (1 - 0.99^30)) == 26, round(100 * (1 - 0.998^30)) == 6, identical(unname(feet(c(50, 100, 250))), c(165, 330, 820)))
 for (k in c("1", "2", "known damage")) stopifnot(has(lp, big(sum(ws$tier == k)), big(sum(ws$domestic_wells[ws$tier == k]))))
+# Shading: darker with the share in tiers 1 and 2, one color elsewhere, a valid color for every section at every distance.
+light <- function(hex) colSums(col2rgb(hex) * c(0.299, 0.587, 0.114))
+for (k in names(tier_ramp)) stopifnot(all(diff(light(shade(rep(k, 11), seq(0, 1, 0.1)))) < 0))
+stopifnot(length(unique(shade(rep("known damage", 3), c(0, 0.02, 0.04)))) == 1, identical(shade("not listed", 0), unname(tier_palette()["not listed"])))
+for (d in app$meta$distances) stopifnot(all(grepl("^#[0-9A-Fa-f]{6}$", shade(s[[paste0("tier_", d, "m")]], s[[paste0("share_", d, "m")]]))))
 stopifnot(!anyNA(zone_text(s$flood_zone)), setequal(names(tier_label), names(tier_palette())))
 
 # The method tab gives the figures of outputs/ground_check.csv and links the brief only when it is there.
@@ -112,3 +117,10 @@ cat("App helper tests passed\n")
 stopifnot(all(c("observed_2023", "observed_2017") %in% names(app$layers)), !any(grepl("observed|water_seen|radar", c(names(s), names(app$systems), names(app$communities)))),
           sum(gregexpr("Background: radar water", page)[[1]] > 0) == 2)
 cat("Radar background checks passed\n")
+
+# Location: every square gives its middle as coordinates and a Google Maps link, on the card and in the list.
+r <- s[s$section_id == "TulareM24S24E09", ]
+stopifnot(!anyNA(s$latitude), all(s$latitude > 34.7 & s$latitude < 36.8), all(s$longitude > -120.4 & s$longitude < -117.5),
+          has(section_card(r, 100), sprintf("%.5f, %.5f", r$latitude, r$longitude), sprintf("query=%.5f,%.5f", r$latitude, r$longitude)),
+          identical(testing_list(s, 100)$latitude, s$latitude[match(ws$section_id, s$section_id)]), !grepl("germ", lp, ignore.case = TRUE))
+cat("Location checks passed\n")

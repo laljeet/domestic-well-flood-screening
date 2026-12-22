@@ -39,6 +39,9 @@ layer_names <- list(
   swatch("Sections with flood damage found in 2023", "transparent", "#d81b9a"),
   swatch("Water systems, by priority", "#8a63c4"))
 
+tier_switches <- lapply(seq_along(tier_palette()), function(i) { t <- names(tier_palette())[i]
+  span(class = "tier-switch", tags$i(class = "swatch ramp", style = paste0("background:", tier_key(t))), span(class = "what", unname(tier_label[t])), textOutput(paste0("n_tier_", i), inline = TRUE)) })
+
 distance_input <- function(id) radioButtons(id, "Count as near a flood zone", selected = meta$near_m,
                                             choices = setNames(meta$distances, sprintf("Within %s m (%s ft)", meta$distances, feet(meta$distances))))
 tier_choices <- setNames(tier_ids, tier_label[tier_ids])
@@ -48,11 +51,11 @@ css <- "
 .leaflet-container,.irs{font-family:'Times New Roman',Times,serif!important}
 .key{display:inline-flex;align-items:flex-start;font-size:.9rem;line-height:1.3}
 .swatch{flex:none;width:14px;height:14px;margin:2px 7px 0 0;border-radius:2px}
-#layers .checkbox label{display:flex} #layers .checkbox input{flex:none;margin-right:7px}
+#layers .checkbox label,#tiers .checkbox label{display:flex} #layers .checkbox input,#tiers .checkbox input{flex:none;margin-right:7px}
+#tiers .checkbox label>span{flex:1} .tier-switch{display:flex;align-items:flex-start;gap:8px;font-size:.9rem;line-height:1.3} .tier-switch .what{flex:1} .tier-switch .shiny-text-output{color:#5f5d57;font-variant-numeric:tabular-nums}
+.tier-switch .ramp{margin:2px 0 0} .swatch.ramp,.badge-key i.ramp{width:34px}
 .badge-key{display:inline-flex;align-items:center;font-weight:600;white-space:nowrap}
 .badge-key i{width:14px;height:14px;margin-right:6px;border-radius:2px;border:1.5px solid #3a3936}
-.legend-row{display:flex;justify-content:space-between;gap:8px;font-size:.88rem;padding:2px 0}
-.legend-row .n{color:#5f5d57;font-variant-numeric:tabular-nums}
 #card h3{font-size:1.15rem;margin:0 0 2px} #card .sub{color:#5f5d57;font-size:.88rem;margin-bottom:10px}
 #card .lead{font-size:1rem;margin-bottom:10px} #card .note,.hint{color:#5f5d57;font-size:.84rem}
 #card dl{margin:0 0 10px} #card dt{font-weight:400;color:#5f5d57;font-size:.84rem;margin-top:7px} #card dd{margin:0;font-weight:600}
@@ -95,7 +98,8 @@ ui <- page_navbar(
       width = 300, title = NULL,
       selectizeInput("place", "Find a community", choices = c("Type a name" = "", places)),
       distance_input("dist_map"),
-      div(tags$label(class = "form-label", "Test after a flood (number of squares)"), uiOutput("legend"), actionLink("go_start", "What do these mean?", class = "hint")),
+      div(checkboxGroupInput("tiers", "Test after a flood (number of squares)", choiceNames = tier_switches, choiceValues = names(tier_palette()), selected = names(tier_palette())),
+          p(class = "hint", "Darker: more of the square is in or near the flood zone.", actionLink("go_start", "What do these mean?"))),
       checkboxGroupInput("layers", "Add to the map", choiceNames = layer_names, choiceValues = c(names(layer_style), "systems")),
       conditionalPanel("input.layers && input.layers.indexOf('systems') >= 0", div(class = "sys-key", unname(Map(swatch, names(bin_palette()), bin_palette(), "#2c1a52")))),
       p(class = "hint", "Flood zones set the tiers. Radar water is surface water mapped by satellite, shown for background. State inspections after the 2023 flood covered parts of Tulare County.")),
@@ -152,11 +156,14 @@ server <- function(input, output, session) {
   go_to <- reactiveVal(NULL)
 
   draw_sections <- function(map, d) {
-    t <- sections[[sprintf("tier_%dm", d)]]
-    off <- t == "not listed"
-    addPolygons(map, data = sections, layerId = ~section_id, group = "sections", fillColor = unname(tier_palette()[t]),
-                fillOpacity = ifelse(off, 0.25, 0.62), color = "#ffffff", weight = 0.5,
-                opacity = ifelse(off, 0.4, 0.9), label = paste0(tier_label[t], ", near ", sections$nearest_place))
+    tier <- sections[[sprintf("tier_%dm", d)]]; share <- sections[[sprintf("share_%dm", d)]]
+    for (t in names(tier_palette())) {   # one map group per tier, so each can be switched on and off
+      k <- tier == t; off <- t == "not listed"
+      map <- addPolygons(map, data = sections[k, ], layerId = ~section_id, group = paste0("tier_", t), fillColor = shade(tier[k], share[k]),
+                         fillOpacity = if (off) 0.25 else 0.78, color = "#ffffff", weight = 0.5, opacity = if (off) 0.4 else 0.9,
+                         label = paste0(tier_name(t), if (t %in% names(tier_ramp)) paste0(", ", pct(share[k]), " of the square in or near the zone"), ", near ", sections$nearest_place[k]))
+    }
+    map
   }
   draw_systems <- function(map) {
     pal <- bin_palette()
@@ -202,10 +209,15 @@ server <- function(input, output, session) {
     shown(now)
   }, ignoreNULL = FALSE, ignoreInit = TRUE)
 
-  output$legend <- renderUI({
-    n <- table(factor(sections[[sprintf("tier_%dm", dist())]], names(tier_palette())))
-    tagList(Map(function(w, col, k) div(class = "legend-row", swatch(w, col), span(class = "n", fmt(k))), tier_label[names(tier_palette())], tier_palette(), as.vector(n)))
-  })
+  # Tier switches: all on at the start. Counts follow the distance.
+  lapply(seq_along(tier_palette()), function(i) output[[paste0("n_tier_", i)]] <- renderText(fmt(sum(sections[[sprintf("tier_%dm", dist())]] == names(tier_palette())[i]))))
+  observeEvent(list(input$tiers, map_ready()), {
+    req(map_ready())
+    on <- names(tier_palette()) %in% input$tiers; g <- paste0("tier_", names(tier_palette()))
+    if (any(!on)) hideGroup(map, g[!on])
+    if (any(on)) showGroup(map, g[on])
+    if ("systems" %in% input$layers) draw_systems(map)   # squares switched back on would cover them
+  }, ignoreNULL = FALSE, ignoreInit = TRUE)
 
   # A click clears the community search, so the same community can be picked again.
   click <- function(id) {
@@ -222,7 +234,7 @@ server <- function(input, output, session) {
                                  place = sections[sections$nearest_place == s$id, ])
   output$card <- renderUI({
     s <- sel()
-    if (is.null(s)) return(tagList(tags$h3("Click a square on the map"), p("Each square is about one square mile with private wells. Start testing in the red squares, which are in or near a high-risk flood zone, then move to yellow and blue."),
+    if (is.null(s)) return(tagList(tags$h3("Click a square on the map"), p("Each square is about one square mile with private wells. Start with the darkest red, where nearly all of the land is in or near a high-risk flood zone. Then move to the lighter reds, yellow and blue."),
                                    p("Or search for a community by name in the side panel, which also has the color key and map layers (on a phone, open it with the arrow at the top left). The Start here tab explains the tiers and flood zones.")))
     HTML(switch(s$type, section = section_card(selected(s), dist()), system = system_card(selected(s)),
                 place = community_card(communities, sections, s$id, dist())))
@@ -257,11 +269,12 @@ server <- function(input, output, session) {
   output$list <- DT::renderDT({
     x <- listed()
     x$tier <- tier_name(x$tier); x$share <- round(100 * x$share); x$damage <- NULL
-    if (!is.null(x$combined_risk)) { x$combined_risk <- risk_text(x$combined_risk); x$flood_damage_2023 <- damage_text(x$flood_damage_2023); x$flood_zone <- zone_text(x$flood_zone) }
+    if (!is.null(x$combined_risk)) { x$combined_risk <- risk_text(x$combined_risk); x$flood_damage_2023 <- damage_text(x$flood_damage_2023); x$flood_zone <- zone_text(x$flood_zone)
+      x$latitude <- maps_link(x$latitude, x$longitude, "Google Maps"); x$longitude <- NULL }
     head <- if (input$unit == "sections") c("Tier", "Nearest community", "County", "Section", "Share near zone (%)", "Disadvantaged area", "Domestic wells",
-                                            "Median year completed", "State water-quality risk", "Flood zone (at 100 m)", "2023 inspections") else
+                                            "Median year completed", "State water-quality risk", "Flood zone (at 100 m)", "2023 inspections", "Location") else
       c("Tier", "Rank in tier", "Community", "County", "Share near zone (%)", "Disadvantaged community", "Sections", "Sections in disadvantaged areas", "Sections with 2023 damage", "Domestic wells")
-    DT::datatable(x, rownames = FALSE, colnames = head, selection = "single", class = "compact stripe hover",
+    DT::datatable(x, rownames = FALSE, colnames = head, escape = which(names(x) != "latitude"), selection = "single", class = "compact stripe hover",
                   options = list(pageLength = 25, dom = "ftip", scrollX = TRUE, language = empty_text(input$unit)))
   })
   output$dl_list <- downloadHandler(
@@ -275,6 +288,7 @@ server <- function(input, output, session) {
     i <- input$list_rows_selected
     if (!length(i)) return(showNotification("Select a row in the table first."))
     x <- listed()[i, ]
+    updateCheckboxGroupInput(session, "tiers", selected = union(input$tiers, x$tier))
     s <- if (input$unit == "sections") list(type = "section", id = x$section_id) else list(type = "place", id = x$nearest_place)
     sel(s); go_to(unname(as.numeric(st_bbox(selected(s))))); nav_select("tab", "Map")
   })

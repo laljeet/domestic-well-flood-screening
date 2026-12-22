@@ -12,7 +12,7 @@ near those zones and orders them by the share of their wells near the zone, neve
 - **Brief, three pages:** [report/extension_brief.pdf](report/extension_brief.pdf)
 - **Testing list:** [outputs/well_testing_sections.csv](outputs/well_testing_sections.csv), one row per section;
   [outputs/well_testing_summary.csv](outputs/well_testing_summary.csv), counts by county
-- **App:** a map, the list with filters and downloads, and the method; see [Results app](#results-app)
+- **App:** <https://lsanghaucanr.shinyapps.io/domestic-well-flood-screening/>, with a map, the list with filters and downloads, and the method
 - **Technical report:** `report/flood_exposure_report.html` (download it and open it in a browser)
 
 The app, its tests, the brief and the report run from a fresh clone. Rebuilding every table from the sources takes the
@@ -79,10 +79,10 @@ From the project root, in order:
 | `scripts/24_testing_distance_sensitivity.R` | Testing list check | Sensitivity of the testing list to the distance rule: rebuilds the tiers with the flood zones taken within each of testing$sensitivity_m (50 and 250 m) instead of 100 m, after checking that the same code reproduces the list at 100 m. Writes outputs/well_testing_sensitivity.csv. Needs the testing list. |
 | `report/flood_exposure_report.qmd` | 8.1 | The report: methods, figures and tables read from outputs/ and config.yml only; render with `quarto render report/flood_exposure_report.qmd` (report/flood_exposure_report.html). |
 | `report/extension_brief.qmd` | Brief | Extension brief on which domestic wells to test after a flood, read from outputs/ and config.yml; render with `quarto render report/extension_brief.qmd` (report/extension_brief.pdf, Typst). |
-| `scripts/25_app_data.R` | App | Data for the results app: tiers and shares at 50, 100 and 250 m, water systems and simplified map layers in one file (app/data/app_data.rds, 3 MB), all read from outputs/, data/ and data-raw/, plus a copy of the brief for its download link. Checked by `Rscript tests/test_app_helpers.R`. |
+| `scripts/25_app_data.R` | App | Data for the results app: tiers and shares at 50, 100 and 250 m, water systems and simplified map layers in one file (app/data/app_data.rds, 2 MB), all read from outputs/, data/ and data-raw/, plus a copy of the brief for its download link. Checked by `Rscript tests/test_app_helpers.R`. |
 | `scripts/26_guide_check.R` | Guide check | The checks that took radar water out of the testing list. Scores the 2017 water, the flood maps and the earlier radar-based tiers against 2023 and against winters not used to build the tiers (2016, 2018, 2019; Earth Engine helper scripts/26_guide_check_gee.py), and compares 2023 with each section's ordinary winters (outputs/guide_check.csv, outputs/tier_check.csv, outputs/flood_vs_usual.csv, with a placebo in outputs/flood_vs_usual_placebo.csv). Finding: the check winters look as wet as 2023, so "extra water" is mostly routine, and counting only water above the ordinary winters does not single out 2023 either. |
 | `scripts/27_ground_check.R` | Ground check | Scores the flood maps, the radar water and the testing list against CAL FIRE's inspections of 2,162 structures after the 2023 Tulare County flood (outputs/ground_check.csv, outputs/maps/ground_check.png). Used as a modest check on the list (tiers 1 and 2 hold 82% of the Tulare sections with damage, against 67% of all Tulare sections) and as the reason the radar water set no tier: this method saw water within 100 m of 4% of flood-damaged structures. |
-| `app/app.R` | App | The results app (Shiny): a Start here page that explains the tiers and flood zones in plain words, map with click cards, testing list, water systems and method. The 2017 and 2023 radar water are optional background layers and play no part in the tiers or ranks. Display helpers in app/R/helpers.R. |
+| `app/app.R` | App | The results app (Shiny): a Start here page that explains the tiers and flood zones in plain words, map shaded by the share of each section in or near its flood zone, with tier switches and click cards (coordinates and a Google Maps link), testing list, water systems and method. The 2017 and 2023 radar water are optional background layers and play no part in the tiers or ranks. Display helpers in app/R/helpers.R. |
 | `scripts/fim_snapshot.R` | 6.1 | Archived NWS inundation forecasts for the study area (data-raw/fim_archive/). Dropped Dec 16, 2026; kept as the record of the saved snapshots. |
 
 ```bash
@@ -125,7 +125,7 @@ quarto render report/project1_note.qmd
 
 ## Results app
 
-Run it on this computer from the project root:
+The app is live at <https://lsanghaucanr.shinyapps.io/domestic-well-flood-screening/>. To run it on your own computer, from the project root:
 
 ```bash
 Rscript -e 'shiny::runApp("app", launch.browser = TRUE)'
@@ -136,9 +136,11 @@ shinyapps.io; do not save them in the project), then deploy. Deploying makes the
 `scripts/25_app_data.R` and deploy again after any change to the results.
 
 ```r
-renv::install("rsconnect")
+# rsconnect goes in its own library: installing it here would update packages that renv.lock pins.
+lib <- path.expand("~/.local/share/R-publish"); dir.create(lib, recursive = TRUE, showWarnings = FALSE)
+install.packages("rsconnect", lib = lib); .libPaths(c(lib, .libPaths()))
 rsconnect::setAccountInfo(name = "...", token = "...", secret = "...")
-rsconnect::deployApp("app", appName = "flooded-wells")
+rsconnect::deployApp("app", appName = "domestic-well-flood-screening")
 ```
 
 ## License and citation

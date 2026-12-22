@@ -2,7 +2,7 @@
 # one small file, app/data/app_data.rds, in EPSG:4326. Nothing is re-analysed: tiers, shares and priority ranks are the
 # values in outputs/; communities are the tier-by-nearest-community groups of the extension brief, ordered by the share
 # of their wells near the flood zone. Flood zones and radar water are simplified (app$simplify_m) for drawing;
-# radar water is a background layer, without patches under app$min_patch_ha. Also copies the extension brief to app/www/ for the download link.
+# radar water is a background layer, drawn without patches or gaps under app$min_patch_ha. Also copies the extension brief to app/www/ for the download link.
 source("R/spatial.R")
 
 cfg <- config::get()
@@ -72,6 +72,10 @@ for (d in dists) {
   s[[sprintf("rank_place_%dm", d)]] <- x$rank[match(s$nearest_place, x$nearest_place)]
 }
 communities$share <- round(communities$share, 3)
+# Middle of each section, for coordinates and a map link; a point inside it where the shape is irregular.
+mid <- st_centroid(st_geometry(sec)); bad <- as.numeric(st_distance(mid, sec, by_element = TRUE)) > 0
+mid[bad] <- st_point_on_surface(st_geometry(sec)[bad])
+xy <- st_coordinates(st_transform(mid, 4326)); s$latitude <- round(xy[, 2], 5); s$longitude <- round(xy[, 1], 5)
 sections <- display(st_sf(s, geometry = st_simplify(st_geometry(sec), preserveTopology = TRUE, dTolerance = 5)))
 
 # Water systems: the priority table with its geometry (service area, or points for systems without one).
@@ -91,10 +95,12 @@ systems <- display(st_sf(ps[c("pwsid", "name", "system_type", "county", "populat
 # 2023 flood damage (sections, not single structures). Radar water is background: it plays no part in tiers or ranks.
 counties <- st_read("data/study_area.gpkg", "counties", quiet = TRUE)
 hz <- st_read("data/hazards.gpkg", "hazard_set", quiet = TRUE)
+ring_m2 <- function(r) abs(sum(r[-1, 1] * r[-nrow(r), 2] - r[-nrow(r), 1] * r[-1, 2])) / 2
 simple <- function(g, min_ha = 0) {
   if (any(st_geometry_type(g) == "GEOMETRYCOLLECTION")) g <- st_collection_extract(g, "POLYGON")
   p <- st_cast(st_cast(g, "MULTIPOLYGON"), "POLYGON")
   p <- p[lengths(st_intersects(p, st_union(st_geometry(counties)))) > 0 & as.numeric(st_area(p)) >= min_ha * 1e4]
+  if (min_ha > 0) p <- st_sfc(lapply(p, function(x) st_polygon(unclass(x)[c(TRUE, vapply(unclass(x)[-1], ring_m2, 0) >= min_ha * 1e4)])), crs = st_crs(p))
   display(st_sf(geometry = st_combine(st_simplify(p, preserveTopology = TRUE, dTolerance = cfg$app$simplify_m))))
 }
 hz_id <- c(fema_1pct = "fema_1pct", dwr_awareness = "dwr_awareness_100yr", fema_0.2pct = "fema_0.2pct",
@@ -126,6 +132,8 @@ meta <- list(built = Sys.Date(), figures = figures, near_m = near, distances = d
 # Checks: complete, identical to outputs/, valid geometry, small enough for shinyapps.io.
 at <- match(sn$section_id, sections$section_id)
 stopifnot(nrow(sections) == 2909, nrow(sections) == nrow(sn), !anyNA(at), nrow(systems) == nrow(ps))
+back <- st_transform(st_as_sf(st_drop_geometry(sections)[c("longitude", "latitude")], coords = 1:2, crs = 4326), st_crs(sec))
+stopifnot(all(as.numeric(st_distance(back, sec, by_element = TRUE)) < 2))   # every point lies in its own section
 for (d in dists) stopifnot(identical(sections[[sprintf("tier_%dm", d)]][at], sn[[sprintf("tier_%dm", d)]]),
                            identical(sections[[sprintf("share_%dm", d)]][at], sn[[sprintf("share_%dm", d)]]))
 stopifnot(all(st_is_valid(sections)), all(st_is_valid(systems)), all(vapply(layers, function(x) all(st_is_valid(x)), TRUE)),
