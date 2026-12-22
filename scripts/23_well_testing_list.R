@@ -88,10 +88,11 @@ stopifnot(!anyDuplicated(out$section_id), all(d$section_id[d$flood_damage_2023 =
           all(out$share_of_wells_near_zone[out$tier != "known damage"] >= min_share - 5e-4), all(out$share_of_wells_near_zone <= 1),
           sum(areas$sections) == nrow(out))
 
-# Map: sections by tier; sections with recorded 2023 damage outlined; labels are the tier-1 places with the highest shares, leaving out
+# Map: sections by tier, shaded by share exactly as in the app (colors from app/R/helpers.R); sections with recorded 2023 damage outlined; labels are the tier-1 places with the highest shares, leaving out
 # places outside the counties and labels that would overlap one already drawn.
 ink <- "#0b0b0b"; ink2 <- "#52514e"
-col <- c("1" = "#9e1428", "2" = "#e0a020", "known damage" = "#4a86c8")
+look <- new.env(); sys.source("app/R/helpers.R", look)
+fill <- look$shade(out$tier, out$share_of_wells_near_zone)
 lab <- c("1" = "Tier 1: high-risk flood zone", "2" = "Tier 2: moderate-risk flood zone", "known damage" = "Known damage in 2023, outside the zones")
 g <- st_geometry(sec)[match(out$section_id, sec$section_id)]; dmg <- out$flood_damage_2023 == "damage found"
 # Whole communities, as in the brief and the app: a place's tier-1 sections in every county together.
@@ -100,7 +101,7 @@ top <- head(top[order(-top$near / top$domestic_wells, top$nearest_place), ], cfg
 png("outputs/maps/well_testing.png", width = 9, height = 8, units = "in", res = 150)
 par(mar = c(1, 1, 3, 1))
 plot(st_geometry(counties), col = "#f4f3ef", border = ink2, lwd = 1)
-for (t in names(col)) plot(g[out$tier == t], col = col[t], border = NA, add = TRUE)
+plot(g, col = fill, border = NA, add = TRUE)
 plot(g[dmg], col = NA, border = ink, lwd = 0.9, add = TRUE)
 plot(st_geometry(counties), col = NA, border = ink2, lwd = 1, add = TRUE)
 xy <- st_coordinates(st_point_on_surface(st_geometry(places[match(top$nearest_place, places$NAME), ])))
@@ -111,9 +112,15 @@ points(xy[drawn, , drop = FALSE], pch = 21, bg = "white", col = ink, cex = 0.8)
 lx <- xy[drawn, 1] + 0.5 * strwidth("M", cex = 0.7)
 rect(lx, xy[drawn, 2] - h / 2, lx + w[drawn] - strwidth("M", cex = 0.7), xy[drawn, 2] + h / 2, col = "#ffffffcc", border = NA)
 text(xy[drawn, , drop = FALSE], labels = top$nearest_place[drawn], pos = 4, cex = 0.7, col = ink)
-legend("topright", bg = "white", box.col = "#9a9893", cex = 0.85, text.col = ink, pch = c(15, 15, 15, 0), pt.cex = 1.8, col = c(col, ink),
-       legend = c(sprintf("%s (%s sections)", lab, format(as.vector(table(factor(out$tier, names(col)))), big.mark = ",", trim = TRUE)),
-                  sprintf("Flood damage found by inspectors, 2023 (%d)", sum(dmg))))
+# Color key: a light-to-dark bar for tiers 1 and 2, one color for known damage, an outline for 2023 damage.
+n_tier <- format(as.vector(table(factor(out$tier, tiers))), big.mark = ",", trim = TRUE)
+k <- legend("topright", bg = "white", box.col = "#9a9893", cex = 0.85, text.col = ink, pch = NA, x.intersp = 2.6,
+            legend = c(sprintf("%s (%s sections)", lab, n_tier), sprintf("Flood damage found by inspectors, 2023 (%d)", sum(dmg)), "Darker: more of the section is in or near the zone"))
+x0 <- k$rect$left + 0.6 * strwidth("M", cex = 0.85); x1 <- k$text$x[1] - 0.5 * strwidth("M", cex = 0.85); dy <- 0.42 * strheight("M", cex = 0.85) * 1.6
+for (t in names(look$tier_ramp)) { y <- k$text$y[match(t, tiers)]
+  rasterImage(as.raster(matrix(look$shade(rep(t, 101), 0:100 / 100), nrow = 1)), x0, y - dy, x1, y + dy) }
+rect(x0, k$text$y[3] - dy, x1, k$text$y[3] + dy, col = look$tier_palette()[["known damage"]], border = NA)
+rect(x0, k$text$y[4] - dy, x1, k$text$y[4] + dy, col = NA, border = ink, lwd = 1.2)
 title("Domestic well sections to test after a flood, by tier", adj = 0, cex.main = 1.05, col.main = ink)
 mtext("Labels: tier-1 places with the highest share of wells near the zone. Inspections cover parts of Tulare County.",
       side = 3, adj = 0, line = 0.3, cex = 0.8, col = ink2)

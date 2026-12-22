@@ -83,7 +83,7 @@ kable(data.frame(Group = c("Tier 1", "Tier 2", "Known damage"), Meaning = unname
 
 A section joins a tier when at least `r 100 * cfg$exposure$area_min_share`% of its area is in or near the zone. A tier therefore holds more wells than the zone itself. The last group keeps places with a recent flood on the list even where the maps show no zone.
 
-![Domestic-well sections by tier. Labels mark the tier 1 communities with the highest share of wells near the zone. Black outlines mark sections where inspectors found flood damage in 2023.](figures/well_testing.png){width=85%}
+![Domestic-well sections by tier. Darker sections have more of their area in or near the flood zone, so testing starts there. Labels mark the tier 1 communities with the highest share of wells near the zone. Black outlines mark sections where inspectors found flood damage in 2023.](figures/well_testing.png){width=85%}
 
 {{< pagebreak >}}
 
