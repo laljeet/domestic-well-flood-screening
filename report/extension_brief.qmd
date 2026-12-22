@@ -85,7 +85,11 @@ kable(data.frame(Group = c("Tier 1", "Tier 2", "Known damage"), Meaning = unname
 
 A section joins a tier when at least `r 100 * cfg$exposure$area_min_share`% of its area is in or near the zone. A tier therefore holds more wells than the zone itself. The last group keeps places with a recent flood on the list. Sections left off the list can still flood, and some contain a small piece of a flood zone.
 
-![Domestic-well sections by tier. Darker sections have more of their area in or near the flood zone. Labels mark the tier 1 communities with the highest share of all their wells near the zone. Black outlines mark sections where inspectors found flood damage in 2023.](figures/well_testing.png){width=85%}
+![Domestic-well sections by tier. Darker sections have more of their area in or near the flood zone. Labels mark the tier 1 communities with the highest share of all their wells near the zone. Black outlines mark sections where inspectors found flood damage in 2023.](figures/well_testing.png){width=80%}
+
+## A check against the 2023 flood
+
+CAL FIRE inspected `r fmt(app$inspected)` structures after the 2023 Tulare County flood. The flood zones reached `r g("major or destroyed", "any_map")` of those with major damage or worse, against `r g("major or destroyed", "any_map", "reference_pct")` of the undamaged structures inspected nearby. For damage of any level the two figures were close, at `r g("damaged structures", "any_map")` and `r g("damaged structures", "any_map", "reference_pct")`. Recorded damage showed no consistent decline down the tier 1 list. The zones describe exposure over the long run, and local flood reports show what happened in a given flood.
 
 {{< pagebreak >}}
 
@@ -103,10 +107,6 @@ kable(data.frame(Community = r$nearest_place, `County of wells` = r$county, `Dom
 
 Each row counts all the domestic wells in study-area sections nearest the named community, which may itself lie outside the three counties. The order holds at `r sens[1]` and `r sens[2]` m, with rank correlations of `r sprintf("%.2f", app$order_agreement[1])` and `r sprintf("%.2f", app$order_agreement[2])`.
 
-## A check against the 2023 flood
-
-CAL FIRE inspected `r fmt(app$inspected)` structures after the 2023 Tulare County flood. The flood zones reached `r g("major or destroyed", "any_map")` of those with major damage or worse, against `r g("major or destroyed", "any_map", "reference_pct")` of the undamaged structures inspected nearby. For damage of any level the two figures were close, at `r g("damaged structures", "any_map")` and `r g("damaged structures", "any_map", "reference_pct")`. Recorded damage showed no consistent decline down the tier 1 list. The zones describe exposure over the long run, and local flood reports show what happened in a given flood.
-
 ## Using the list
 
 **Agencies and outreach groups.** The list can be combined with flood reports, local knowledge and each agency's own priorities to plan outreach and testing. Before a flood, it also shows where raised and sealed wellheads may matter most.
@@ -117,4 +117,6 @@ CAL FIRE inspected `r fmt(app$inspected)` structures after the 2023 Tulare Count
 
 The State Water Board's 2026 Drinking Water Needs Assessment reports `r fmt(sum(sn$domestic_wells))` domestic wells completed since 1977 in `r fmt(nrow(sn))` sections. FEMA's newest maps date from 2012 in Tulare County and 2015 in Kings County, and FEMA lists about `r app$kern_unstudied`% of Kern County as unstudied. The 2023 inspections cover one flood, mainly in one county, and structures stand in for wells. The list is a screening to support planning.
 
-**Sources:** State Water Board 2026 Drinking Water Needs Assessment; FEMA National Flood Hazard Layer; DWR Best Available Maps; CAL FIRE damage inspections, 2023; EPA and CDC guidance on flooded wells. Code, data and the full screening list: <https://github.com/laljeet/domestic-well-flood-screening>.
+**Sources:** State Water Board 2026 Drinking Water Needs Assessment; FEMA National Flood Hazard Layer; DWR Best Available Maps; CAL FIRE damage inspections, 2023; EPA and CDC guidance on flooded wells.
+
+**Cite as:** Sangha, L. (2026). *Flood exposure of domestic wells in the southern San Joaquin Valley: A screening of Kern, Kings and Tulare counties* [Extension brief, data and code]. GitHub. <https://github.com/laljeet/domestic-well-flood-screening>. The same address has the code, data and full screening list.
