@@ -1,0 +1,92 @@
+---
+title: "Project 1 closing note: stream flood signatures"
+date: 2026-10-14
+format:
+  html:
+    embed-resources: true
+execute:
+  echo: false
+---
+
+```{r}
+# Every number below is computed from the committed outputs of P1.2 to P1.4.
+sites <- read.csv("../outputs/record_check_sites.csv", colClasses = c(site_no = "character"))
+summ <- read.csv("../outputs/flood_indicators_summary.csv", colClasses = c(site_no = "character"))
+ind <- read.csv("../outputs/flood_indicators_wy.csv", colClasses = c(site_no = "character"))
+
+med <- function(indicator) {
+  s <- summ[summ$indicator == indicator & !summ$pre_regulation, ]
+  setNames(s$median, s$site_no)[sites$site_no]
+}
+sites$rb <- med("rb_flashiness")
+sites$wyday <- med("max_1day_wyday")
+rho <- cor(sites$drain_area_sqmi, sites$rb, method = "spearman")
+creek <- sites$group == "uncontrolled"
+
+# Day of water year (Oct 1 = 1) as a calendar date, e.g. "Feb 10".
+wyday_date <- function(d) format(as.Date("2001-10-01") + round(d) - 1, "%b %d")
+
+# Kern above (11186001) and below (11192501) Isabella, paired by water year, regulated years only.
+above <- ind[ind$site_no == "11186001", ]
+below <- ind[ind$site_no == "11192501" & !ind$pre_regulation, ]
+k <- merge(above, below, by = "water_year", suffixes = c("_a", "_b"))
+ratio <- k$max_1day_cfs_b / k$max_1day_cfs_a
+top10 <- order(-k$max_1day_cfs_a)[1:10]
+shift <- k$max_1day_wyday_b - k$max_1day_wyday_a
+area_a <- sites$drain_area_sqmi[sites$site_no == "11186001"]
+area_b <- sites$drain_area_sqmi[sites$site_no == "11192501"]
+```
+
+## Decision
+
+Project 1 closes after the indicator step (P1.4). This note replaces the comparisons chunk (P1.5), and the National Water Model check (P1.6) is skipped. Work moves to the drinking water asset layer, which Projects 2 and 3 both need.
+
+The indicators are clean, but the main contrast in the plan, uncontrolled creeks against dammed rivers, mostly restates the choice of gauges: small rain-fed creeks against large snow-fed rivers. The two findings below are what the data support.
+
+## 1. Basin size predicts the flashiness ranking
+
+Across the `r nrow(sites)` gauges, the rank correlation between drainage area and the median Richards-Baker flashiness index is `r sprintf("%.2f", rho)`: smaller basins are flashier. Dam status adds nothing that can be separated from size in this sample. Tule River below Success Dam (`r sites$drain_area_sqmi[sites$site_no == "11204900"]` sq mi, dammed) sits on the size trend, and the Kern above Isabella (no dam) is less flashy than the dammed Tule.
+
+```{r}
+#| fig-width: 6
+#| fig-height: 4
+cols <- c(uncontrolled = "#1F4E79", above_dam = "#7FA7C9", below_dam = "#C0504D")
+par(mar = c(4.5, 4.5, 1, 1), las = 1)
+plot(sites$drain_area_sqmi, sites$rb, log = "x", pch = 19, cex = 1.2, col = cols[sites$group],
+     xlab = "Drainage area (sq mi, log scale)", ylab = "Median Richards-Baker index",
+     ylim = c(0, max(sites$rb) * 1.1), xlim = c(60, 3500))
+text(sites$drain_area_sqmi, sites$rb, sub(" (near|above|below).*", "", sites$name), pos = 4, cex = 0.7)
+legend("topright", bty = "n", pch = 19, col = cols,
+       legend = c("Uncontrolled creek", "Above dam", "Below dam"), cex = 0.8)
+```
+
+The timing contrast has the same problem. The creeks' median annual maximum falls between `r wyday_date(min(sites$wyday[creek]))` and `r wyday_date(max(sites$wyday[creek]))`. The dammed Tule peaks inside that range (`r wyday_date(sites$wyday[sites$site_no == "11204900"])`), and only the two Kern gauges peak late (`r wyday_date(sites$wyday[sites$site_no == "11186001"])` above Isabella, `r wyday_date(sites$wyday[sites$site_no == "11192501"])` below), which is snowmelt.
+
+## 2. Isabella Dam damps the Kern
+
+Pairing the Kern above and below Isabella by water year (`r nrow(k)` years, WY`r min(k$water_year)` to `r max(k$water_year)`, pre-dam years excluded):
+
+- The annual 1-day maximum below the dam is lower than above it in `r sum(ratio < 1)` of `r nrow(k)` years, even though the gauge below drains `r sprintf("%.1f", area_b / area_a)` times the area. The median ratio, below to above, is `r sprintf("%.2f", median(ratio))`.
+- In the 10 largest years above the dam, the ratio is `r sprintf("%.2f", median(ratio[top10]))` and the flow below is lower in all `r sum(ratio[top10] < 1)`.
+- The annual maximum comes a median of `r median(shift)` days later below the dam (later in `r sum(shift > 0)` of `r nrow(k)` years).
+
+The flashiness index also drops, from `r sprintf("%.3f", median(k$rb_flashiness_a))` to `r sprintf("%.3f", median(k$rb_flashiness_b))`, but part of that may come from the larger basin. The reduced peaks are the cleaner evidence, because a larger basin would push peaks up, not down.
+
+## Warning-time rule for Project 2
+
+Each stream an asset is linked to gets one class:
+
+| Class | Rule | Basis here |
+|---|---|---|
+| Flashy uncontrolled | No flood-control dam upstream; drainage area up to `r max(sites$drain_area_sqmi[creek])` sq mi | The `r sum(creek)` creeks, median index `r sprintf("%.2f", min(sites$rb[creek]))` to `r sprintf("%.2f", max(sites$rb[creek]))` |
+| Moderate uncontrolled | No dam; large snow-fed basin, `r area_a` sq mi or more | Kern above Isabella, index `r sprintf("%.2f", sites$rb[sites$site_no == "11186001"])` |
+| Dam-regulated | Below a flood-control dam | Kern below Isabella, Tule below Success |
+
+Undammed streams between `r max(sites$drain_area_sqmi[creek])` and `r area_a` sq mi fall outside this sample and need judgment or their own gauge. The rule ranks streams; it does not give warning time in hours. Daily means cannot resolve floods that rise within hours on these creeks. Only Deer Creek has 15-minute flow records (back to at least 2007), and White River has them since 2025, so a measured rise time is possible for one creek at most.
+
+## Limits
+
+- Five creeks, and only Deer Creek has usable records after 2005. Three creek records end between 1982 and 1994.
+- Daily mean flow throughout; instantaneous peaks are one value per year.
+- One dam pair (Isabella). Success Dam has no usable gauge above it in this set.
+- Not tested: whether the National Water Model reproduces these rankings on ungauged creeks (P1.6).

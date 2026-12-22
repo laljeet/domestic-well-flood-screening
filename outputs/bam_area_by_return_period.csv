@@ -1,0 +1,36 @@
+"region","return_period","source","area_km2"
+"Kern","100","DWR Awareness",100.9
+"Kern","100","FEMA Effective",2266.7
+"Kern","500","FEMA Effective",191.6
+"Kern","undetermined","FEMA Effective",2861.8
+"Kern","100","all sources",2362.1
+"Kern","500","all sources",191.6
+"Kern","undetermined","all sources",2861.8
+"Kern","100","all sources, outside FEMA 1% (2.1)",181.2
+"Kings","100","DWR Awareness",51.4
+"Kings","100","FEMA Effective",1391.8
+"Kings","500","FEMA Effective",5.3
+"Kings","undetermined","FEMA Effective",61.8
+"Kings","100","all sources",1439.1
+"Kings","500","all sources",5.3
+"Kings","undetermined","all sources",61.8
+"Kings","100","all sources, outside FEMA 1% (2.1)",67.4
+"Tulare","100","DWR Awareness",228.2
+"Tulare","100","FEMA Effective",712.9
+"Tulare","500","FEMA Effective",769.5
+"Tulare","undetermined","FEMA Effective",219.9
+"Tulare","100","all sources",938.9
+"Tulare","500","all sources",769.5
+"Tulare","undetermined","all sources",219.9
+"Tulare","100","all sources, outside FEMA 1% (2.1)",233.3
+"buffer","100","DWR Awareness",179.2
+"buffer","100","FEMA Effective",1184.8
+"buffer","100","FEMA Preliminary",263.3
+"buffer","500","FEMA Effective",236.3
+"buffer","500","FEMA Preliminary",18.5
+"buffer","undetermined","FEMA Effective",4522.7
+"buffer","undetermined","FEMA Preliminary",235.9
+"buffer","100","all sources",1385.6
+"buffer","500","all sources",253.1
+"buffer","undetermined","all sources",4522.7
+"buffer","100","all sources, outside FEMA 1% (2.1)",324.9

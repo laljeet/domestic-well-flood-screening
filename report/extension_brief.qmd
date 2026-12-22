@@ -1,0 +1,122 @@
+---
+format:
+  typst:
+    mainfont: "Times New Roman"
+    papersize: us-letter
+    margin: {x: 0.8in, y: 0.7in}
+    fontsize: 11pt
+execute:
+  echo: false
+  warning: false
+  message: false
+---
+
+```{=typst}
+#set document(title: "After the flood: which domestic wells should be tested first?", author: "Laljeet Sangha")
+#align(center)[
+  #text(size: 17pt, weight: "bold")[After the flood: which domestic wells should be tested first?] \
+  #text(size: 12pt)[A screening of Kern, Kings and Tulare counties] \
+  #text(size: 11pt)[Laljeet Sangha, University of California Agriculture and Natural Resources (UC ANR)]
+]
+```
+
+```{r setup}
+# Every number and table comes from the committed outputs (outputs/ and config.yml); render with
+# quarto render report/extension_brief.qmd
+library(knitr)
+o <- function(f) read.csv(file.path("..", "outputs", f), check.names = FALSE)
+cfg <- config::get(file = "../config.yml")
+fmt <- function(x) format(x, big.mark = ",", trim = TRUE)
+near <- cfg$exposure$near_m; sens <- unlist(cfg$testing$sensitivity_m)
+sn <- o("well_testing_sensitivity.csv"); sm <- o("well_testing_summary.csv"); all <- sm[sm$county == "All", ]; ws <- o("well_testing_sections.csv"); gc <- o("ground_check.csv")
+app <- readRDS("../app/data/app_data.rds")$meta$figures   # the same figures as the app's Screening Methodology tab
+g <- function(unit, guide, col = "found_pct") { v <- gc[[col]][gc$unit == unit & gc$guide == guide]; stopifnot(length(v) == 1); paste0(v, "%") }
+tw <- function(t) fmt(sum(ws$domestic_wells[ws$tier == t])); ts <- function(t) fmt(sum(ws$tier == t))
+# Typst reads files only inside report/, so the map is copied next to the brief (report/figures/ is not in git).
+dir.create("figures", showWarnings = FALSE)
+invisible(file.copy("../outputs/maps/well_testing.png", "figures", overwrite = TRUE))
+```
+
+## Key points
+
+- About `r fmt(round(sum(sn$domestic_wells), -3))` domestic wells serve homes in Kern, Kings and Tulare counties. Their owners are responsible for testing them after a flood.
+- Nearly one in four of these wells is likely in or near a high-risk flood zone. That is about `r fmt(round(all$near_high, -2))` wells on or beside land with at least a 1 in 100 chance of flooding every year.
+- Testing can start in `r ts("1")` square-mile sections that lie in or near those zones. They form tier 1 of the testing list.
+- Communities are ordered by the share of their wells near the zone, so a small community counts as much as a large one.
+
+## Why a starting list helps
+
+Floodwater can carry bacteria into a well through a submerged wellhead or a leaking casing seal. EPA advises treating well water as unsafe after a flood until it has been tested. The federal Safe Drinking Water Act does not cover domestic wells, so no agency tests them as a matter of course. After a large flood, someone has to choose which of several thousand wells to visit first.
+
+## What a flood zone means
+
+Official flood maps mark the land most likely to flood. The Federal Emergency Management Agency (FEMA) draws most of them, and the California Department of Water Resources (DWR) adds streams that FEMA has not studied in detail.
+
+| Zone | Also called | Chance of a flood in any year | Chance of at least one flood in 30 years |
+|:-----|:--------|:--------|:--------|
+| High-risk | 1% zone, or 100-year floodplain | 1 in 100 or more | About 1 in 4 or more |
+| Moderate-risk | 0.2% zone, or 500-year floodplain | 1 in 500 up to 1 in 100 | About 1 in 17 up to 1 in 4 |
+
+: {tbl-colwidths="[15,35,23,27]"}
+
+The chance is the same every year. A "100-year" zone can therefore flood two years in a row.
+
+## How many wells are near one
+
+```{r counts}
+k <- sm[c(which(sm$county != "All"), which(sm$county == "All")), ]
+kable(data.frame(County = ifelse(k$county == "All", "All three", k$county), `Domestic wells` = fmt(k$domestic_wells), `Likely in or near a high-risk zone` = fmt(k$near_high),
+                 Share = paste0(round(100 * k$share_near_high), "%"), check.names = FALSE), row.names = FALSE)
+```
+
+"Near" means within `r near` m (330 feet), a margin for error in the mapped boundary. About `r fmt(round(all$inside_high, -1))` of these wells are likely inside the zone itself. Public records place a well only in its one-square-mile section, so the counts treat each well as equally likely to be anywhere in that section. The share is similar in the three counties, which makes flood preparation for domestic wells a regional need.
+
+## Where to start testing
+
+```{r tiers}
+#| tbl-colwidths: [18, 52, 13, 17]
+lab <- c("1" = "In or near a high-risk flood zone (FEMA or DWR)", "2" = "In or near a moderate-risk flood zone only (FEMA)",
+         "known damage" = "Outside the zones, with flood damage found by inspectors in 2023")
+kable(data.frame(Group = c("Tier 1", "Tier 2", "Known damage"), Meaning = unname(lab), Sections = sapply(names(lab), ts),
+                 `Domestic wells` = sapply(names(lab), tw), check.names = FALSE), row.names = FALSE)
+```
+
+A section joins a tier when at least `r 100 * cfg$exposure$area_min_share`% of its area is in or near the zone. A tier therefore holds more wells than the zone itself. The last group keeps places with a recent flood on the list even where the maps show no zone.
+
+![Domestic-well sections by tier. Labels mark the tier 1 communities with the highest share of wells near the zone. Black outlines mark sections where inspectors found flood damage in 2023.](figures/well_testing.png){width=85%}
+
+{{< pagebreak >}}
+
+**First ten communities in tier 1, by the share of their wells in or near the high-risk zone**
+
+```{r places}
+# Tier-1 sections grouped by nearest community at each distance, ranked by the wells-weighted share near the zone.
+top <- function(m) {
+  x <- sn[sn[[paste0("tier_", m, "m")]] == "1", ]
+  a <- aggregate(cbind(wells = x$domestic_wells, near = x[[paste0("share_", m, "m")]] * x$domestic_wells) ~ nearest_place, data = x, FUN = sum)
+  a$share <- a$near / pmax(a$wells, 1); a$rank <- rank(-a$share, ties.method = "min"); a
+}
+tt <- lapply(c(sens[1], near, sens[2]), top)
+r <- head(tt[[2]][order(tt[[2]]$rank), ], 10)
+rk <- function(k, p) tt[[k]]$rank[match(p, tt[[k]]$nearest_place)]
+kable(data.frame(`Nearest community` = r$nearest_place, `Domestic wells` = fmt(r$wells), `Share near the zone` = paste0(round(100 * r$share), "%"),
+                 `Rank at 50 / 100 / 250 m` = paste(rk(1, r$nearest_place), r$rank, rk(3, r$nearest_place), sep = " / "), check.names = FALSE), row.names = FALSE)
+```
+
+These are the rural sections nearest each community, because public water systems serve the towns themselves. The order holds at other distances: it has a rank correlation of `r sprintf("%.2f", app$order_agreement[1])` with the order at `r sens[1]` m and `r sprintf("%.2f", app$order_agreement[2])` with the order at `r sens[2]` m.
+
+## A check against the 2023 flood
+
+CAL FIRE inspected `r fmt(app$inspected)` structures after the 2023 Tulare County flood. Tiers 1 and 2 hold `r g("sections with damage", "testing_tier_1_or_2")` of the Tulare County sections where inspectors found damage, against `r g("sections with damage", "testing_tier_1_or_2", "reference_pct")` of all sections in the county. Counting structures at any level of damage, the flood zones reached `r g("damaged structures", "any_map")` of damaged ones and `r g("damaged structures", "any_map", "reference_pct")` of their undamaged neighbors. The zones help choose where to start, and local flood reports help choose the homes.
+
+## Using the list
+
+**Agencies and outreach groups.** Tier 1 is long, so begin at the top and use flood reports from the event to choose among its sections. Before a flood, the same list shows where raising and sealing wellheads would help most.
+
+**Well owners.** If floodwater reached or covered the wellhead, do not drink the water until it has been tested for coliform bacteria and *E. coli*. If bacteria are found, disinfect the well and test again. Self-Help Enterprises, the Kings Water Alliance and the Kern Water Collaborative offer free testing to many rural households. Some programs test for nitrate only, so ask about bacteria. County environmental health offices can name certified laboratories.
+
+## Data and limits
+
+Well counts come from the State Water Board's 2026 Drinking Water Needs Assessment, which reports `r fmt(sum(sn$domestic_wells))` domestic wells completed since 1977 in `r fmt(nrow(sn))` sections. FEMA's newest maps date from 2012 in Tulare County and 2015 in Kings County, and FEMA lists about `r app$kern_unstudied`% of Kern County as unstudied. The 2023 inspections cover one flood, mainly in Tulare County, and structures stand in for wells. Within those bounds, the list turns public records into a first plan for testing.
+
+**Sources:** State Water Board 2026 Drinking Water Needs Assessment; FEMA National Flood Hazard Layer; DWR Best Available Maps; CAL FIRE damage inspections, 2023 Tulare flooding incident; DWR disadvantaged communities (2023). Code, data and the full testing list: <https://github.com/laljeet/domestic-well-flood-screening>.

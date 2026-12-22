@@ -1,0 +1,9 @@
+"site_no","name","group","dam","dam_completed","usgs_name","drain_area_sqmi","first_record_wy","last_record_wy","n_usable_wy","first_usable_wy","last_usable_wy","usable_spans","no_flow_usable_wy","pre_regulation_usable_wy"
+"11199500","White River near Ducor","uncontrolled",NA,NA,"WHITE R NR DUCOR CA",92.6,1943,2027,46,1943,2026,"1943-1953, 1972-2005, 2026",NA,NA
+"11200800","Deer Creek near Fountain Springs","uncontrolled",NA,NA,"DEER C NR FOUNTAIN SPRINGS CA",83.3,1968,2027,58,1969,2026,"1969-2026",NA,NA
+"11211300","Dry Creek near Lemoncove","uncontrolled",NA,NA,"DRY C NR LEMONCOVE CA",75.6,1960,1994,35,1960,1994,"1960-1994",NA,NA
+"11197800","Poso Creek near Oildale","uncontrolled",NA,NA,"POSO C NR OILDALE CA",230,1959,1985,26,1960,1985,"1960-1985",NA,NA
+"11196400","Caliente Creek above Tehachapi Creek","uncontrolled",NA,NA,"CALIENTE C AB TEHACHAPI C NR CALIENTE CA",165,1962,1983,21,1962,1982,"1962-1982",NA,NA
+"11186001","Kern River near Kernville, combined flow","above_dam","Isabella",NA,"COMBINED FLOW OF KERN R AND KERN R NO 3 CA",846,1912,2025,114,1912,2025,"1912-2025",NA,NA
+"11192501","Kern River near Democrat Springs, total flow","below_dam","Isabella",1953,"KERN R NR DEMOCRAT SPRINGS (TOTAL FLOW) CA",2258,1951,2025,74,1951,2025,"1951-2019, 2021-2025",NA,"1951-1953"
+"11204900","Tule River below Success Dam","below_dam","Success",1961,"TULE R BL SUCCESS DAM CA",396,1961,2023,30,1961,1990,"1961-1990",NA,"1961"

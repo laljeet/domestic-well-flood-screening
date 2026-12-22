@@ -1,0 +1,1619 @@
+"GEOID","PlaceNames","DAC23","MHI23","Pop23"
+"0666140","San Fernando city","N",79694,23716
+"0614190","Cloverdale city","N",104238,8933
+"0616560","Cotati city","N",112841,7533
+"0665042","San Buenaventura (Ventura) city","N",100407,109900
+"0639003","La Ca<U+00F1>ada Flintridge city","N",221451,20094
+"0630014","Glendora city","N",111915,51350
+"0632548","Hawthorne city","Y",72719,85933
+"0636546","Inglewood city","Y",71029,105575
+"0640032","La Mirada city","N",110177,46945
+"0669088","Santa Clarita city","N",119926,229021
+"0655156","Palmdale city","N",81151,165487
+"0655380","Palos Verdes Estates city","N",247500,13047
+"0662602","Rolling Hills city","N",250001,1511
+"0669154","Santa Fe Springs city","N",86857,19310
+"0682422","Vernon city","Y",70833,371
+"0683332","Walnut city","N",133762,27857
+"0662644","Rolling Hills Estates city","N",187500,8158
+"0671806","Sierra Madre city","N",141094,11020
+"0673220","South Pasadena city","N",128105,26297
+"0609598","Calabasas city","N",157938,22869
+"0675630","Suisun City city","N",97083,29205
+"0683850","Weed city","Y",38966,2765
+"0616462","Corte Madera town","N",220771,10101
+"0654806","Pacifica city","N",156819,37527
+"0605290","Benicia city","N",125040,26861
+"0619402","Dixon city","N",98798,19158
+"0660984","Rio Vista city","N",86970,10002
+"0644574","Lynwood city","Y",70236,65291
+"0649138","Moorpark city","N",149403,35957
+"0662546","Rohnert Park city","N",96635,44461
+"0670770","Sebastopol city","N",99600,7466
+"0672646","Sonoma city","N",101281,10726
+"0610046","Camarillo city","N",109390,70244
+"0624092","Fillmore city","N",90343,16665
+"0654652","Oxnard city","N",93372,201014
+"0644112","Los Gatos town","N",207891,32773
+"0629504","Gilroy city","N",131554,58561
+"0670280","Saratoga city","N",241348,30335
+"0620242","Dunsmuir city","Y",47708,1519
+"0622972","Etna city","Y",60313,701
+"0625128","Fort Jones city","Y",43438,616
+"0648690","Montague city","Y",55096,1486
+"0603666","Baldwin Park city","N",79087,70720
+"0606308","Beverly Hills city","N",127979,31955
+"0630000","Glendale city","N",84262,192270
+"0640340","La Puente city","N",84811,37404
+"0644000","Los Angeles city","N",80366,3857897
+"0655618","Paramount city","Y",70912,52546
+"0678148","Temple City city","N",102449,35749
+"0659451","Rancho Cucamonga city","N",109511,174693
+"0610345","Campbell city","N",147128,42848
+"0617610","Cupertino city","N",231139,58886
+"0643294","Los Altos Hills town","N",250001,8367
+"0648956","Monte Sereno city","N",250001,3459
+"0655282","Palo Alto city","N",220408,67231
+"0668000","San Jose city","N",141565,990054
+"0658296","Port Hueneme city","Y",76655,21691
+"0646170","Marysville city","Y",58150,12703
+"0604030","Barstow city","Y",51811,25198
+"0614890","Colton city","Y",69581,53798
+"0630658","Grand Terrace city","N",83668,13069
+"0680686","Tulelake city","Y",43125,837
+"0641474","Lincoln city","N",108108,51629
+"0643140","Loomis town","N",103435,6809
+"0665028","San Bruno city","N",135976,42612
+"0657876","Point Arena city","N",105726,831
+"0685600","Willits city","Y",55971,4945
+"0662980","Ross town","N",250001,2626
+"0664434","San Anselmo town","N",170457,12711
+"0647710","Mill Valley city","N",208466,14064
+"0678666","Tiburon town","N",212794,9035
+"0603092","Atherton town","N",250001,7021
+"0608310","Brisbane city","N",151593,4718
+"0614736","Colma town","N",121488,1441
+"0620956","East Palo Alto city","N",104832,29143
+"0625338","Foster City city","N",193633,32964
+"0631708","Half Moon Bay city","N",153199,11454
+"0633798","Hillsborough town","N",250001,11122
+"0647486","Millbrae city","N",157567,22589
+"0642006","Livingston city","Y",76158,14450
+"0648914","Monterey Park city","N",77605,59639
+"0605164","Belvedere city","N",250001,2415
+"0612524","Ceres city","Y",76862,48918
+"0634904","Hughson city","N",92303,7541
+"0651140","Newman city","Y",75344,12299
+"0641936","Live Oak city","Y",66590,9264
+"0667000","San Francisco city","N",141446,836321
+"0652694","Oakdale city","N",86478,23155
+"0619612","Dos Palos city","Y",50556,5757
+"0631568","Gustine city","Y",58321,6118
+"0654848","Pacific Grove city","N",105568,15003
+"0658352","Portola city","Y",42385,2462
+"0668014","San Juan Bautista city","N",108750,2120
+"0646870","Menlo Park city","N",206588,32775
+"0668252","San Mateo city","N",152669,103555
+"0658380","Portola Valley town","N",250001,4329
+"0640886","Lawndale city","N",83538,31113
+"0616322","Corning city","Y",55732,8168
+"0678106","Tehama city","Y",67614,395
+"0681666","Vallejo city","N",89496,124637
+"0662000","Riverside city","N",88575,316241
+"0649270","Moreno Valley city","N",87477,210378
+"0616350","Corona city","N",106438,158839
+"0639486","Lake Elsinore city","N",96527,71516
+"0604758","Beaumont city","N",105164,54817
+"0633182","Hemet city","Y",53623,90646
+"0651560","Norco city","N",125117,25211
+"0612048","Cathedral City city","Y",67031,52047
+"0667112","San Jacinto city","N",78281,54756
+"0655184","Palm Desert city","N",79508,51551
+"0639304","La Habra Heights city","N",186837,5546
+"0677000","Sunnyvale city","N",181862,153455
+"0649670","Mountain View city","N",179917,82363
+"0643280","Los Altos city","N",250001,30736
+"0669084","Santa Clara city","N",173670,129239
+"0649278","Morgan Hill city","N",159758,45152
+"0658072","Pomona city","N",78869,148391
+"0636490","Industry city","Y",62500,181
+"0619192","Diamond Bar city","N",106602,53750
+"0619990","Duarte city","N",97952,21921
+"0602462","Arcadia city","N",116142,55550
+"0672996","South El Monte city","Y",67153,19413
+"0684410","West Hollywood city","N",94844,35090
+"0684200","West Covina city","N",98570,107436
+"0640830","La Verne city","N",104565,30804
+"0659514","Rancho Palos Verdes city","N",175307,41259
+"0636826","Irwindale city","N",113250,1352
+"0668224","San Marino city","N",187633,12279
+"0608954","Burbank city","N",95816,105165
+"0603386","Azusa city","N",85727,49318
+"0684438","Westlake Village city","N",174069,7829
+"0680812","Turlock city","N",79807,72400
+"0623168","Fairfax town","N",131875,7523
+"0640438","Larkspur city","N",134744,12856
+"0652582","Novato city","N",112193,52689
+"0643000","Long Beach city","N",83969,458491
+"0671876","Signal Hill city","N",102303,11563
+"0645246","Malibu city","N",192159,10516
+"0640130","Lancaster city","Y",76083,170013
+"0600884","Alhambra city","N",85189,81483
+"0662896","Rosemead city","Y",72248,50340
+"0648816","Montebello city","Y",74955,61376
+"0628168","Gardena city","N",79291,59765
+"0639892","Lakewood city","N",116794,80510
+"0615044","Compton city","Y",74270,93525
+"0667042","San Gabriel city","N",87592,38764
+"0652526","Norwalk city","N",98709,100713
+"0619766","Downey city","N",87400,111793
+"0685292","Whittier city","N",92374,85925
+"0656924","Pico Rivera city","N",86956,60821
+"0613014","Chico city","Y",67929,102032
+"0660018","Redondo Beach city","N",144588,69814
+"0680000","Torrance city","N",113105,143499
+"0686440","Woodside town","N",250001,5181
+"0604870","Bell city","Y",60641,32830
+"0636056","Huntington Park city","Y",56952,53658
+"0673080","South Gate city","Y",71315,91836
+"0617568","Culver City city","N",122312,39993
+"0654386","Oroville city","Y",51893,19855
+"0611040","Capitola city","N",96412,9813
+"0670588","Scotts Valley city","N",140887,12138
+"0617022","Crescent City city","Y",41131,6180
+"0645022","Madera city","Y",63619,67133
+"0656112","Patterson city","N",93542,24306
+"0661068","Riverbank city","N",90216,24881
+"0683612","Waterford city","Y",73092,9177
+"0648354","Modesto city","N",77899,218614
+"0633000","Hayward city","N",113775,159201
+"0641992","Livermore city","N",153602,85870
+"0657792","Pleasanton city","N",186206,77500
+"0685012","Wheatland city","N",81827,3790
+"0607162","Blue Lake city","Y",52813,997
+"0625296","Fortuna city","Y",61603,12413
+"0660900","Rio Dell city","Y",46055,3371
+"0680448","Trinidad city","N",99107,424
+"0623910","Ferndale city","Y",62090,1525
+"0602476","Arcata city","Y",48731,18578
+"0623042","Eureka city","Y",60253,26302
+"0682954","Visalia city","N",79952,142649
+"0646842","Menifee city","N",89183,107020
+"0605108","Belmont city","N",207609,27505
+"0609066","Burlingame city","N",168832,30526
+"0617918","Daly City city","N",119570,102560
+"0665070","San Carlos city","N",233333,29797
+"0673262","South San Francisco city","N",135909,64487
+"0608100","Brea city","N",124837,47337
+"0636770","Irvine city","N",129647,308160
+"0639290","La Habra city","N",98158,62233
+"0673962","Stanton city","N",81455,38639
+"0653476","Ojai city","N",79202,7576
+"0672016","Simi Valley city","N",117703,125769
+"0678582","Thousand Oaks city","N",134367,125676
+"0613294","Chowchilla city","Y",63308,18876
+"0685446","Wildomar city","N",95677,36953
+"0603820","Banning city","Y",57699,30680
+"0662364","Rocklin city","N",120916,72340
+"0603204","Auburn city","N",77760,13758
+"0662938","Roseville city","N",117354,152438
+"0672674","Sonora city","Y",62621,4965
+"0656938","Piedmont city","N",250001,11012
+"0644028","Los Banos city","Y",70893,46776
+"0603162","Atwater city","Y",63945,32013
+"0646898","Merced city","Y",59938,89766
+"0670098","Santa Rosa city","N",97410,177216
+"0609864","Calimesa city","N",90313,10680
+"0610928","Canyon Lake city","N",124948,11107
+"0614260","Coachella city","Y",67558,42594
+"0636434","Indian Wells city","N",145313,4830
+"0640354","La Quinta city","N",97628,38299
+"0650874","Nevada City city","Y",69552,3168
+"0680588","Truckee town","N",125995,16942
+"0658240","Porterville city","Y",59012,62765
+"0680644","Tulare city","Y",69517,69984
+"0659500","Rancho Mirage city","N",109943,17375
+"0678120","Temecula city","N",117840,110404
+"0618996","Desert Hot Springs city","Y",50349,32786
+"0655254","Palm Springs city","Y",71979,44998
+"0657540","Placerville city","Y",70602,10730
+"0656784","Petaluma city","N",109823,59321
+"0680854","Tustin city","N",108435,79035
+"0654274","Orland city","Y",64531,8252
+"0685684","Willows city","N",78179,6239
+"0667126","San Joaquin city","Y",51591,3734
+"0640256","La Palma city","N",115833,15375
+"0643224","Los Alamitos city","N",98539,11784
+"0648256","Mission Viejo city","N",136071,92415
+"0659587","Rancho Santa Margarita city","N",146827,47257
+"0603302","Avenal city","Y",52986,13441
+"0665084","San Clemente city","N",134735,63510
+"0670686","Seal Beach city","N",83045,24868
+"0682744","Villa Park city","N",204750,5776
+"0600947","Aliso Viejo city","N",137970,51320
+"0636000","Huntington Beach city","N",119885,196010
+"0639496","Lake Forest city","N",131378,85846
+"0608786","Buena Park city","N",108187,83052
+"0617946","Dana Point city","N",127246,32883
+"0641152","Lemoore city","N",82189,27023
+"0625380","Fountain Valley city","N",111797,56358
+"0639178","Laguna Beach city","N",140508,22777
+"0639220","Laguna Hills city","N",122778,30921
+"0639259","Laguna Woods city","Y",60235,17342
+"0645484","Manteca city","N",94718,86521
+"0631960","Hanford city","Y",73544,59389
+"0613882","Clayton city","N",172226,10962
+"0621796","El Cerrito city","N",127475,25781
+"0633308","Hercules city","N",130583,26245
+"0649187","Moraga town","N",199800,16790
+"0640704","Lathrop city","N",118605,32696
+"0642202","Lodi city","N",84402,67008
+"0680238","Tracy city","N",118253,95358
+"0677364","Susanville city","Y",57607,14992
+"0639248","Laguna Niguel city","N",140605,64023
+"0637692","Jurupa Valley city","N",96190,106244
+"0609878","Calipatria city","Y",52672,6549
+"0602000","Anaheim city","N",90583,344553
+"0616532","Costa Mesa city","N",110073,110538
+"0617750","Cypress city","N",124167,49531
+"0628000","Fullerton city","N",104219,141278
+"0629000","Garden Grove city","N",90166,170603
+"0653980","Orange city","N",116945,138723
+"0657526","Placentia city","N",110575,52384
+"0668028","San Juan Capistrano city","N",127893,34998
+"0669000","Santa Ana city","N",88354,311639
+"0684550","Westminster city","N",82686,90147
+"0686832","Yorba Linda city","N",152060,67407
+"0633434","Hesperia city","Y",68971,100141
+"0685586","Williams city","N",93138,5569
+"0614946","Colusa city","Y",68750,6439
+"0622790","Escalon city","N",86875,7429
+"0661026","Ripon city","N",120061,16117
+"0675000","Stockton city","Y",76851,320470
+"0602364","Apple Valley town","Y",65926,75478
+"0665000","San Bernardino city","Y",63988,221774
+"0660102","Redwood City city","N",150840,82423
+"0668364","San Rafael city","N",109317,60604
+"0633056","Healdsburg city","N",100082,11274
+"0638226","Kerman city","Y",57556,16492
+"0616224","Corcoran city","Y",55909,22626
+"0686972","Yuba City city","Y",72322,69545
+"0648872","Monterey city","N",104110,29772
+"0686930","Yountville city","N",79696,3396
+"0670042","Santa Paula city","N",77130,31202
+"0659920","Redding city","Y",69443,93268
+"0671225","Shasta Lake city","Y",61319,10334
+"0682590","Victorville city","Y",70663,135983
+"0613214","Chino Hills city","N",122600,78024
+"0633588","Highland city","N",77979,56690
+"0613210","Chino city","N",103845,91775
+"0603526","Bakersfield city","N",77397,408366
+"0607218","Blythe city","Y",51984,17824
+"0636448","Indio city","N",78709,90669
+"0656700","Perris city","N",82523,79349
+"0602924","Arvin city","Y",49984,19478
+"0660704","Ridgecrest city","N",88107,28138
+"0678092","Tehachapi city","Y",67785,12366
+"0608142","Brentwood city","N",139567,64609
+"0611250","Carmel-by-the-Sea city","N",115729,3186
+"0618688","Del Rey Oaks city","N",130909,1556
+"0636084","Huron city","Y",44784,6425
+"0630392","Gonzales city","Y",76060,8526
+"0630994","Greenfield city","N",78946,19759
+"0659892","Red Bluff city","Y",50216,14592
+"0618100","Davis city","N",87421,66801
+"0684816","West Sacramento city","N",90791,54496
+"0686034","Winters city","N",132650,7453
+"0686328","Woodland city","N",87880,61256
+"0623182","Fairfield city","N",102321,119985
+"0681554","Vacaville city","N",108580,102085
+"0619584","Dorris city","Y",33879,810
+"0649852","Mount Shasta city","Y",48157,3208
+"0681134","Ukiah city","Y",67122,16419
+"0639710","Lakeport city","Y",59294,5085
+"0616378","Coronado city","N",135056,18558
+"0622804","Escondido city","N",84477,149913
+"0636294","Imperial Beach city","N",79071,25897
+"0618394","Delano city","Y",61817,50835
+"0644826","McFarland city","Y",51801,14138
+"0645736","Maricopa city","Y",38676,1015
+"0645778","Marina city","N",88518,22324
+"0665112","Sand City city","N",78250,262
+"0670742","Seaside city","N",82303,31964
+"0672520","Soledad city","N",93204,24476
+"0614498","Colfax city","Y",74583,2095
+"0602042","Anderson city","Y",50306,11282
+"0686944","Yreka city","Y",42664,7832
+"0645358","Mammoth Lakes town","N",87121,7233
+"0653000","Oakland city","N",97369,438072
+"0611530","Carson city","N",107391,93523
+"0641124","Lemon Grove city","N",79278,27489
+"0613392","Chula Vista city","N",105173,275030
+"0666000","San Diego city","N",104321,1385061
+"0671106","Shafter city","Y",67989,20618
+"0683542","Wasco city","Y",55521,26222
+"0670364","Sausalito city","N",173030,7171
+"0654232","Orinda city","N",250001,19472
+"0657288","Pinole city","N",120833,18835
+"0660620","Richmond city","N",90038,115396
+"0668294","San Pablo city","N",78215,31771
+"0639122","Lafayette city","N",222393,25277
+"0642370","Loma Linda city","N",82824,25021
+"0648788","Montclair city","Y",76338,37809
+"0650734","Needles city","Y",39876,4882
+"0607946","Bradbury city","N",158750,788
+"0653896","Ontario city","N",82806,178347
+"0685922","Windsor town","N",129004,26179
+"0625058","Fort Bragg city","Y",53580,7001
+"0606798","Bishop city","N",82205,3793
+"0621712","El Cajon city","Y",66478,104909
+"0622678","Encinitas city","N",150471,61585
+"0640004","La Mesa city","N",84337,60835
+"0653322","Oceanside city","N",93724,172542
+"0658520","Poway city","N",143825,48515
+"0668196","San Marcos city","N",105286,94078
+"0600562","Alameda city","N",132015,76876
+"0600674","Albany city","N",135927,19768
+"0606000","Berkeley city","N",108558,120223
+"0620018","Dublin city","N",205046,70542
+"0622594","Emeryville city","N",120302,12756
+"0682996","Vista city","N",91854,98646
+"0650916","Newark city","N",164909,47145
+"0668084","San Leandro city","N",98063,88531
+"0681204","Union City city","N",137194,68141
+"0626000","Fremont city","N",176350,228518
+"0650258","Napa city","N",102231,78816
+"0664140","St. Helena city","N",158218,5378
+"0638520","King City city","Y",63090,13512
+"0686300","Woodlake city","Y",46607,7651
+"0680994","Twentynine Palms city","Y",56000,28738
+"0681344","Upland city","N",101407,78940
+"0687042","Yucaipa city","N",92401,54348
+"0687056","Yucca Valley town","Y",55302,21744
+"0655520","Paradise town","Y",67042,6793
+"0600296","Adelanto city","Y",68419,38010
+"0659962","Redlands city","N",99158,72985
+"0611194","Carlsbad city","N",139326,114500
+"0650398","National City city","Y",64248,55960
+"0670224","Santee city","N",105613,59485
+"0609780","California City city","Y",55271,14821
+"0677574","Taft city","Y",64479,7228
+"0621230","Eastvale city","N",161322,70179
+"0606434","Big Bear Lake city","Y",74728,5038
+"0624680","Fontana city","N",98187,211921
+"0660466","Rialto city","N",85521,103866
+"0672506","Solana Beach city","N",150820,12841
+"0650076","Murrieta city","N",109780,111621
+"0677392","Sutter Creek city","Y",68148,2687
+"0603064","Atascadero city","N",88830,29735
+"0631393","Grover Beach city","N",82534,12687
+"0657414","Pismo Beach city","N",112913,8024
+"0602868","Arroyo Grande city","N",103258,18412
+"0673108","South Lake Tahoe city","Y",73940,21319
+"0614218","Clovis city","N",100360,122719
+"0627000","Fresno city","Y",66804,543615
+"0613945","Clearlake city","Y",41580,16604
+"0602112","Angels city","Y",60353,3721
+"0601444","Alturas city","Y",54634,2703
+"0624638","Folsom city","N",139263,82140
+"0636882","Isleton city","Y",59250,649
+"0659444","Rancho Cordova city","N",89120,80656
+"0601640","American Canyon city","N",123935,21698
+"0609892","Calistoga city","N",84892,5159
+"0657456","Pittsburg city","N",101099,75868
+"0608758","Buellton city","N",96028,5090
+"0602252","Antioch city","N",94256,115759
+"0616000","Concord city","N",109195,124260
+"0617988","Danville town","N",223206,43426
+"0646114","Martinez city","N",125436,36926
+"0657764","Pleasant Hill city","N",144513,34335
+"0668378","San Ramon city","N",197358,85734
+"0683346","Walnut Creek city","N",135665,69790
+"0641712","Lindsay city","Y",50563,12572
+"0611446","Carpinteria city","N",104233,13100
+"0631414","Guadalupe city","Y",71048,8422
+"0619318","Dinuba city","Y",59048,25201
+"0623126","Exeter city","Y",71198,10280
+"0623616","Farmersville city","Y",57832,10336
+"0664224","Salinas city","N",89150,161993
+"0669196","Santa Maria city","N",84617,109880
+"0600394","Agoura Hills city","N",171944,19881
+"0602896","Artesia city","N",97712,16044
+"0647766","Milpitas city","N",176822,78216
+"0618506","Del Mar city","N",192845,3921
+"0606560","Biggs city","Y",73542,2254
+"0631260","Gridley city","Y",57860,7372
+"0603274","Avalon city","N",91713,3373
+"0604982","Bellflower city","N",77602,77396
+"0604996","Bell Gardens city","Y",55372,38661
+"0613756","Claremont city","N",122127,36553
+"0614974","Commerce city","Y",71768,12072
+"0617498","Cudahy city","Y",52748,22325
+"0622230","El Monte city","Y",64484,107066
+"0672576","Solvang city","N",118208,6034
+"0630378","Goleta city","N",118039,32693
+"0642524","Lompoc city","Y",70038,43819
+"0669070","Santa Barbara city","N",101672,88024
+"0656000","Pasadena city","N",103778,136462
+"0670000","Santa Monica city","N",109739,91535
+"0614274","Coalinga city","N",78014,17352
+"0624134","Firebaugh city","Y",47594,8301
+"0625436","Fowler city","Y",61071,6930
+"0638562","Kingsburg city","N",82562,12589
+"0669112","Santa Cruz city","N",111427,60953
+"0644364","Loyalton city","Y",65694,830
+"0608058","Brawley city","Y",60370,26934
+"0622412","El Segundo city","N",149149,16863
+"0632506","Hawaiian Gardens city","Y",76025,13816
+"0633364","Hermosa Beach city","N",152019,19248
+"0633518","Hidden Hills city","N",250001,2079
+"0630798","Grass Valley city","Y",48850,14126
+"0651182","Newport Beach city","N",158461,84304
+"0609710","Calexico city","Y",50021,38476
+"0621782","El Centro city","Y",56093,44186
+"0634246","Holtville city","Y",63438,5606
+"0636280","Imperial city","N",83214,20943
+"0684606","Westmorland city","Y",28929,1734
+"0613588","Citrus Heights city","N",77167,87036
+"0622020","Elk Grove city","N",122229,177221
+"0628112","Galt city","N",86327,25665
+"0664000","Sacramento city","N",83753,524802
+"0634120","Hollister city","N",101979,43003
+"0612552","Cerritos city","N",133953,48340
+"0616742","Covina city","N",94792,50143
+"0642468","Lomita city","N",92920,20409
+"0645400","Manhattan Beach city","N",193904,34584
+"0646492","Maywood city","Y",61655,24593
+"0648648","Monrovia city","N",97083,37553
+"0666070","San Dimas city","N",105833,34099
+"0622300","El Paso de Robles (Paso Robles) city","N",93098,31399
+"0649362","Morro Bay city","N",92553,10717
+"0668154","San Luis Obispo city","Y",66711,48039
+"0653070","Oakley city","N",132067,44311
+"0601514","Amador City city","Y",69844,222
+"0636672","Ione city","N",78661,5306
+"0636980","Jackson city","Y",75051,5061
+"0657834","Plymouth city","N",81250,1250
+"0646828","Mendota city","Y",46458,12554
+"0654008","Orange Cove city","Y",38447,9607
+"0655856","Parlier city","Y",50910,14545
+"0660242","Reedley city","Y",62923,25446
+"0667056","Sanger city","Y",74428,26515
+"0670882","Selma city","Y",55839,24586
+"0683668","Watsonville city","Y",74785,51968
+"0600135","Acalanes Ridge CDP","N",172667,1025
+"0604478","Bayview CDP (Humboldt County)","Y",44239,2708
+"0604926","Bella Vista CDP","N",88318,3843
+"0607694","Boulevard CDP","Y",76513,502
+"0608716","Buck Meadows CDP","Data Not Available",0,0
+"0600156","Acampo CDP","Data Not Available",0,278
+"0604632","Bear Creek CDP","Data Not Available",0,231
+"0600212","Acton CDP","N",110000,7721
+"0600310","Adin CDP","Y",36250,91
+"0606336","Bieber CDP","Y",50800,308
+"0600450","Agua Dulce CDP","N",124268,2768
+"0600464","Aguanga CDP","Data Not Available",0,756
+"0600478","Ahwahnee CDP","Y",65980,1532
+"0604198","Bass Lake CDP","N",152083,336
+"0600535","Airport CDP","Y",42000,1258
+"0600618","Alamo CDP","N",250001,14441
+"0604415","Bay Point CDP","N",80684,24065
+"0600716","Albion CDP","Data Not Available",0,214
+"0608530","Brooktrails CDP","N",120099,4394
+"0600786","Alderpoint CDP","Data Not Available",0,62
+"0605262","Benbow CDP","Data Not Available",0,401
+"0600898","Alhambra Valley CDP","N",202024,937
+"0600982","Alleghany CDP","Data Not Available",0,35
+"0600996","Allendale CDP","N",110284,1915
+"0601010","Allensworth CDP","Y",61250,443
+"0601094","Almanor CDP","Data Not Available",0,0
+"0604772","Beckwourth CDP","Data Not Available",0,442
+"0604856","Belden CDP","Data Not Available",0,0
+"0601150","Alondra Park CDP","N",86064,8262
+"0601164","Alpaugh CDP","Y",42917,853
+"0601192","Alpine CDP","N",111723,15470
+"0607414","Bonita CDP","N",117750,13336
+"0607498","Bonsall CDP","N",110316,4308
+"0607596","Borrego Springs CDP","N",83836,2781
+"0607624","Bostonia CDP","Y",73549,16545
+"0601228","Alpine Village CDP","Y",72500,195
+"0604716","Bear Valley CDP (Alpine County)","N",104205,80
+"0601276","Alta CDP","N",94718,740
+"0601290","Altadena CDP","N",129123,41921
+"0603344","Avocado Heights CDP","N",95000,12934
+"0601358","Alta Sierra CDP (Kern County)","Data Not Available",0,13
+"0601360","Alta Sierra CDP (Nevada County)","N",99576,7061
+"0601416","Alto CDP","Data Not Available",0,866
+"0601458","Alum Rock CDP","N",111976,11619
+"0601518","Amador Pines CDP","N",85875,960
+"0601651","Amesti CDP","N",102083,2905
+"0602378","Aptos CDP","N",135349,6124
+"0602382","Aptos Hills-Larkin Valley CDP","N",154591,1999
+"0605332","Ben Lomond CDP","N",120977,6849
+"0607652","Boulder Creek CDP","N",106842,5353
+"0602028","Anchor Bay CDP","N",82448,770
+"0607512","Boonville CDP","Y",53510,985
+"0602168","Angwin CDP","N",127115,2774
+"0602210","Antelope CDP","N",95102,49080
+"0602294","Anza CDP","Y",53814,1842
+"0602420","Arbuckle CDP","N",83677,3209
+"0602553","Arden-Arcade CDP","Y",71767,96319
+"0602700","Armona CDP","Y",60100,4084
+"0602770","Arnold CDP","N",92589,2276
+"0603316","Avery CDP","Y",59417,199
+"0602812","Aromas CDP","N",184667,2846
+"0602910","Artois CDP","N",147902,232
+"0602980","Ashland CDP","N",81604,22784
+"0603026","Aspen Springs CDP","N",129349,241
+"0603205","Auburn Lake Trails CDP","N",128500,3861
+"0605346","Benton CDP","Y",65035,368
+"0603190","Auberry CDP","Y",75000,3043
+"0606728","Biola CDP","Y",40094,1163
+"0603209","August CDP","Y",48708,8471
+"0603330","Avila Beach CDP","N",185363,1365
+"0606935","Blacklake CDP","N",99191,1122
+"0603512","Baker CDP","Data Not Available",0,482
+"0603546","Bakersfield Country Club CDP","N",101510,1790
+"0603694","Ballard CDP","N",113750,796
+"0603708","Ballico CDP","N",163500,538
+"0603792","Bangor CDP","N",98438,459
+"0606070","Berry Creek CDP","Y",47679,793
+"0604470","Bayview CDP (Contra Costa County)","N",132356,2533
+"0604549","Baywood Park CDP","N",201071,1481
+"0604576","Beale AFB CDP","Y",68676,1174
+"0604730","Bear Valley CDP (Mariposa County)","Data Not Available",0,239
+"0604734","Bear Valley Springs CDP","N",121069,5787
+"0607274","Bodfish CDP","Y",33295,2191
+"0604938","Bell Canyon CDP","N",250001,1896
+"0605276","Bend CDP","Data Not Available",0,537
+"0605356","Benton Park CDP","Y",62475,5682
+"0606028","Bermuda Dunes CDP","N",93819,8074
+"0606150","Bertsch-Oceanview CDP","Y",73229,2197
+"0606210","Bethel Island CDP","N",78393,2144
+"0606928","Blackhawk CDP","N",239681,10404
+"0607260","Bodega Bay CDP","N",177188,1116
+"0607848","Boyes Hot Springs CDP","N",89568,7031
+"0606406","Big Bear City CDP","Y",72457,12493
+"0606475","Big Bend CDP","Y",28958,132
+"0606518","Big Creek CDP","Data Not Available",0,83
+"0606567","Big Lagoon CDP","Y",56875,115
+"0606616","Big Pine CDP","Y",52647,1464
+"0606635","Big River CDP","Y",40179,1025
+"0607172","Bluewater CDP","Y",65313,144
+"0606982","Black Point-Green Point CDP","N",125875,1560
+"0607316","Bolinas CDP","N",95192,1176
+"0606994","Blairsden CDP","Data Not Available",0,0
+"0607036","Bloomfield CDP","N",135750,294
+"0607246","Bodega CDP","N",131613,335
+"0607064","Bloomington CDP","N",81220,24324
+"0607372","Bombay Beach CDP","Y",25968,313
+"0607378","Bonadelle Ranchos CDP","N",132292,5879
+"0607470","Bonny Doon CDP","N",163125,2946
+"0608478","Brookdale CDP","N",88603,1308
+"0607525","Bootjack CDP","N",77589,435
+"0607568","Boron CDP","Y",61607,2627
+"0607578","Boronda CDP","N",77639,2246
+"0607974","Bradley CDP","Y",43906,83
+"0607750","Bowles CDP","N",138167,204
+"0608172","Bret Harte CDP","Y",42422,4807
+"0608240","Bridgeport CDP","N",98618,374
+"0608338","Broadmoor CDP","N",161572,4467
+"0608506","Brooks CDP","Data Not Available",0,0
+"0608680","Buckhorn CDP","N",78510,3506
+"0608744","Bucks Lake CDP","Data Not Available",0,20
+"0609122","Burney CDP","Y",67097,2921
+"0609150","Burnt Ranch CDP","Data Not Available",0,253
+"0609310","Butte Creek Canyon CDP","N",100197,783
+"0609318","Butte Meadows CDP","Data Not Available",0,22
+"0609324","Butte Valley CDP","N",94531,870
+"0609332","Buttonwillow CDP","Y",35417,1251
+"0609822","California Hot Springs CDP","Data Not Available",0,20
+"0609834","California Pines CDP","Y",55583,359
+"0609835","California Polytechnic State University CDP","Data Not Available",0,7529
+"0610004","Calpine CDP","Data Not Available",0,83
+"0610088","Cambrian Park CDP","N",193933,3752
+"0610256","Cameron Park CDP","N",97786,17283
+"0610270","Camino CDP","N",82098,1968
+"0610494","Camp Nelson CDP","Y",63259,110
+"0610508","Campo CDP","Y",61538,2739
+"0610554","Camp Pendleton Mainside CDP","Y",56250,9801
+"0610561","Camp Pendleton South CDP","Y",66265,15011
+"0610676","Camptonville CDP","Y",54219,94
+"0610732","Canby CDP","Data Not Available",0,287
+"0610816","Cantua Creek CDP","Y",40222,520
+"0610914","Canyondam CDP","Data Not Available",0,8
+"0611166","Caribou CDP","Data Not Available",0,0
+"0611324","Carmel Valley Village CDP","N",164167,4435
+"0611376","Carmet CDP","N",90968,65
+"0611390","Carmichael CDP","N",84376,78070
+"0611418","Carnelian Bay CDP","N",196250,432
+"0611481","Carrick CDP","Data Not Available",0,58
+"0611614","Caruthers CDP","Y",64722,2143
+"0611691","Casa de Oro-Mount Helix CDP","N",123037,19651
+"0611754","Casmalia CDP","Data Not Available",0,89
+"0611796","Castaic CDP","N",132153,18479
+"0611964","Castro Valley CDP","N",138069,65389
+"0611978","Castroville CDP","N",90486,6870
+"0612300","Cedar Ridge CDP","Y",72180,1513
+"0612314","Cedar Slope CDP","Data Not Available",0,0
+"0612328","Cedarville CDP","Y",50804,718
+"0612594","Chalfant CDP","Y",65156,598
+"0612612","Challenge-Brownsville CDP","N",99511,792
+"0612734","Charter Oak CDP","N",84101,9414
+"0612818","Cherokee CDP","Data Not Available",0,139
+"0612860","Cherokee Strip CDP","Y",29896,194
+"0612902","Cherryland CDP","N",84858,14575
+"0612930","Chester CDP","N",80142,2022
+"0613278","Choctaw Valley CDP","N",96300,62
+"0613364","Chualar CDP","Y",66250,1042
+"0613985","Clearlake Riviera CDP","N",94167,4287
+"0614008","Cleone CDP","Data Not Available",0,918
+"0614288","Coarsegold CDP","N",82574,4301
+"0614406","Coffee Creek CDP","Data Not Available",0,285
+"0614484","Coleville CDP","Y",45231,346
+"0614764","Coloma CDP","N",119189,372
+"0616210","Copperopolis CDP","N",107643,4644
+"0616420","Coronita CDP","N",106815,2782
+"0616434","Corralitos CDP","N",165670,1906
+"0616651","Country Club CDP","N",79506,10017
+"0617078","Cressey CDP","N",78333,265
+"0617106","Crest CDP","N",100052,3034
+"0617162","Crestline CDP","N",79378,10431
+"0617372","Crowley Lake CDP","Data Not Available",0,1129
+"0617428","Crows Landing CDP","Y",41667,306
+"0617727","Cuyama CDP","Data Not Available",0,27
+"0617995","Daphnedale Park CDP","Data Not Available",0,158
+"0618153","Day Valley CDP","N",150256,3514
+"0618324","Deer Park CDP","N",108261,740
+"0618450","Delft Colony CDP","Y",37004,1024
+"0618590","Del Monte Forest CDP","N",154730,3576
+"0618940","Descanso CDP","N",125714,1670
+"0618982","Desert Center CDP","Y",72857,167
+"0619024","Desert Shores CDP","Y",37083,457
+"0619155","Diablo Grande CDP","N",160741,1488
+"0619220","Diamond Springs CDP","N",83288,12642
+"0619262","Dillon Beach CDP","N",206793,224
+"0619416","Dobbins CDP","Y",51827,511
+"0619570","Dorrington CDP","N",155357,512
+"0619724","Douglas City CDP","Y",45938,1025
+"0619794","Downieville CDP","N",112000,174
+"0619878","Doyle CDP","Y",53629,708
+"0620228","Dunnigan CDP","Y",45050,903
+"0620298","Dutch Flat CDP","Data Not Available",0,103
+"0620598","East Foothills CDP","N",188558,8630
+"0620984","East Pasadena CDP","N",105714,5592
+"0621096","East San Gabriel CDP","N",107184,23521
+"0621530","Edgewood CDP","Data Not Available",0,18
+"0621558","Edmundson Acres CDP","Y",61875,265
+"0621810","El Cerrito CDP","N",122472,5121
+"0608828","Buena Vista CDP","N",88664,624
+"0610042","Camanche North Shore CDP","Y",60467,877
+"0610044","Camanche Village CDP","N",156480,2233
+"0619976","Drytown CDP","N",250001,86
+"0608968","Burbank CDP","N",152559,5552
+"0609346","Byron CDP","N",92813,1876
+"0614232","Clyde CDP","N",118828,716
+"0617274","Crockett CDP","N",102400,3642
+"0609353","Bystrom CDP","Y",42212,4109
+"0609360","Cabazon CDP","Y",69704,2010
+"0612916","Cherry Valley CDP","N",78125,7302
+"0609948","Callender CDP","N",136458,2764
+"0609990","Calpella CDP","N",103056,555
+"0611768","Caspar CDP","Data Not Available",0,337
+"0615030","Comptche CDP","Data Not Available",0,114
+"0610032","Calwa CDP","Y",63232,2140
+"0610074","Cambria CDP","N",89049,6038
+"0612132","Cayucos CDP","N",82778,2517
+"0610301","Camino Tassajara CDP","N",250001,6395
+"0611915","Castle Hill CDP","N",250001,1303
+"0610536","Campo Seco CDP","Data Not Available",0,0
+"0611600","Cartago CDP","N",78095,75
+"0618030","Darwin CDP","Data Not Available",0,74
+"0611656","Casa Conejo CDP","N",142708,2640
+"0611696","Casa Loma CDP","Y",42813,1836
+"0616623","Cottonwood CDP (Kern County)","Y",40339,3102
+"0611782","Cassel CDP","Data Not Available",0,201
+"0613910","Clear Creek CDP","Y",48417,273
+"0611824","Castella CDP","Y",65556,287
+"0612415","Centerville CDP (Shasta County)","N",117356,2065
+"0612062","Catheys Valley CDP","N",78494,772
+"0616644","Coulterville CDP","Data Not Available",0,13
+"0612146","Cazadero CDP","N",122946,435
+"0612216","Cedar Flat CDP","N",124118,926
+"0612412","Centerville CDP (Fresno County)","Data Not Available",0,170
+"0612669","Channel Islands Beach CDP","N",103219,2936
+"0612730","Charleston View CDP","Data Not Available",0,0
+"0613077","Chilcoot-Vinton CDP","Data Not Available",0,377
+"0614106","Clio CDP","Y",32625,106
+"0617050","Crescent Mills CDP","Data Not Available",0,57
+"0617267","C-Road CDP","Data Not Available",0,60
+"0617288","Cromberg CDP","Data Not Available",0,262
+"0618485","Delleker CDP","Y",53818,668
+"0621026","East Quincy CDP","Y",71591,2198
+"0621138","East Shore CDP","Data Not Available",0,210
+"0613157","China Lake Acres CDP","Y",67438,2523
+"0618926","Derby Acres CDP","Y",45893,335
+"0620284","Dustin Acres CDP","Y",52708,628
+"0621600","Edwards AFB CDP","N",92120,2566
+"0613182","Chinese Camp CDP","Data Not Available",0,61
+"0614904","Columbia CDP","Y",57647,2645
+"0621188","East Sonora CDP","N",85461,2823
+"0613560","Citrus CDP","N",101179,10813
+"0613784","Clarksburg CDP","Data Not Available",0,328
+"0613854","Clay CDP","N",115313,1325
+"0613966","Clearlake Oaks CDP","Y",38669,2174
+"0614302","Cobb CDP","N",113375,928
+"0614148","Clipper Mills CDP","Data Not Available",0,285
+"0614442","Cohasset CDP","N",80152,467
+"0614450","Cold Springs CDP (El Dorado County)","Y",71523,512
+"0614454","Cold Springs CDP (Tuolumne County)","Data Not Available",0,22
+"0614554","College City CDP","Y",64130,575
+"0614708","Collierville CDP","N",99792,2107
+"0619440","Dogtown CDP","N",126042,3180
+"0616035","Concow CDP","Data Not Available",0,174
+"0620270","Durham CDP","N",120778,6111
+"0616090","Contra Costa Centre CDP","N",127910,7127
+"0616580","Coto de Caza CDP","N",232470,15363
+"0616630","Cottonwood CDP (Shasta County)","N",96679,7170
+"0616714","Courtland CDP","Y",71972,528
+"0616728","Covelo CDP","Y",35735,1495
+"0616762","Cowan CDP","N",80101,497
+"0617232","Creston CDP","Data Not Available",0,0
+"0617708","Cutler CDP","Y",62151,4002
+"0620942","East Orosi CDP","Data Not Available",0,413
+"0617722","Cutten CDP","N",93500,3214
+"0617876","Dales CDP","Data Not Available",0,102
+"0618086","Davenport CDP","Y",72083,537
+"0618352","Del Aire CDP","N",142566,11115
+"0618422","Del Dios CDP","N",153083,357
+"0618464","Delhi CDP","Y",66306,10525
+"0618674","Del Rey CDP","Y",57292,1513
+"0618695","Del Rio CDP","N",194083,1557
+"0618856","Denair CDP","N",97468,5085
+"0620907","East Oakdale CDP","N",122647,2346
+"0618986","Desert Edge CDP","Y",40089,3642
+"0619022","Desert Palms CDP","N",81954,6522
+"0619052","Desert View Highlands CDP","Y",68958,3389
+"0619150","Diablo CDP","Data Not Available",0,1072
+"0619339","Discovery Bay CDP","N",154792,15243
+"0619248","Di Giorgio CDP","Y",33281,284
+"0621691","El Adobe CDP","Y",51719,280
+"0619406","Dixon Lane-MeadowCreek CDP","Y",55556,2963
+"0619455","Dollar Point CDP","N",94141,1319
+"0619654","Dos Palos Y CDP","Y",36406,230
+"0619738","Douglas Flat CDP","N",123289,187
+"0620032","Ducor CDP","Y",72083,707
+"0620424","Eagleville CDP","N",78625,40
+"0620438","Earlimart CDP","Y",51343,7716
+"0620515","East Bakersfield CDP","Y",36039,10377
+"0620574","Eastern Goleta Valley CDP","N",136839,29411
+"0620697","East Hemet CDP","N",80621,20292
+"0620802","East Los Angeles CDP","Y",68378,114617
+"0621292","East Whittier CDP","N",105104,10061
+"0620900","East Nicolaus CDP","N",101250,138
+"0620903","East Niles CDP","Y",51250,28586
+"0620928","Easton CDP","N",92446,2406
+"0621012","East Porterville CDP","Y",38482,4567
+"0621034","East Rancho Dominguez CDP","Y",67645,14219
+"0621061","East Richmond Heights CDP","N",126042,3311
+"0621210","East Tulare Villa CDP","N",80294,721
+"0621544","Edison CDP","N",100689,430
+"0621565","Edna CDP","N",163608,378
+"0621788","El Centro Naval Air Facility CDP","Y",59500,497
+"0621880","El Dorado Hills CDP","N",163544,50553
+"0621894","Eldridge CDP","N",111983,1126
+"0621916","Elfin Forest CDP","Data Not Available",0,566
+"0621936","El Granada CDP","N",226384,5231
+"0622006","Elk Creek CDP","Data Not Available",0,52
+"0622034","Elkhorn CDP","N",124464,1201
+"0622286","El Nido CDP","Y",56250,564
+"0622360","El Rancho CDP","Data Not Available",0,149
+"0622370","El Rio CDP","N",83233,6343
+"0622454","El Sobrante CDP (Contra Costa County)","N",112622,15823
+"0622510","El Verano CDP","N",119527,3154
+"0622524","Elverta CDP","N",91563,4252
+"0622587","Emerald Lake Hills CDP","N",250001,4396
+"0622622","Empire CDP","Y",48990,3867
+"0623150","Fairbanks Ranch CDP","N",250001,2794
+"0623158","Fairfax CDP","Y",50326,1654
+"0623210","Fairmead CDP","Y",44375,1119
+"0623350","Fairview CDP","N",148801,10033
+"0623462","Fallbrook CDP","N",87293,32467
+"0623532","Fall River Mills CDP","Data Not Available",0,511
+"0623630","Farmington CDP","Y",29500,94
+"0623826","Felton CDP","N",117375,3721
+"0623973","Fetters Hot Springs-Agua Caliente CDP","N",116667,3441
+"0624477","Florence-Graham CDP","Y",61216,61723
+"0624568","Flournoy CDP","N",83750,86
+"0624750","Forbestown CDP","Y",69583,327
+"0624834","Foresthill CDP","N",102632,1455
+"0624960","Forestville CDP","N",105139,3862
+"0625030","Fort Bidwell CDP","Y",36750,172
+"0625300","Fort Washington CDP","Data Not Available",0,266
+"0625506","Franklin CDP (Sacramento County)","N",153018,245
+"0625576","Freedom CDP","N",139722,3211
+"0625590","Freeport CDP","Data Not Available",0,0
+"0626056","French Gulch CDP","Y",32188,221
+"0626067","French Valley CDP","N",132605,42550
+"0627014","Friant CDP","Y",51765,367
+"0627080","Fruitdale CDP","N",128750,1203
+"0627190","Fuller Acres CDP","Y",41429,695
+"0628014","Fulton CDP","N",166336,637
+"0628021","Furnace Creek CDP","Data Not Available",0,102
+"0628210","Garden Farms CDP","Data Not Available",0,248
+"0629070","Garey CDP","N",141250,38
+"0629350","Georgetown CDP","N",90381,2580
+"0629420","Geyserville CDP","N",107500,830
+"0630420","Goodyears Bar CDP","Data Not Available",0,91
+"0630560","Graeagle CDP","Y",65000,532
+"0630686","Grangeville CDP","Data Not Available",0,190
+"0630693","Granite Bay CDP","N",190000,21378
+"0630703","Granite Hills CDP","N",149938,3867
+"0630882","Grayson CDP","N",87961,1164
+"0631029","Greenhorn CDP","Data Not Available",0,188
+"0631372","Groveland CDP","Y",60972,644
+"0631540","Guinda CDP","N",173672,262
+"0631596","Hacienda Heights CDP","N",106620,54956
+"0631890","Hamilton City CDP","Y",70665,2295
+"0632030","Happy Camp CDP","Y",32353,580
+"0632036","Happy Valley CDP","N",80578,6046
+"0632044","Harbison Canyon CDP","N",121007,4245
+"0632156","Hardwick CDP","Data Not Available",0,167
+"0632324","Hartland CDP","Data Not Available",0,0
+"0632340","Hartley CDP","N",120354,1966
+"0632385","Hasley Canyon CDP","N",120714,1254
+"0632408","Hat Creek CDP","Data Not Available",0,88
+"0633084","Heber CDP","Y",75664,7308
+"0633294","Herald CDP","N",91429,919
+"0633336","Herlong CDP","Y",55938,329
+"0633532","Hidden Meadows CDP","N",119394,3899
+"0633549","Hidden Valley Lake CDP","Y",72365,5896
+"0633689","Hillcrest CDP","Y",44954,10203
+"0633861","Hilmar-Irwin CDP","Y",76492,6317
+"0633935","Hiouchi CDP","Data Not Available",0,119
+"0634281","Home Garden CDP","Y",52823,1903
+"0634302","Home Gardens CDP","N",92344,11430
+"0634392","Homestead Valley CDP","Y",39954,2772
+"0634428","Honcut CDP","N",168068,343
+"0634708","Hornitos CDP","Data Not Available",0,0
+"0634928","Humboldt Hill CDP","N",85438,3421
+"0636098","Hyampom CDP","Data Not Available",0,16
+"0636126","Hydesville CDP","N",85179,1144
+"0636203","Idyllwild-Pine Cove CDP","N",83205,3762
+"0636252","Igo CDP","N",123625,109
+"0636350","Independence CDP","Y",64063,875
+"0636613","Interlaken CDP","N",111021,8191
+"0636616","Inverness CDP","N",78199,1396
+"0637022","Jacumba CDP","Y",51044,880
+"0637106","Jamestown CDP","Y",51886,3777
+"0637120","Jamul CDP","N",148740,6617
+"0637134","Janesville CDP","Y",70938,2447
+"0637274","Jenner CDP","Data Not Available",0,17
+"0637484","Johnstonville CDP","N",98188,967
+"0637554","Joshua Tree CDP","Y",64036,6767
+"0637582","Julian CDP","Y",75179,1491
+"0637596","Junction City CDP","Y",62669,1084
+"0637624","June Lake CDP","Y",40703,209
+"0638044","Kelseyville CDP","Y",43475,4204
+"0638076","Kennedy Meadows CDP","Data Not Available",0,93
+"0638114","Kentfield CDP","N",231875,7128
+"0638156","Kenwood CDP","N",125221,750
+"0638352","Keswick CDP","Y",35114,171
+"0638394","Kettleman City CDP","Y",48920,899
+"0638548","Kings Beach CDP","Y",53964,2493
+"0638646","Kirkwood CDP","N",145341,406
+"0638702","Klamath CDP","Y",48250,816
+"0638786","Knights Ferry CDP","Y",63375,81
+"0621964","Elizabeth Lake CDP","N",102333,1677
+"0622104","El Macero CDP","N",219821,1045
+"0622146","Elmira CDP","N",103476,248
+"0631099","Green Valley CDP (Solano County)","N",114500,1443
+"0622235","El Monte Mobile Village CDP","Data Not Available",0,106
+"0636135","Hypericum CDP","Data Not Available",0,138
+"0637568","Jovista CDP","Data Not Available",0,14
+"0622328","El Portal CDP","Y",53509,502
+"0624218","Fish Camp CDP","Data Not Available",0,0
+"0630900","Greeley Hill CDP","Data Not Available",0,997
+"0622457","El Sobrante CDP (Riverside County)","N",160331,13206
+"0622846","Esparto CDP","N",104706,3744
+"0623000","Eucalyptus Hills CDP","N",137580,5976
+"0623196","Fairhaven CDP","N",79453,314
+"0623294","Fair Oaks CDP","N",111332,32030
+"0624498","Florin CDP","Y",66323,49536
+"0623812","Fellows CDP","N",160625,72
+"0624764","Ford City CDP","Y",45976,4310
+"0625534","Frazier Park CDP","Y",40839,2322
+"0630282","Golden Hills CDP","N",94654,10445
+"0636658","Inyokern CDP","Y",68373,958
+"0623980","Fiddletown CDP","Data Not Available",0,187
+"0624008","Fieldbrook CDP","N",85833,771
+"0624022","Fields Landing CDP","Y",76116,512
+"0624526","Floriston CDP","Data Not Available",0,22
+"0630714","Graniteville CDP","Data Not Available",0,15
+"0638604","Kingvale CDP","Data Not Available",0,0
+"0624722","Foothill Farms CDP","Y",68042,37332
+"0630345","Gold River CDP","N",166250,7661
+"0624792","Foresta CDP","Data Not Available",0,57
+"0624897","Forest Meadows CDP","N",88250,1485
+"0624918","Forest Ranch CDP","N",154212,1974
+"0638024","Kelly Ridge CDP","Y",56230,3010
+"0625086","Fort Dick CDP","Y",76204,1349
+"0625093","Fort Hunter Liggett CDP","Data Not Available",0,1038
+"0625114","Fort Irwin CDP","Y",66964,8791
+"0625488","Franklin CDP (Merced County)","Y",56274,7487
+"0626028","French Camp CDP","N",93523,3482
+"0627130","Fruitridge Pocket CDP","Y",51350,5675
+"0628154","Garberville CDP","Y",37760,1568
+"0628182","Garden Acres CDP","Y",62895,10417
+"0638065","Kennedy CDP","Y",58859,2697
+"0629112","Garnet CDP","Y",63082,6979
+"0629154","Gasquet CDP","Y",46620,392
+"0629252","Gazelle CDP","Y",39583,104
+"0631134","Greenview CDP","Data Not Available",0,46
+"0631246","Grenada CDP","Y",58571,231
+"0629392","Gerber CDP","Y",30694,934
+"0629714","Glencoe CDP","Y",69348,333
+"0632436","Hathaway Pines CDP","Y",48705,204
+"0630028","Glen Ellen CDP","N",213261,1084
+"0630812","Graton CDP","N",108750,1819
+"0631470","Guerneville CDP","N",84294,4522
+"0630126","Glennville CDP","Y",25938,33
+"0630339","Gold Mountain CDP","Data Not Available",0,91
+"0630410","Good Hope CDP","Y",56328,8315
+"0630412","Goodmanville CDP","N",149120,193
+"0630476","Goshen CDP","Y",72813,4895
+"0630938","Greenacres CDP","N",81369,4566
+"0630944","Green Acres CDP","Y",71609,3226
+"0630987","Greenfield CDP","Y",71930,4399
+"0631092","Green Valley CDP (Los Angeles County)","N",85208,808
+"0631162","Greenville CDP","Data Not Available",0,387
+"0631883","Hamilton Branch CDP","N",106591,504
+"0636364","Indian Falls CDP","Data Not Available",0,0
+"0636735","Iron Horse CDP","Y",56066,575
+"0637512","Johnsville CDP","Data Not Available",0,0
+"0637904","Keddie CDP","Data Not Available",0,61
+"0631288","Grimes CDP","Y",47566,371
+"0631302","Grizzly Flats CDP","N",89705,1387
+"0632212","Harmony Grove CDP","N",217917,2044
+"0632562","Hayfork CDP","Y",45918,3198
+"0633504","Hickman CDP","N",88906,749
+"0638422","Keyes CDP","Y",59338,5330
+"0633574","Highgrove CDP","N",109657,7164
+"0634316","Homeland CDP","Y",54863,6060
+"0633632","Highlands CDP","N",250001,2535
+"0634405","Homewood Canyon CDP","Data Not Available",0,195
+"0634484","Hood CDP","Data Not Available",0,286
+"0634540","Hoopa CDP","Y",53333,2274
+"0634652","Hopland CDP","N",80298,966
+"0634694","Hornbrook CDP","Y",33750,341
+"0636168","Idlewild CDP","Data Not Available",0,57
+"0636420","Indianola CDP","Data Not Available",0,568
+"0636452","Indio Hills CDP","Y",48988,841
+"0636868","Isla Vista CDP","Y",24428,13717
+"0636910","Ivanhoe CDP","Y",55108,4397
+"0637400","Johannesburg CDP","Data Not Available",0,77
+"0637946","Keene CDP","Data Not Available",0,452
+"0638310","Kernville CDP","Y",49489,688
+"0637442","Johnson Park CDP","Y",44015,791
+"0637533","Jones Valley CDP","N",91471,1212
+"0637918","Keeler CDP","Data Not Available",0,21
+"0638086","Kensington CDP","N",209137,5292
+"0638772","Knightsen CDP","N",173564,2018
+"0638177","Kep'el CDP","Data Not Available",0,16
+"0638800","Knights Landing CDP","Y",47328,1113
+"0639052","La Cresta CDP","Y",49836,8558
+"0639094","Ladera CDP","N",250001,1160
+"0639114","Ladera Ranch CDP","N",184257,23609
+"0639164","La Grange CDP","Y",20156,92
+"0639283","Lagunitas-Forest Knolls CDP","N",128656,1795
+"0639318","La Honda CDP","N",250001,1094
+"0639411","Lake Almanor Country Club CDP","Y",71042,542
+"0639420","Lake Almanor Peninsula CDP","Y",75972,265
+"0639425","Lake Almanor West CDP","N",178611,382
+"0639444","Lake Arrowhead CDP","N",88147,10746
+"0639460","Lake California CDP","N",95278,3805
+"0639472","Lake City CDP","N",125000,30
+"0639483","Lake Davis CDP","Data Not Available",0,48
+"0639514","Lakehead CDP","Y",41684,523
+"0639556","Lake Hughes CDP","N",110438,875
+"0639570","Lake Isabella CDP","Y",26763,3654
+"0639598","Lakeland Village CDP","N",83371,11587
+"0639612","Lake Los Angeles CDP","Y",60999,13479
+"0639670","Lake Nacimiento CDP","N",85000,3464
+"0639690","Lake of the Pines CDP","N",118661,5012
+"0639696","Lake of the Woods CDP","Y",48958,875
+"0639724","Lake San Marcos CDP","N",100676,4996
+"0639759","Lakeside CDP (Kern County)","Data Not Available",0,734
+"0639766","Lakeside CDP (San Diego County)","N",94877,21788
+"0639836","Lakeview CDP","Y",63750,2177
+"0639885","Lake Wildwood CDP","N",87552,4967
+"0640088","Lamont CDP","Y",34436,13481
+"0640116","Lanare CDP","Y",68952,590
+"0640312","La Porte CDP","Data Not Available",0,50
+"0640326","La Presa CDP","N",88479,36669
+"0640508","La Selva Beach CDP","N",159094,2519
+"0640746","Laton CDP","Y",71926,1151
+"0640928","Laytonville CDP","Y",35798,713
+"0640956","Lebec CDP","Data Not Available",0,867
+"0640998","Lee Vining CDP","N",129407,557
+"0641026","Leggett CDP","Y",15859,44
+"0641040","Le Grand CDP","Y",53750,1773
+"0641110","Lemon Cove CDP","Y",58869,441
+"0641142","Lemon Hill CDP","Y",49441,14942
+"0641208","Leona Valley CDP","N",134625,1559
+"0641282","Lexington Hills CDP","N",245000,2777
+"0641390","Likely CDP","Data Not Available",0,0
+"0641572","Linda CDP","Y",69161,23215
+"0641656","Lindcove CDP","Y",52292,223
+"0641782","Litchfield CDP","Data Not Available",0,88
+"0641789","Little Grass Valley CDP","Data Not Available",0,10
+"0641880","Littlerock CDP","Data Not Available",0,1277
+"0641922","Live Oak CDP","N",107500,16866
+"0642230","Lodoga CDP","Data Not Available",0,274
+"0642328","Loleta CDP","Y",58438,656
+"0642384","Loma Mar CDP","N",250001,319
+"0642412","Loma Rica CDP","N",98935,2371
+"0642510","Lompico CDP","N",87604,1024
+"0642566","London CDP","Y",48618,1701
+"0642622","Long Barn CDP","Data Not Available",0,20
+"0644182","Los Osos CDP","N",103504,15048
+"0644242","Los Ranchos CDP","N",146667,1521
+"0644378","Loyola CDP","N",250001,3883
+"0644399","Lucas Valley-Marinwood CDP","N",200938,6331
+"0644700","McArthur CDP","Data Not Available",0,390
+"0644784","McCloud CDP","Y",39519,871
+"0644812","Macdoel CDP","Data Not Available",0,168
+"0644830","McGee Creek CDP","Data Not Available",0,0
+"0644910","McKinleyville CDP","Y",66096,17152
+"0645092","Mad River CDP","Data Not Available",0,544
+"0645120","Magalia CDP","Y",60625,7784
+"0645232","Malaga CDP","Y",63750,693
+"0645386","Manchester CDP","Y",60873,234
+"0645414","Manila CDP","Y",58950,826
+"0645680","March ARB CDP","N",81250,1251
+"0645932","Mariposa CDP","Y",52661,1202
+"0645988","Markleeville CDP","N",97321,178
+"0646100","Martell CDP","N",156094,193
+"0646226","Mather CDP","N",140941,4729
+"0646436","Mayflower Village CDP","N",95521,5303
+"0646618","Meadow Valley CDP","Y",63074,469
+"0646632","Meadow Vista CDP","N",95998,3343
+"0646660","Mecca CDP","Y",45011,7071
+"0646884","Mentone CDP","Y",70466,9487
+"0646926","Meridian CDP","Y",61023,386
+"0647086","Mesa Vista CDP","N",114063,315
+"0647192","Mexican Colony CDP","Y",53715,217
+"0647374","Midpines CDP","Y",65074,177
+"0647430","Midway City CDP","Y",64735,8094
+"0647472","Milford CDP","Data Not Available",0,0
+"0647724","Millville CDP","N",113750,835
+"0648060","Miranda CDP","Data Not Available",0,380
+"0648298","Mi-Wuk Village CDP","N",132870,743
+"0648448","Mohawk Vista CDP","Data Not Available",0,29
+"0648480","Mokelumne Hill CDP","N",86480,1049
+"0648602","Mono City CDP","N",105466,332
+"0648641","Mono Vista CDP","Y",70353,3696
+"0648760","Montara CDP","N",201367,2897
+"0648916","Monterey Park Tract CDP","Data Not Available",0,144
+"0648998","Montgomery Creek CDP","Y",36563,227
+"0649348","Morongo Valley CDP","Y",56821,3907
+"0649432","Moskowite Corner CDP","N",141736,136
+"0649446","Moss Beach CDP","N",128333,3016
+"0649544","Mountain Center CDP","Y",43977,50
+"0649582","Mountain House CDP","N",171675,25108
+"0649592","Mountain Meadows CDP","N",250001,113
+"0649628","Mountain Ranch CDP","N",160837,310
+"0649726","Mt. Bullion CDP","Data Not Available",0,58
+"0649768","Mount Hebron CDP","N",80250,131
+"0649796","Mount Hermon CDP","N",161821,1203
+"0649810","Mount Laguna CDP","Data Not Available",0,123
+"0649950","Muir Beach CDP","N",157500,399
+"0650034","Murphys CDP","Y",54875,1821
+"0650146","Myers Flat CDP","Data Not Available",0,189
+"0651000","Newcastle CDP","N",110446,1594
+"0651028","New Cuyama CDP","Y",58158,542
+"0651042","Newell CDP","Y",35446,491
+"0651168","New Pine Creek CDP","Data Not Available",0,101
+"0651280","Nicasio CDP","N",236250,113
+"0651336","Nicolaus CDP","N",108750,93
+"0651392","Niland CDP","Data Not Available",0,1388
+"0639045","La Crescenta-Montrose CDP","N",119775,19940
+"0641180","Lennox CDP","Y",60307,20289
+"0639108","Ladera Heights CDP","N",153403,7249
+"0645806","Marina del Rey CDP","N",142440,8844
+"0639484","Lake Don Pedro CDP","N",84659,1157
+"0639645","Lake Mathews CDP","N",102700,6749
+"0639715","Lake Riverside CDP","N",122833,1445
+"0646520","Meadowbrook CDP","Y",58250,3368
+"0646646","Mead Valley CDP","N",90358,19588
+"0647066","Mesa Verde CDP","Y",48523,1025
+"0639728","Lake Shastina CDP","N",77645,2908
+"0639735","Lake Sherwood CDP","N",244239,1515
+"0640410","La Riviera CDP","N",91111,11503
+"0640426","Larkfield-Wikiup CDP","N",94889,8861
+"0648928","Monte Rio CDP","Y",48922,765
+"0640526","Las Flores CDP (Orange County)","N",196250,6007
+"0640536","Las Flores CDP (Tehama County)","Y",50982,138
+"0640592","Las Lomas CDP","N",78869,3223
+"0640872","La Vina CDP","Data Not Available",0,538
+"0641166","Lemoore Station CDP","Y",65781,5847
+"0641194","Lenwood CDP","Y",70714,3708
+"0641278","Lewiston CDP","Y",58125,2434
+"0641558","Lincoln Village CDP","N",88305,3954
+"0641670","Linden CDP","N",123378,2047
+"0642104","Lockeford CDP","N",93438,3902
+"0641740","Linnell Camp CDP","Y",35841,852
+"0641866","Little River CDP","Data Not Available",0,141
+"0641908","Little Valley CDP","Data Not Available",0,14
+"0642142","Lockwood CDP (Amador County)","N",182550,487
+"0642146","Lockwood CDP (Monterey County)","N",95893,142
+"0642580","Lone Pine CDP","Y",49063,1373
+"0647013","Mesa CDP","N",135667,358
+"0643126","Lookout CDP","Data Not Available",0,43
+"0643252","Los Alamos CDP","Y",53673,886
+"0648147","Mission Canyon CDP","N",211375,2296
+"0648186","Mission Hills CDP","N",106455,3794
+"0648844","Montecito CDP","N",222966,8823
+"0644042","Los Berros CDP","N",250001,172
+"0644140","Los Molinos CDP","Y",34324,1590
+"0645512","Manton CDP","N",132535,628
+"0647794","Mineral CDP","N",85455,107
+"0644168","Los Olivos CDP","N",140968,939
+"0644280","Lost Hills CDP","Y",42333,1861
+"0644350","Lower Lake CDP","Data Not Available",0,598
+"0644406","Lucerne CDP","Y",47460,3156
+"0644420","Lucerne Valley CDP","Y",50330,5946
+"0644644","Lytle Creek CDP","Y",74000,588
+"0644672","Mabie CDP","Data Not Available",0,113
+"0644760","McClellan Park CDP","Y",24866,1665
+"0644770","McClenney Tract CDP","Data Not Available",0,4
+"0648676","Monson CDP","Y",61063,204
+"0644924","McKittrick CDP","Y",56250,62
+"0647164","Mettler CDP","N",87875,137
+"0648452","Mojave CDP","Y",50800,4442
+"0645006","McSwain CDP","N",140173,5556
+"0645008","Madeline CDP","Data Not Available",0,28
+"0647206","Meyers CDP","N",101464,1914
+"0645050","Madera Acres CDP","Y",76033,9758
+"0645054","Madera Ranchos CDP","N",113472,4182
+"0645064","Madison CDP","Data Not Available",0,682
+"0649045","Monument Hills CDP","N",240833,1500
+"0645820","Marin City CDP","Y",73077,3597
+"0646223","Matheny CDP","Y",68269,628
+"0646338","Maxwell CDP","Y",64286,1174
+"0646400","Mayfair CDP","Y",59638,5173
+"0647822","Minkler CDP","Y",63947,872
+"0646702","Meiners Oaks CDP","N",90096,3955
+"0648046","Mira Monte CDP","N",77900,7301
+"0646814","Mendocino CDP","Y",67115,630
+"0647332","Middletown CDP","N",170605,1659
+"0651294","Nice CDP","Y",70274,2517
+"0647592","Millerton CDP","N",179779,730
+"0648410","Modjeska CDP","N",131750,696
+"0648592","Monmouth CDP","Y",40673,168
+"0649558","Mountain Gate CDP","Y",26655,763
+"0648718","Montalvin Manor CDP","Y",73333,2080
+"0649180","Morada CDP","N",94464,3337
+"0649488","Moss Landing CDP","Data Not Available",0,34
+"0649600","Mountain Mesa CDP","Y",60231,587
+"0649651","Mountain View CDP","N",84818,2072
+"0649684","Mountain View Acres CDP","Y",70179,3155
+"0650132","Muscoy CDP","Y",57726,11402
+"0650188","Myrtletown CDP","Y",55543,5028
+"0651470","Nipinnawasee CDP","Y",74488,482
+"0651476","Nipomo CDP","N",102382,17266
+"0651574","Nord CDP","Y",66360,107
+"0651622","Norris Canyon CDP","N",237813,846
+"0651637","North Auburn CDP","Y",72125,13833
+"0651812","North Edwards CDP","Y",35469,1015
+"0651820","North El Monte CDP","N",105590,4115
+"0651840","North Fair Oaks CDP","N",106690,13327
+"0651868","North Fork CDP","Y",68304,2914
+"0651924","North Highlands CDP","Y",65090,47900
+"0651990","North Lakeport CDP","Y",64200,3221
+"0652246","North San Juan CDP","Data Not Available",0,111
+"0652715","Oak Glen CDP","N",101250,387
+"0652760","Oak Hills CDP","N",98424,8246
+"0652764","Oakhurst CDP","Y",76606,4956
+"0653116","Oak Park CDP","N",160484,13656
+"0653140","Oak Run CDP","Y",24160,534
+"0653160","Oak Shores CDP","Data Not Available",0,153
+"0653182","Oak View CDP","N",109856,5984
+"0653196","Oakville CDP","Data Not Available",0,0
+"0653266","Occidental CDP","N",104044,1162
+"0653378","Ocotillo CDP","Y",22989,157
+"0653448","Oildale CDP","Y",49622,34971
+"0653490","Olancha CDP","Data Not Available",0,138
+"0653503","Olde Stockdale CDP","N",161923,363
+"0653505","Old Fig Garden CDP","N",100833,5387
+"0653574","Old River CDP","Data Not Available",0,203
+"0653602","Old Station CDP","Data Not Available",0,0
+"0653603","Old Stine CDP","Y",65026,3756
+"0653882","Ono CDP","Data Not Available",0,22
+"0653910","Onyx CDP","Y",27462,574
+"0654092","Orangevale CDP","N",98158,35219
+"0654120","Orcutt CDP","N",108682,31284
+"0654218","Orick CDP","Y",43250,301
+"0654372","Orosi CDP","Y",49279,8679
+"0654388","Oroville East CDP","N",86932,7369
+"0654764","Pacheco CDP","N",100152,4657
+"0655044","Pajaro CDP","N",82083,2480
+"0655048","Pajaro Dunes CDP","Data Not Available",0,103
+"0655058","Pala CDP","N",90938,924
+"0655086","Palermo CDP","Y",47893,5440
+"0655422","Palo Verde CDP","Data Not Available",0,73
+"0655506","Panorama Heights CDP","Data Not Available",0,40
+"0655528","Paradise CDP","N",106250,211
+"0655728","Parklawn CDP","Y",70813,1574
+"0655751","Parksdale CDP","Y",55395,2980
+"0655800","Parkway CDP","Y",64380,15880
+"0656140","Patton Village CDP","Data Not Available",0,732
+"0656196","Paynes Creek CDP","Data Not Available",0,23
+"0656294","Pearsonville CDP","Data Not Available",0,0
+"0656476","Penngrove CDP","N",115826,2123
+"0656518","Penn Valley CDP","Y",62966,1197
+"0656756","Pescadero CDP","Data Not Available",0,478
+"0656798","Peters CDP","N",96786,702
+"0656854","Phillipsville CDP","Data Not Available",0,0
+"0656868","Philo CDP","Y",73603,41
+"0656870","Phoenix Lake CDP","N",78750,4505
+"0657036","Pike CDP","Data Not Available",0,110
+"0657134","Pine Flat CDP","Y",58095,205
+"0657148","Pine Grove CDP","Y",70675,3310
+"0657204","Pine Hills CDP","N",83791,3200
+"0657240","Pine Mountain Club CDP","Y",56681,2661
+"0657244","Pine Mountain Lake CDP","Y",68000,2758
+"0657260","Pine Valley CDP","N",124722,1646
+"0657302","Pi<U+00F1>on Hills CDP","Y",65160,7149
+"0657330","Pioneer CDP","Y",74276,1210
+"0657372","Piru CDP","N",96765,2283
+"0657512","Pixley CDP","Y",70574,3796
+"0657666","Platina CDP","Data Not Available",0,27
+"0657829","Plumas Lake CDP","N",114083,8424
+"0657960","Point Reyes Station CDP","Data Not Available",0,465
+"0658030","Pollock Pines CDP","Y",74190,6056
+"0658191","Poplar-Cotton Center CDP","Y",51893,2038
+"0658226","Port Costa CDP","Data Not Available",0,194
+"0658471","Potomac Park CDP","Y",45617,10634
+"0658478","Potrero CDP","Data Not Available",0,423
+"0658506","Potter Valley CDP","N",79844,611
+"0658814","Proberta CDP","Y",36926,475
+"0658870","Prunedale CDP","N",106442,19286
+"0658940","Pumpkin Center CDP","Data Not Available",0,511
+"0659220","Rail Road Flat CDP","N",85656,696
+"0659248","Rainbow CDP","N",85368,1793
+"0659290","Raisin City CDP","Y",54167,248
+"0659346","Ramona CDP","N",101023,22829
+"0659426","Rancho Calaveras CDP","N",91629,6619
+"0659503","Rancho Mission Viejo CDP","N",181111,11355
+"0659506","Rancho Murieta CDP","N",129767,5606
+"0659604","Rancho Tehama Reserve CDP","Y",43750,1102
+"0659668","Randsburg CDP","Data Not Available",0,102
+"0659896","Red Corral CDP","N",83929,1263
+"0659906","Redcrest CDP","Data Not Available",0,15
+"0660088","Redway CDP","Data Not Available",0,1276
+"0660214","Redwood Valley CDP","Y",53163,2117
+"0660279","Reliez Valley CDP","N",250001,3006
+"0660592","Richfield CDP","Data Not Available",0,253
+"0660606","Richgrove CDP","Y",54091,2136
+"0660705","Ridgecrest Heights CDP","Y",55000,355
+"0660970","Rio Oso CDP","N",172500,421
+"0661096","Riverdale CDP","Y",54250,2803
+"0661106","Riverdale Park CDP","Y",61802,998
+"0661108","Rivergrove CDP","N",80938,36
+"0662168","Robbins CDP","N",90375,309
+"0662200","Robinson Mill CDP","Data Not Available",0,78
+"0662490","Rodeo CDP","N",88819,8735
+"0662625","Rolling Hills CDP","N",91635,533
+"0662700","Rollingwood CDP","N",96808,3623
+"0662826","Rosamond CDP","N",77773,20835
+"0662854","Rosedale CDP","N",134697,19325
+"0663050","Rossmoor CDP","N",200833,11895
+"0663106","Rough and Ready CDP","N",100417,659
+"0663148","Round Valley CDP","Y",49844,523
+"0663168","Rouse CDP","Y",45071,1205
+"0663302","Rumsey CDP","Data Not Available",0,113
+"0663316","Running Springs CDP","N",85681,5043
+"0663386","Ruth CDP","Data Not Available",0,165
+"0663400","Rutherford CDP","Data Not Available",0,89
+"0664210","Salida CDP","N",91990,14457
+"0664252","Salmon Creek CDP","Data Not Available",0,28
+"0664294","Salton City CDP","Y",36915,6244
+"0664420","San Andreas CDP","Y",42231,2884
+"0664476","San Ardo CDP","Data Not Available",0,481
+"0667070","San Geronimo CDP","N",206375,562
+"0668112","San Lorenzo CDP","N",110495,29453
+"0668238","San Martin CDP","N",156292,7199
+"0668266","San Miguel CDP (San Luis Obispo County)","Y",76563,2956
+"0668308","San Pasqual CDP","N",138542,2014
+"0668434","San Simeon CDP","Y",54705,301
+"0669182","Santa Margarita CDP","Data Not Available",0,665
+"0670028","Santa Nella CDP","N",87375,1686
+"0670130","Santa Rosa Valley CDP","N",176389,2722
+"0670154","Santa Venetia CDP","N",138085,3937
+"0670182","Santa Ynez CDP","N",117500,4725
+"0670266","Saranap CDP","N",152821,5693
+"0670518","Scotia CDP","N",77500,565
+"0670712","Sea Ranch CDP","N",121731,1200
+"0670728","Searles Valley CDP","Y",65625,1698
+"0651890","North Gate CDP","N",204024,719
+"0652162","North Richmond CDP","N",82926,3935
+"0652302","North Shore CDP","Y",43208,3373
+"0661012","Ripley CDP","Y",27957,600
+"0662756","Romoland CDP","N",101000,2430
+"0652379","North Tustin CDP","N",186250,26038
+"0652610","Nubieber CDP","Data Not Available",0,69
+"0656042","Paskenta CDP","Data Not Available",0,61
+"0652624","Nuevo CDP","N",92443,6737
+"0653224","Oasis CDP","Y",36553,4455
+"0653294","Oceano CDP","Y",69448,7098
+"0653714","Olivehurst CDP","N",80477,19071
+"0653987","Orange Blossom CDP","N",86500,1210
+"0655296","Palo Cedro CDP","N",118542,3561
+"0663134","Round Mountain CDP","Y",55250,147
+"0655310","Paloma CDP","N",80085,448
+"0655604","Paradise Park CDP","Y",73640,647
+"0655842","Parkwood CDP","N",78194,2095
+"0656028","Pasatiempo CDP","N",165000,925
+"0670644","Seacliff CDP","N",121845,3488
+"0656120","Patterson Tract CDP","N",82500,1465
+"0656182","Paxton CDP","Data Not Available",0,0
+"0657828","Plumas Eureka CDP","N",88750,412
+"0658618","Prattville CDP","Y",54583,52
+"0656546","Penryn CDP","N",121302,1059
+"0656598","Pepperdine University CDP","N",179868,2772
+"0656786","Petaluma Center CDP","Y",74250,815
+"0656826","Phelan CDP","N",83759,18059
+"0657011","Pierpoint CDP","Data Not Available",0,98
+"0657568","Plainview CDP","Y",65938,519
+"0658422","Posey CDP","Data Not Available",0,0
+"0657070","Pine Canyon CDP","N",106284,2538
+"0657582","Planada CDP","Y",45588,3524
+"0657825","Pleasure Point CDP","N",117776,5813
+"0660928","Rio del Mar CDP","N",150313,8938
+"0658134","Ponderosa CDP","Data Not Available",0,64
+"0658436","Poso Park CDP","Data Not Available",0,0
+"0658456","Post Mountain CDP","Data Not Available",0,93
+"0664378","Salyer CDP","Data Not Available",0,465
+"0658758","Princeton CDP","Y",73958,422
+"0659052","Quartz Hill CDP","N",104017,10968
+"0663218","Rowland Heights CDP","N",85202,46787
+"0659080","Quincy CDP","N",87008,1580
+"0659115","Rackerby CDP","Y",51719,106
+"0660662","Richvale CDP","Y",73333,298
+"0659550","Rancho San Diego CDP","N",118431,22264
+"0659584","Rancho Santa Fe CDP","N",236429,2574
+"0666004","San Diego Country Estates CDP","N",134639,10142
+"0660370","Rexland Acres CDP","Y",54491,3667
+"0660706","Ridgemark CDP","N",127117,3051
+"0660942","Rio Linda CDP","N",96083,16951
+"0661124","River Pines CDP","Data Not Available",0,345
+"0662496","Rodriguez Camp CDP","Y",19250,61
+"0662860","Rose Hills CDP","N",123220,2485
+"0662910","Rosemont CDP","N",86178,23448
+"0664056","Sage CDP","N",88879,3474
+"0664308","Salton Sea Beach CDP","Data Not Available",0,198
+"0664392","Samoa CDP","Y",44569,163
+"0664462","San Antonio Heights CDP","N",144509,3479
+"0668140","San Lucas CDP","Y",54375,181
+"0668263","San Miguel CDP (Contra Costa County)","N",224219,3991
+"0670140","Santa Susana CDP","N",95329,983
+"0670322","Saticoy CDP","N",83775,1463
+"0670336","Sattley CDP","Data Not Available",0,0
+"0670966","Sequoia Crest CDP","Data Not Available",0,62
+"0671000","Sereno del Mar CDP","Data Not Available",0,110
+"0671078","Seville CDP","Y",47857,423
+"0671134","Shandon CDP","N",91389,1042
+"0671218","Shasta CDP","N",108500,1330
+"0671362","Shell Ridge CDP","N",250001,998
+"0671372","Shelter Cove CDP","Y",46066,764
+"0671414","Sheridan CDP","N",79732,1447
+"0671554","Shingle Springs CDP","N",109531,3488
+"0671568","Shingletown CDP","Y",74242,2188
+"0671680","Shoshone CDP","Data Not Available",0,18
+"0671774","Sierra Brooks CDP","Y",35236,538
+"0671778","Sierra City CDP","N",92543,213
+"0671834","Sierra Village CDP","Y",65938,143
+"0671848","Sierraville CDP","Data Not Available",0,233
+"0671918","Silverado CDP","N",90104,890
+"0671927","Silverado Resort CDP","N",167596,926
+"0671964","Silver Lakes CDP","N",111857,5789
+"0672086","Sisquoc CDP","Data Not Available",0,183
+"0672156","Sky Valley CDP","Y",47656,2437
+"0672282","Smartsville CDP","N",78664,198
+"0672338","Smith Corner CDP","Y",43854,423
+"0672380","Smith River CDP","N",100461,1270
+"0672408","Snelling CDP","Y",48125,265
+"0672478","Soda Bay CDP","N",96994,968
+"0672492","Soda Springs CDP","Data Not Available",0,174
+"0672632","Somis CDP","N",144018,1260
+"0672654","Sonoma State University CDP","Data Not Available",0,1957
+"0672688","Soquel CDP","N",114991,10691
+"0672772","Soulsbyville CDP","N",92996,2089
+"0672954","South Dos Palos CDP","Y",55288,1637
+"0673276","South San Gabriel CDP","Y",76921,8084
+"0673290","South San Jose Hills CDP","N",94740,17451
+"0673430","South Whittier CDP","N",98974,55201
+"0673554","Spaulding CDP","Data Not Available",0,393
+"0673612","Spreckels CDP","Data Not Available",0,189
+"0673654","Spring Garden CDP","Data Not Available",0,0
+"0673690","Spring Valley CDP (Lake County)","Y",43816,775
+"0673696","Spring Valley CDP (San Diego County)","N",104808,32215
+"0673700","Spring Valley Lake CDP","N",93040,10098
+"0673710","Springville CDP","N",141635,481
+"0673906","Stanford CDP","Y",70651,17958
+"0674021","Stebbins CDP","N",108056,1017
+"0674130","Stevenson Ranch CDP","N",146404,21317
+"0674144","Stevinson CDP","Data Not Available",0,119
+"0674172","Stinson Beach CDP","N",117000,366
+"0674186","Stirling City CDP","Y",56026,436
+"0675122","Stones Landing CDP","Data Not Available",0,102
+"0675252","Stratford CDP","Y",61090,1030
+"0675280","Strathmore CDP","Y",42705,3244
+"0675596","Sugarloaf Village CDP","Data Not Available",0,0
+"0675994","Sunnyside CDP","N",114500,5003
+"0676015","Sunnyside-Tahoe City CDP","N",121154,1658
+"0676040","Sunny Slopes CDP","N",250001,95
+"0677042","Sunol CDP","N",182250,931
+"0677308","Sun Village CDP","Y",68284,11009
+"0677430","Swall Meadows CDP","N",185913,433
+"0677700","Tahoe Vista CDP","N",98264,821
+"0677728","Tahoma CDP","N",89531,969
+"0677924","Tara Hills CDP","N",116415,4912
+"0677934","Tarina CDP","Data Not Available",0,0
+"0677960","Tarpey Village CDP","Y",57344,3125
+"0678008","Taylorsville CDP","Data Not Available",0,0
+"0678126","Temelec CDP","Y",73654,1696
+"0678162","Templeton CDP","N",114155,8608
+"0678176","Tennant CDP","Data Not Available",0,69
+"0678232","Terminous CDP","Y",72838,357
+"0678288","Terra Bella CDP","Y",62073,1658
+"0678336","Teviston CDP","Y",46914,1092
+"0678456","Thermal CDP","Data Not Available",0,1420
+"0678596","Thousand Palms CDP","N",80280,7662
+"0678652","Three Rocks CDP","N",85208,180
+"0678715","Timber Cove CDP","N",88750,181
+"0678750","Tipton CDP","Y",51389,2989
+"0678792","Tobin CDP","Data Not Available",0,0
+"0679030","Topaz CDP","Data Not Available",0,221
+"0680280","Traver CDP","Y",52188,384
+"0680476","Trinity Center CDP","Y",59063,301
+"0680483","Trinity Village CDP","N",83620,230
+"0680515","Trona CDP","Data Not Available",0,0
+"0680560","Trowbridge CDP","N",107083,243
+"0680763","Tuolumne City CDP","Y",60694,1404
+"0680882","Tuttle CDP","Data Not Available",0,69
+"0680952","Twain CDP","Data Not Available",0,414
+"0680966","Twain Harte CDP","N",87018,2373
+"0681050","Twin Lakes CDP (Santa Cruz County)","N",81288,4895
+"0681312","University of California-Merced CDP","Data Not Available",0,886
+"0681316","University of California-Santa Barbara CDP","Y",75000,11634
+"0681358","Upper Lake CDP","N",104936,1204
+"0681638","Valinda CDP","N",99979,21626
+"0681652","Vallecito CDP","Data Not Available",0,535
+"0681708","Valle Vista CDP","Y",61799,19263
+"0681736","Valley Center CDP","N",116620,10303
+"0681778","Valley Ford CDP","Data Not Available",0,0
+"0681792","Valley Home CDP","N",101875,208
+"0681869","Valley Ranch CDP","Data Not Available",0,42
+"0681925","Valley Wells CDP","Data Not Available",0,0
+"0681967","Val Verde CDP","N",109543,3074
+"0682086","Vandenberg Village CDP","N",104714,6793
+"0682334","Verdi CDP","Data Not Available",0,71
+"0682562","Victor CDP","Data Not Available",0,438
+"0682667","View Park-Windsor Hills CDP","N",120604,11744
+"0682786","Vina CDP","Y",41101,348
+"0682815","Vincent CDP","N",99157,15151
+"0682842","Vine Hill CDP","N",124528,3617
+"0682852","Vineyard CDP","N",108403,42645
+"0683085","Vista Santa Rosa CDP","Y",68476,2418
+"0683094","Volcano CDP","Data Not Available",0,183
+"0683108","Volta CDP","Data Not Available",0,188
+"0683262","Walker CDP","Y",47917,336
+"0683374","Walnut Grove CDP","N",88269,970
+"0683402","Walnut Park CDP","N",79205,15446
+"0683460","Warm Springs CDP","Y",75114,1502
+"0683570","Washington CDP","Data Not Available",0,124
+"0683626","Waterloo CDP","N",250001,886
+"0683794","Weaverville CDP","Y",73670,3198
+"0683906","Weitchpec CDP","Y",53125,87
+"0684004","Weott CDP","Data Not Available",0,84
+"0684116","West Athens CDP","N",77750,9064
+"0684144","West Carson CDP","N",95385,21909
+"0684385","Westhaven-Moonstone CDP","Y",63843,1374
+"0684592","Westmont CDP","Y",47899,34291
+"0684680","West Park CDP","Y",65556,1319
+"0684774","West Puente Valley CDP","N",86692,22198
+"0684780","West Rancho Dominguez CDP","N",81585,22560
+"0684921","West Whittier-Los Nietos CDP","N",101138,25459
+"0685208","Whitewater CDP","Y",76974,1254
+"0685222","Whitley Gardens CDP","Data Not Available",0,101
+"0685250","Whitmore CDP","Y",60625,204
+"0685614","Willowbrook CDP","Y",60386,21642
+"0685642","Willow Creek CDP","Y",43056,949
+"0685866","Wilsonia CDP","Data Not Available",0,32
+"0685880","Wilton CDP","N",171579,6198
+"0685894","Winchester CDP","Y",75353,3716
+"0685992","Winter Gardens CDP","N",94320,22003
+"0686076","Winton CDP","Y",58884,11429
+"0670798","Seeley CDP","Y",56917,1654
+"0686020","Winterhaven CDP","Data Not Available",0,11
+"0671246","Shaver Lake CDP","N",131875,355
+"0673794","Squaw Valley CDP","N",81094,3584
+"0680266","Tranquillity CDP","Y",61250,707
+"0671302","Sheep Ranch CDP","Data Not Available",0,0
+"0671932","Silver City CDP","Data Not Available",0,0
+"0675592","Sugarloaf Saw Mill CDP","Data Not Available",0,0
+"0672184","Sleepy Hollow CDP","N",196630,2644
+"0681302","University of California-Davis CDP","Y",17625,8158
+"0673167","South Monrovia Island CDP","N",109730,7072
+"0673178","South Oroville CDP","Y",64785,2811
+"0678470","Thermalito CDP","Y",53814,6645
+"0673388","South Taft CDP","Y",41875,2534
+"0673815","Squirrel Mountain Valley CDP","Data Not Available",0,1020
+"0673868","Stallion Springs CDP","N",83590,2215
+"0677588","Taft Heights CDP","Y",62125,1588
+"0680784","Tupman CDP","Data Not Available",0,175
+"0675154","Stonyford CDP","Data Not Available",0,98
+"0675315","Strawberry CDP (Marin County)","N",144130,5496
+"0677805","Tamalpais-Homestead Valley CDP","N",238158,12153
+"0678890","Tomales CDP","Data Not Available",0,192
+"0675322","Strawberry CDP (Tuolumne County)","Data Not Available",0,65
+"0675672","Sultana CDP","Y",42143,957
+"0683724","Waukena CDP","N",81500,77
+"0675714","Summerland CDP","N",133083,1248
+"0677378","Sutter CDP","N",94375,2671
+"0677595","Taft Mosswood CDP","Y",55526,1199
+"0677784","Talmage CDP","Y",48939,886
+"0677860","Tancred CDP","N",130375,77
+"0678050","Tecopa CDP","Y",26731,169
+"0684120","West Bishop CDP","N",117609,2697
+"0685551","Wilkerson CDP","N",92212,598
+"0678138","Temescal Valley CDP","N",119647,28560
+"0678568","Thornton CDP","Y",47917,815
+"0678638","Three Rivers CDP","N",83614,2307
+"0678932","Tonyville CDP","Data Not Available",0,417
+"0678949","Tooleville CDP","Y",25833,86
+"0678960","Topanga CDP","N",142553,8781
+"0679529","Toro Canyon CDP","N",177879,1736
+"0682072","Vandenberg AFB CDP","N",83096,3688
+"0680210","Trabuco Canyon CDP","N",221458,1378
+"0685587","Williams Canyon CDP","Data Not Available",0,54
+"0680364","Tres Pinos CDP","N",156250,965
+"0680896","Tuttletown CDP","N",82292,835
+"0683766","Wawona CDP","Y",70320,127
+"0681048","Twin Lakes CDP (Mono County)","Data Not Available",0,8
+"0681722","Valley Acres CDP","N",87407,437
+"0683863","Weedpatch CDP","Y",21450,2661
+"0683948","Weldon CDP","Y",27353,2525
+"0681890","Valley Springs CDP","Y",32004,972
+"0682929","Virginia Lakes CDP","Data Not Available",0,0
+"0683304","Wallace CDP","N",113462,743
+"0684732","West Point CDP","Y",68088,642
+"0683494","Warner Valley CDP","Data Not Available",0,0
+"0683730","Wautec CDP","Data Not Available",0,10
+"0684345","West Goshen CDP","N",110750,691
+"0684480","Westley CDP","Y",45833,721
+"0684578","West Modesto CDP","Y",61833,5633
+"0684536","West Menlo Park CDP","N",250001,3382
+"0684863","Westside CDP","Data Not Available",0,189
+"0684928","Westwood CDP","Data Not Available",0,769
+"0685086","Whitehawk CDP","Data Not Available",0,40
+"0685810","Wilseyville CDP","Y",41141,696
+"0686174","Wofford Heights CDP","Y",40168,2209
+"0686216","Woodacre CDP","N",225521,1574
+"0686244","Woodcrest CDP","N",139659,17111
+"0686380","Woodlands CDP","N",160694,2005
+"0686482","Woodville CDP","Y",45089,1768
+"0686496","Woody CDP","N",90625,110
+"0686594","Wrightwood CDP","N",78496,4907
+"0686678","Yankee Hill CDP","Y",76875,384
+"0686720","Yermo CDP","Y",56414,846
+"0686734","Yettem CDP","Data Not Available",0,106
+"0686804","Yolo CDP","Data Not Available",0,264
+"0686878","Yosemite Lakes CDP","N",100227,5095
+"0686916","Yosemite West CDP","Data Not Available",0,35
+"0687090","Zayante CDP","N",164234,366
+"0686912","Yosemite Valley CDP","Data Not Available",0,1848
+"0686230","Woodbridge CDP","N",100682,3868
+"0686489","Woodville Farm Labor Camp CDP","Y",48077,361

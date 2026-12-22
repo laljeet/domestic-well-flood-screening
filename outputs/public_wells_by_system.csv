@@ -1,0 +1,1028 @@
+"pwsid","system_name","system_type","system_match","wells","active","inactive","unknown"
+"CA1510040","KERN COUNTY WATER AGENCY","community","active_no_boundary",5,5,0,0
+"CA3610854",NA,"community","active_no_boundary",6,5,1,0
+"CA5400509","PANORAMA HEIGHTS PROP OWNERS","transient non-community","active_no_boundary",3,3,0,0
+"CA5401039","TULARE COUNTY CIVIC CENTER","non-transient non-community","active_no_boundary",3,3,0,0
+"CA5403145","JIREH PACKING GROUP - CUTLER","non-transient non-community","active_no_boundary",3,3,0,0
+"CA1500574","INDIAN HILLS RANCH CAMPGROUND","transient non-community","active_no_boundary",2,2,0,0
+"CA1502615","FRITO-LAY, INC. WATER SYSTEM","non-transient non-community","active_no_boundary",2,2,0,0
+"CA1502771","KERN ENERGY","non-transient non-community","active_no_boundary",2,2,0,0
+"CA1503209","SUPERIOR MUTUAL WATER COMPANY","non-transient non-community","active_no_boundary",2,2,0,0
+"CA1503521","PRIMEX FARMS WATER SYSTEM","non-transient non-community","active_no_boundary",4,2,2,0
+"CA1600050","CENTRAL VALLEY MEAT CO INC","non-transient non-community","active_no_boundary",5,2,3,0
+"CA1600258","KINGS COUNTRY CLUB","transient non-community","active_no_boundary",2,2,0,0
+"CA1600265","HICKEY PARK","transient non-community","active_no_boundary",3,2,1,0
+"CA1600303","KEENAN FARMS INC.","non-transient non-community","active_no_boundary",2,2,0,0
+"CA1600602","NICHOLS FARMS","non-transient non-community","active_no_boundary",3,2,1,0
+"CA1600603","HOMEGROWN COLD STORAGE","transient non-community","active_no_boundary",2,2,0,0
+"CA5400511","POSO PARK ASSN","transient non-community","active_no_boundary",2,2,0,0
+"CA5400513","CALIFORNIA HOT SPRINGS WATER COMPANY","transient non-community","active_no_boundary",2,2,0,0
+"CA5400543","SUGARLOAF VILLAGE MUTUAL WATER COMPANY","transient non-community","active_no_boundary",3,2,1,0
+"CA5400703","QUAIL VALLEY RECREATIONAL VILLAGE","transient non-community","active_no_boundary",2,2,0,0
+"CA5400724","PANORAMA PARK FIRE PRO CO","transient non-community","active_no_boundary",2,2,0,0
+"CA5400756","LAZY J RANCH MOTEL","transient non-community","active_no_boundary",3,2,1,0
+"CA5400823","BALCH PARK","transient non-community","active_no_boundary",2,2,0,0
+"CA5400898","MONTECITO SEQUOIA LODGE","transient non-community","active_no_boundary",5,2,3,0
+"CA5400921","CEDAR SLOPE MUTUAL WATER COMPANY","transient non-community","active_no_boundary",2,2,0,0
+"CA5400951","MOONEY GROVE PARK","transient non-community","active_no_boundary",4,2,2,0
+"CA5400959","RM PYLES BOYS CAMP","transient non-community","active_no_boundary",2,2,0,0
+"CA5401010","BSA-CAMP WHITSETT","transient non-community","active_no_boundary",2,2,0,0
+"CA5401033","HORIZON NUT LLC","non-transient non-community","active_no_boundary",2,2,0,0
+"CA5402050","MILK SPECIALTIES GLOBAL","non-transient non-community","active_no_boundary",2,2,0,0
+"CA5403031","SUN PACIFIC - TULARE","non-transient non-community","active_no_boundary",2,2,0,0
+"CA5403082","GIUMARRA BROS FRUIT CO","transient non-community","active_no_boundary",2,2,0,0
+"CA5403135","HARTLAND WATER COMPANY","transient non-community","active_no_boundary",2,2,0,0
+"CA1010029",NA,"community","active_no_boundary",1,1,0,0
+"CA1500090","FAMOSO INN WATER SYSTEM","transient non-community","active_no_boundary",1,1,0,0
+"CA1500517","STOCO MUTUAL WATER COMPANY","non-transient non-community","active_no_boundary",1,1,0,0
+"CA1502029","CAL TRANS BUTTONWILLOW SFTY RSRA","transient non-community","active_no_boundary",2,1,1,0
+"CA1502217","BETHEL IN THE HILLS - PCG CAMP","transient non-community","active_no_boundary",1,1,0,0
+"CA1502575","USFS - FULTON WORK CENTER","transient non-community","active_no_boundary",1,1,0,0
+"CA1502580","GRANITE CONSTRUCTION WATER SYSTEM","non-transient non-community","active_no_boundary",2,1,1,0
+"CA1502581","SUNVIEW COLD STORAGE WATER SYSTEM","non-transient non-community","active_no_boundary",1,1,0,0
+"CA1502682","USFS - PARADISE COVE CAMPGROUND","transient non-community","active_no_boundary",1,1,0,0
+"CA1502683","USFS - SOUTH FORK RECREATION AREA","transient non-community","active_no_boundary",1,1,0,0
+"CA1502687","USFS - HUNGRY & BOULDER GULCH CAMPGROUND","transient non-community","active_no_boundary",1,1,0,0
+"CA1502691","WILDLAND TRAINING CENTER","non-transient non-community","active_no_boundary",1,1,0,0
+"CA1502697","AIRSTREAMS RENEWABLES","non-transient non-community","active_no_boundary",1,1,0,0
+"CA1502799","BEAR MOUNTAIN TRUCK STOP","transient non-community","active_no_boundary",1,1,0,0
+"CA1502820","FLYING J TRAVEL PLAZA","non-transient non-community","active_no_boundary",2,1,1,0
+"CA1502826","FAMOSO FUEL STOP","transient non-community","active_no_boundary",2,1,1,0
+"CA1503104","BURTCH CONSTRUCTION","non-transient non-community","active_no_boundary",1,1,0,0
+"CA1503194","PARADISE WATER SYSTEM","non-transient non-community","active_no_boundary",1,1,0,0
+"CA1503215","FAMOSO RACEWAY, SMOKERS INC.","transient non-community","active_no_boundary",1,1,0,0
+"CA1503219","HASSON O S","transient non-community","active_no_boundary",1,1,0,0
+"CA1503231","FOUR WINDS WATER SYSTEM","transient non-community","active_no_boundary",1,1,0,0
+"CA1503249","BUTTONWILLOW RACEWAY PARK CLASSIC","transient non-community","active_no_boundary",1,1,0,0
+"CA1503305","EL TACO LOCO","transient non-community","active_no_boundary",1,1,0,0
+"CA1503310","RANCHO RIO EQUESTRIAN CENTER","transient non-community","active_no_boundary",1,1,0,0
+"CA1503330","GCG WATER SYSTEM","non-transient non-community","active_no_boundary",1,1,0,0
+"CA1503336","GOLDEN EMPIRE CONCRETE COMPANY","non-transient non-community","active_no_boundary",1,1,0,0
+"CA1503350","TEHACHAPI VALLEY UNITED METHODIST CHURCH","transient non-community","active_no_boundary",1,1,0,0
+"CA1503373","SOUTH FORK WOMENS CLUB, INC.","transient non-community","active_no_boundary",1,1,0,0
+"CA1503374","MARKO ZANINOVICH, INC. - POND ROAD","non-transient non-community","active_no_boundary",1,1,0,0
+"CA1503398","COUNTRYSIDE MKT & RESTRN-119","transient non-community","active_no_boundary",1,1,0,0
+"CA1503537","HOLLIDAY ROCK PLANT #2","transient non-community","active_no_boundary",2,1,1,0
+"CA1503543","SUMMIT INDUSTRIAL PARK WATER SYSTEM","non-transient non-community","active_no_boundary",1,1,0,0
+"CA1503565","MURRAY FAMILY FARMS AT GENERAL BEALE RD","transient non-community","active_no_boundary",1,1,0,0
+"CA1503570","MURRAY FAMILY FARMS AT COPUS ROAD","transient non-community","active_no_boundary",1,1,0,0
+"CA1503578","SUNNYGEM HULLING & SHELLING OPERATIONS","transient non-community","active_no_boundary",1,1,0,0
+"CA1503623","JAKOV DULCICH & SONS WATER SYSTEM","transient non-community","active_no_boundary",2,1,1,0
+"CA1503642","WEEKS ROSES WATER SYSTEM","non-transient non-community","active_no_boundary",1,1,0,0
+"CA1503646","CHRISTIAN LIFE ASSEMBLY WATER SYSTEM","transient non-community","active_no_boundary",1,1,0,0
+"CA1503648","GRACE COMMUNITY CHURCH WATER SYSTEM","transient non-community","active_no_boundary",1,1,0,0
+"CA1503649","DALE DAVIS - ENOS LANE FACILITY","transient non-community","active_no_boundary",1,1,0,0
+"CA1503650","DIRTY BIRD H2O","transient non-community","active_no_boundary",1,1,0,0
+"CA1503651","TEHACHAPI WINE AND CATTLE CO.","transient non-community","active_no_boundary",1,1,0,0
+"CA1503652","JOSEPH COLD STORAGE LLC","non-transient non-community","active_no_boundary",1,1,0,0
+"CA1503653","M & L COLD STORAGE WATER SYSTEM","non-transient non-community","active_no_boundary",1,1,0,0
+"CA1503654","COUNTRYSIDE MKT & RESTRNT - COMANCHE","transient non-community","active_no_boundary",1,1,0,0
+"CA1503658","CROSSOVER CHURCH OF ROSEDALE WS","transient non-community","active_no_boundary",1,1,0,0
+"CA1503666","NEW LEGEND LOGISTICS","non-transient non-community","active_no_boundary",1,1,0,0
+"CA1503671","SUNNYGEM JUICE PLANT","non-transient non-community","active_no_boundary",2,1,1,0
+"CA1503676","COUNTRYSIDE MKT & RESTRNT - BEAR MTN","transient non-community","active_no_boundary",1,1,0,0
+"CA1503681","COLUMBINE VINEYARDS PLANT 1 WATER SYSTEM","non-transient non-community","active_no_boundary",1,1,0,0
+"CA1503686","MILLENNIUM PACIFIC GREENHOUSES","non-transient non-community","active_no_boundary",1,1,0,0
+"CA1503689","COPUS ROAD LLC","transient non-community","active_no_boundary",1,1,0,0
+"CA1504000","FAMOSO NUT COMPANY","non-transient non-community","active_no_boundary",1,1,0,0
+"CA1504001","WONDERFUL NURSERIES, LLC","non-transient non-community","active_no_boundary",2,1,1,0
+"CA1504002","JASMINE VINEYARDS","transient non-community","active_no_boundary",1,1,0,0
+"CA1504003","KERN RIDGE GROWERS","non-transient non-community","active_no_boundary",1,1,0,0
+"CA1504005","M & L OFFICE","non-transient non-community","active_no_boundary",1,1,0,0
+"CA1504006","CENTRAL VALLEY EGGS, LLC","non-transient non-community","active_no_boundary",1,1,0,0
+"CA1504007","JASMINE VINEYARDS COLD STORAGE","non-transient non-community","active_no_boundary",1,1,0,0
+"CA1504008","SUN PACIFIC SHIPPERS - DELANO","non-transient non-community","active_no_boundary",1,1,0,0
+"CA1504009","ARCO AMPM #42924","transient non-community","active_no_boundary",1,1,0,0
+"CA1504012","RS UTILITIES WATER SYSTEM","non-transient non-community","active_no_boundary",1,1,0,0
+"CA1600022","WESTSIDE HARVESTING, LLC","non-transient non-community","active_no_boundary",1,1,0,0
+"CA1600029","BURRIS PARK","transient non-community","active_no_boundary",1,1,0,0
+"CA1600032","KINGS REST MOTEL","transient non-community","active_no_boundary",1,1,0,0
+"CA1600255","OVERLAND STOCKYARD","transient non-community","active_no_boundary",2,1,1,0
+"CA1600256","CESAR AREVALO RENTALS","transient non-community","active_no_boundary",1,1,0,0
+"CA1600261","FARMERS MINI MART","transient non-community","active_no_boundary",1,1,0,0
+"CA1600264","WESTSIDE LOCKERS","transient non-community","active_no_boundary",1,1,0,0
+"CA1600270","KINGSTON-LATON PARK","transient non-community","active_no_boundary",1,1,0,0
+"CA1600274","KWIK BREAK DELI MART","transient non-community","active_no_boundary",1,1,0,0
+"CA1600275","GRANGEVILLE MARKET","transient non-community","active_no_boundary",1,1,0,0
+"CA1600282","A & M LIVESTOCK AUCTION","transient non-community","active_no_boundary",1,1,0,0
+"CA1600290","LA FUENTE MARKET II(WA)","transient non-community","active_no_boundary",1,1,0,0
+"CA1600604","WARMERDAM PACKING LLC","transient non-community","active_no_boundary",4,1,3,0
+"CA1600605","BAKER COMMODITIES INC.","non-transient non-community","active_no_boundary",2,1,1,0
+"CA1600607","HANFORD FIRST BAPTIST CHURCH","transient non-community","active_no_boundary",1,1,0,0
+"CA1600608","WSL - SURF RANCH","transient non-community","active_no_boundary",1,1,0,0
+"CA1600609","NETTO AG INC.","non-transient non-community","active_no_boundary",1,1,0,0
+"CA1900976",NA,"transient non-community","active_no_boundary",1,1,0,0
+"CA5400541","PORTERVILLE CITRUS RAYO","non-transient non-community","active_no_boundary",2,1,1,0
+"CA5400549","KINGS RIVER RV RESORT, LLC","transient non-community","active_no_boundary",1,1,0,0
+"CA5400552","STONY CREEK LODGE","transient non-community","active_no_boundary",1,1,0,0
+"CA5400581","SPEAR CREEK CABIN OWNERS ASSOC","transient non-community","active_no_boundary",2,1,1,0
+"CA5400598","MCNALLY'S FAIRVIEW LODGE","transient non-community","active_no_boundary",1,1,0,0
+"CA5400722","SUGARLOAF MUTUAL WATER COMPANY","transient non-community","active_no_boundary",2,1,1,0
+"CA5400736","RMRC-LOWER COFFEE CAMP DAY USE","transient non-community","active_no_boundary",1,1,0,0
+"CA5400737","ST ANTHONY RETREAT CENTER","transient non-community","active_no_boundary",1,1,0,0
+"CA5400738","RMRC-WISHON CAMPGROUND","transient non-community","active_no_boundary",1,1,0,0
+"CA5400751","THREE RIVERS HIDEAWAY","transient non-community","active_no_boundary",1,1,0,0
+"CA5400760","RMRC-BELKNAP CAMPGROUND","transient non-community","active_no_boundary",1,1,0,0
+"CA5400766","RMRC-QUAKING ASPEN CAMPGROUND","transient non-community","active_no_boundary",1,1,0,0
+"CA5400838","THREE RIVERS VILLAGE","non-transient non-community","active_no_boundary",2,1,1,0
+"CA5400848","RMRC-HEADQUARTERS CAMPGROUND","transient non-community","active_no_boundary",1,1,0,0
+"CA5400863","RMRC-CAMP 3 CAMPGROUND","transient non-community","active_no_boundary",1,1,0,0
+"CA5400868","RMRC-FAIRVIEW CAMPGROUND","transient non-community","active_no_boundary",1,1,0,0
+"CA5400887","PARK INVESTMENTS WATER SYSTEM","non-transient non-community","active_no_boundary",2,1,1,0
+"CA5400889","RMRC-STONY CREEK CAMPGROUND","transient non-community","active_no_boundary",1,1,0,0
+"CA5400890","RMRC-FIR & COVE GROUP CAMPGROUNDS","transient non-community","active_no_boundary",2,1,1,0
+"CA5400894","CAMP SAN JOAQUIN","transient non-community","active_no_boundary",1,1,0,0
+"CA5400916","SIERRA MASONIC  WATER CO","transient non-community","active_no_boundary",1,1,0,0
+"CA5400942","RMRC-REDWOOD MEADOW CAMPGROUND","transient non-community","active_no_boundary",1,1,0,0
+"CA5400945","RMRC-COY FLAT CAMPGROUND","transient non-community","active_no_boundary",1,1,0,0
+"CA5400961","SEQUOIA MEADOW CHRISTIAN CAMP","transient non-community","active_no_boundary",1,1,0,0
+"CA5400969","POLYMERPAK","non-transient non-community","active_no_boundary",2,1,1,0
+"CA5400984","SUCCESS MARKET","transient non-community","active_no_boundary",1,1,0,0
+"CA5400987","COWPUNCHERS FOUNTAIN SPRINGS","transient non-community","active_no_boundary",1,1,0,0
+"CA5401022","THREE RIVERS GOLF & SPIRITS, INC.","transient non-community","active_no_boundary",1,1,0,0
+"CA5401048","KINGS RIVER GOLF COURSE","transient non-community","active_no_boundary",1,1,0,0
+"CA5401049","CAMP WILDERNESS","transient non-community","active_no_boundary",1,1,0,0
+"CA5401063","THARP REAL PROPERTIES","transient non-community","active_no_boundary",2,1,1,0
+"CA5401089","RMRC-ESHOM CAMPGROUND","transient non-community","active_no_boundary",1,1,0,0
+"CA5402013","SUN PACIFIC SHIPPERS LP - EXETER","non-transient non-community","active_no_boundary",1,1,0,0
+"CA5402016","RMRC-HOSPITAL FLAT CAMPGROUND","transient non-community","active_no_boundary",1,1,0,0
+"CA5402017","RMRC-GOLDLEDGE CAMPGROUND","transient non-community","active_no_boundary",1,1,0,0
+"CA5402024","KINGS RIVER MARKET","transient non-community","active_no_boundary",2,1,1,0
+"CA5402031","PREET MARKET","transient non-community","active_no_boundary",1,1,0,0
+"CA5402037","THREE RIVERS LIBRARY","transient non-community","active_no_boundary",2,1,1,0
+"CA5402056","PEOPLE'S MARKET & DELI","transient non-community","active_no_boundary",2,1,1,0
+"CA5403001","LOWER SPRINGS WATER CO","transient non-community","active_no_boundary",1,1,0,0
+"CA5403032","MONROVIA NURSERY","non-transient non-community","active_no_boundary",2,1,1,0
+"CA5403039","TEAPOT DOME WATER CO","transient non-community","active_no_boundary",1,1,0,0
+"CA5403053","NS MINI MART","transient non-community","active_no_boundary",2,1,1,0
+"CA5403072","MOUNTAIN AIRE MUTUAL WATER COMPANY","transient non-community","active_no_boundary",1,1,0,0
+"CA5403080","LEGACY PACKING AND COLD STORAGE","non-transient non-community","active_no_boundary",3,1,2,0
+"CA5403081","PETERS FRUIT FARMS, INC","non-transient non-community","active_no_boundary",1,1,0,0
+"CA5403088","KENNEDY MEADOWS GENERAL STORE","transient non-community","active_no_boundary",1,1,0,0
+"CA5403090","GAS N GRAB","transient non-community","active_no_boundary",1,1,0,0
+"CA5403102","FAMILY TREE FARMS-TRAVER","transient non-community","active_no_boundary",2,1,1,0
+"CA5403105","THE BARN","transient non-community","active_no_boundary",1,1,0,0
+"CA5403109","RMRC-UPPER COFFEE CAMP DAY USE","transient non-community","active_no_boundary",2,1,1,0
+"CA5403116","CORRAL CREEK RESORT","transient non-community","active_no_boundary",1,1,0,0
+"CA5403120","PANADERIA LA CABANA","transient non-community","active_no_boundary",1,1,0,0
+"CA5403122","GRIFFIN FOOD AND GAS","transient non-community","active_no_boundary",1,1,0,0
+"CA5403127","MONROVIA NURSERY - VENICE HILLS","non-transient non-community","active_no_boundary",1,1,0,0
+"CA5403139","TREEHOUSE CALIFORNIA ALMONDS LLC","non-transient non-community","active_no_boundary",1,1,0,0
+"CA5403140","MONARCH NUT COMPANY","non-transient non-community","active_no_boundary",2,1,1,0
+"CA5403141","HELLWIG PRODUCTS COMPANY INC","non-transient non-community","active_no_boundary",1,1,0,0
+"CA5403148","COURAGE TO CHANGE","non-transient non-community","active_no_boundary",1,1,0,0
+"CA5403152","MOUNTAIN VIEW COLD STORAGE","non-transient non-community","active_no_boundary",2,1,1,0
+"CA5403153","CIRCLE J - NORRIS RANCH","transient non-community","active_no_boundary",1,1,0,0
+"CA5403159","MANNY WATER SYSTEM","transient non-community","active_no_boundary",2,1,1,0
+"CA5403205","PENA'S DISPOSAL SERVICES","non-transient non-community","active_no_boundary",1,1,0,0
+"CA5403207","SUN VALLEY PACKING","transient non-community","active_no_boundary",1,1,0,0
+"CA5403214","THREE RIVERS HISTORICAL MUSEUM","transient non-community","active_no_boundary",2,1,1,0
+"CA5410510","NPS-BUCKEYE FLAT","transient non-community","active_no_boundary",1,1,0,0
+"CA5410511","NPS-HOSPITAL ROCK","transient non-community","active_no_boundary",1,1,0,0
+"CA5410512","NPS-POTWISHA","transient non-community","active_no_boundary",1,1,0,0
+"CA5410520","NPS-PINEWOOD WATER SYSTEM","transient non-community","active_no_boundary",1,1,0,0
+"CA1010007",NA,"community","active_no_boundary",1,0,1,0
+"CA1502561","CHEVRON SAN JOAQUIN","non-transient non-community","active_no_boundary",1,0,1,0
+"CA1502763","CLEAN HARBORS BUTTONWILLOW, LLC.","non-transient non-community","active_no_boundary",2,0,2,0
+"CA1503558","SHEPHERD OF THE MOUNTAINS LUTHERAN CHURC","transient non-community","active_no_boundary",1,0,1,0
+"CA1900767",NA,"community","active_no_boundary",2,0,2,0
+"CA5403200","SEQUOIA COFFEE & KITCHEN","transient non-community","active_no_boundary",1,0,1,0
+"CA5410517","NPS-COLD SPRINGS",NA,"active_no_boundary",1,0,0,1
+"CA1502194",NA,"transient non-community","inactive_system",1,1,0,0
+"CA5400546",NA,"transient non-community","inactive_system",1,1,0,0
+"CA5400759",NA,"transient non-community","inactive_system",2,1,1,0
+"CA0000202",NA,"community","inactive_system",1,0,0,1
+"CA1500026",NA,"community","inactive_system",1,0,0,1
+"CA1500499",NA,"community","inactive_system",1,0,0,1
+"CA1600001",NA,"community","inactive_system",1,0,0,1
+"CA1600019",NA,"community","inactive_system",2,0,0,2
+"CA1600044",NA,"transient non-community","inactive_system",1,0,0,1
+"CA1600232",NA,"community","inactive_system",1,0,0,1
+"CA1600238",NA,"non-transient non-community","inactive_system",1,0,0,1
+"CA1600267",NA,"transient non-community","inactive_system",1,0,0,1
+"CA1600285",NA,"community","inactive_system",1,0,0,1
+"CA1600297",NA,"community","inactive_system",1,0,0,1
+"CA1600298",NA,"community","inactive_system",1,0,0,1
+"CA1600302",NA,"transient non-community","inactive_system",1,0,0,1
+"CA1600503",NA,"community","inactive_system",1,0,0,1
+"CA5400554",NA,"community","inactive_system",1,0,0,1
+"CA5400562",NA,"non-transient non-community","inactive_system",1,0,0,1
+"CA5400564",NA,"non-transient non-community","inactive_system",1,0,0,1
+"CA5400565",NA,"community","inactive_system",1,0,0,1
+"CA5400571",NA,"community","inactive_system",1,0,0,1
+"CA5400572",NA,"transient non-community","inactive_system",1,0,0,1
+"CA5400573",NA,"community","inactive_system",1,0,0,1
+"CA5400574",NA,"community","inactive_system",1,0,0,1
+"CA5400576",NA,"community","inactive_system",1,0,0,1
+"CA5400587",NA,"non-transient non-community","inactive_system",1,0,0,1
+"CA5400599",NA,"community","inactive_system",1,0,0,1
+"CA5400603",NA,"community","inactive_system",2,0,0,2
+"CA5400606",NA,"transient non-community","inactive_system",1,0,0,1
+"CA5400612",NA,"community","inactive_system",1,0,0,1
+"CA5400619",NA,"community","inactive_system",1,0,0,1
+"CA5400633",NA,"transient non-community","inactive_system",1,0,0,1
+"CA5400661",NA,"transient non-community","inactive_system",1,0,0,1
+"CA5400667",NA,"community","inactive_system",1,0,0,1
+"CA5400681",NA,"community","inactive_system",1,0,0,1
+"CA5400706",NA,"community","inactive_system",1,0,0,1
+"CA5400712",NA,"community","inactive_system",1,0,0,1
+"CA5400727",NA,"transient non-community","inactive_system",1,0,0,1
+"CA5400729",NA,"transient non-community","inactive_system",1,0,0,1
+"CA5400788",NA,"community","inactive_system",1,0,0,1
+"CA5400802",NA,"transient non-community","inactive_system",1,0,0,1
+"CA5400803",NA,"community","inactive_system",1,0,0,1
+"CA5400807",NA,"community","inactive_system",1,0,0,1
+"CA5400818",NA,"transient non-community","inactive_system",1,0,0,1
+"CA5400825",NA,"non-transient non-community","inactive_system",1,0,0,1
+"CA5400833",NA,"transient non-community","inactive_system",2,0,0,2
+"CA5400839",NA,"non-transient non-community","inactive_system",1,0,0,1
+"CA5400841",NA,"transient non-community","inactive_system",1,0,0,1
+"CA5400842",NA,"transient non-community","inactive_system",1,0,0,1
+"CA5400843",NA,"non-transient non-community","inactive_system",1,0,0,1
+"CA5400849",NA,"transient non-community","inactive_system",1,0,0,1
+"CA5400851",NA,"non-transient non-community","inactive_system",1,0,0,1
+"CA5400852",NA,"community","inactive_system",1,0,0,1
+"CA5400857",NA,"non-transient non-community","inactive_system",1,0,0,1
+"CA5400859",NA,"non-transient non-community","inactive_system",1,0,0,1
+"CA5400867",NA,"transient non-community","inactive_system",1,0,0,1
+"CA5400870",NA,"transient non-community","inactive_system",1,0,0,1
+"CA5400871",NA,"transient non-community","inactive_system",1,0,0,1
+"CA5400897",NA,"community","inactive_system",1,0,0,1
+"CA5400900",NA,"transient non-community","inactive_system",1,0,0,1
+"CA5400901",NA,"transient non-community","inactive_system",1,0,0,1
+"CA5400927",NA,"community","inactive_system",1,0,0,1
+"CA5400931",NA,"transient non-community","inactive_system",1,0,0,1
+"CA5400978",NA,"transient non-community","inactive_system",1,0,0,1
+"CA5400979",NA,"non-transient non-community","inactive_system",1,0,0,1
+"CA5400980",NA,"non-transient non-community","inactive_system",1,0,0,1
+"CA5400981",NA,"non-transient non-community","inactive_system",1,0,0,1
+"CA5400982",NA,"transient non-community","inactive_system",1,0,0,1
+"CA5401058",NA,"non-transient non-community","inactive_system",1,0,0,1
+"CA5401059",NA,"non-transient non-community","inactive_system",1,0,0,1
+"CA5401070",NA,"transient non-community","inactive_system",1,0,0,1
+"CA5401075",NA,"transient non-community","inactive_system",1,0,0,1
+"CA5403044",NA,"transient non-community","inactive_system",1,0,0,1
+"CA5403058",NA,"transient non-community","inactive_system",1,0,0,1
+"CA5403059",NA,"transient non-community","inactive_system",1,0,0,1
+"CA5403069",NA,"transient non-community","inactive_system",2,0,0,2
+"CA5403075",NA,"transient non-community","inactive_system",1,0,0,1
+"CA5403101",NA,"non-transient non-community","inactive_system",1,0,0,1
+"CA5402055",NA,"transient non-community","non_public",4,4,0,0
+"CA5403054",NA,"non-transient non-community","non_public",4,3,1,0
+"CA1503389",NA,"non-transient non-community","non_public",2,2,0,0
+"CA1503431",NA,"non-transient non-community","non_public",2,2,0,0
+"CA1510004",NA,"community","non_public",4,2,2,0
+"CA1600296",NA,"non-transient non-community","non_public",2,2,0,0
+"CA5400638",NA,"non-transient non-community","non_public",2,2,0,0
+"CA5400895",NA,"transient non-community","non_public",2,2,0,0
+"CA5400966",NA,"community","non_public",2,2,0,0
+"CA5403010",NA,"non-transient non-community","non_public",2,2,0,0
+"CA5403046",NA,"transient non-community","non_public",2,2,0,0
+"CA5410033",NA,"community","non_public",3,2,1,0
+"CA5410054",NA,"transient non-community","non_public",2,2,0,0
+"CA1500373",NA,"community","non_public",1,1,0,0
+"CA1500380",NA,"community","non_public",1,1,0,0
+"CA1500408",NA,"community","non_public",1,1,0,0
+"CA1500426",NA,"community","non_public",1,1,0,0
+"CA1500442",NA,"community","non_public",1,1,0,0
+"CA1500455",NA,"community","non_public",2,1,1,0
+"CA1500461",NA,"community","non_public",1,1,0,0
+"CA1500508",NA,"community","non_public",1,1,0,0
+"CA1500511",NA,"community","non_public",1,1,0,0
+"CA1502004",NA,"transient non-community","non_public",1,1,0,0
+"CA1502008",NA,"transient non-community","non_public",1,1,0,0
+"CA1502017",NA,"non-transient non-community","non_public",1,1,0,0
+"CA1502033",NA,"transient non-community","non_public",1,1,0,0
+"CA1502084",NA,"transient non-community","non_public",1,1,0,0
+"CA1502093",NA,"transient non-community","non_public",1,1,0,0
+"CA1502142",NA,"transient non-community","non_public",1,1,0,0
+"CA1502153",NA,"transient non-community","non_public",1,1,0,0
+"CA1502158",NA,"transient non-community","non_public",1,1,0,0
+"CA1502163",NA,"non-transient non-community","non_public",1,1,0,0
+"CA1502181",NA,"non-transient non-community","non_public",1,1,0,0
+"CA1502222",NA,"transient non-community","non_public",1,1,0,0
+"CA1502232",NA,"community","non_public",1,1,0,0
+"CA1502244",NA,"non-transient non-community","non_public",1,1,0,0
+"CA1502247",NA,"community","non_public",1,1,0,0
+"CA1502273",NA,"non-transient non-community","non_public",1,1,0,0
+"CA1502398",NA,"non-transient non-community","non_public",1,1,0,0
+"CA1502413",NA,"transient non-community","non_public",1,1,0,0
+"CA1502549",NA,"community","non_public",2,1,1,0
+"CA1502556",NA,"transient non-community","non_public",1,1,0,0
+"CA1502597",NA,"community","non_public",1,1,0,0
+"CA1502664",NA,"non-transient non-community","non_public",2,1,0,1
+"CA1502666",NA,"community","non_public",1,1,0,0
+"CA1502685",NA,"transient non-community","non_public",2,1,1,0
+"CA1502745",NA,"transient non-community","non_public",1,1,0,0
+"CA1503102",NA,"non-transient non-community","non_public",2,1,1,0
+"CA1503206",NA,"transient non-community","non_public",1,1,0,0
+"CA1503210",NA,"transient non-community","non_public",1,1,0,0
+"CA1503256",NA,"non-transient non-community","non_public",1,1,0,0
+"CA1503274",NA,"transient non-community","non_public",1,1,0,0
+"CA1503292",NA,"non-transient non-community","non_public",1,1,0,0
+"CA1503361",NA,"non-transient non-community","non_public",1,1,0,0
+"CA1503482",NA,"community","non_public",1,1,0,0
+"CA1503585",NA,"transient non-community","non_public",1,1,0,0
+"CA1503667",NA,"transient non-community","non_public",1,1,0,0
+"CA1503670",NA,"transient non-community","non_public",1,1,0,0
+"CA1503675",NA,"non-transient non-community","non_public",1,1,0,0
+"CA1504004",NA,"non-transient non-community","non_public",1,1,0,0
+"CA1600007",NA,"community","non_public",1,1,0,0
+"CA1600008",NA,"non-transient non-community","non_public",3,1,2,0
+"CA1600010",NA,"community","non_public",1,1,0,0
+"CA1600031",NA,"community","non_public",1,1,0,0
+"CA1600048",NA,"non-transient non-community","non_public",1,1,0,0
+"CA1600240",NA,"transient non-community","non_public",1,1,0,0
+"CA1600601",NA,"non-transient non-community","non_public",1,1,0,0
+"CA5400507",NA,"transient non-community","non_public",1,1,0,0
+"CA5400523",NA,"community","non_public",2,1,1,0
+"CA5400527",NA,"community","non_public",1,1,0,0
+"CA5400551",NA,"community","non_public",1,1,0,0
+"CA5400555",NA,"non-transient non-community","non_public",1,1,0,0
+"CA5400570",NA,"community","non_public",1,1,0,0
+"CA5400580",NA,"community","non_public",1,1,0,0
+"CA5400600",NA,"community","non_public",1,1,0,0
+"CA5400611",NA,"community","non_public",1,1,0,0
+"CA5400636",NA,"non-transient non-community","non_public",2,1,1,0
+"CA5400639",NA,"non-transient non-community","non_public",1,1,0,0
+"CA5400651",NA,"community","non_public",1,1,0,0
+"CA5400655",NA,"community","non_public",1,1,0,0
+"CA5400657",NA,"non-transient non-community","non_public",1,1,0,0
+"CA5400699",NA,"non-transient non-community","non_public",1,1,0,0
+"CA5400735",NA,"community","non_public",1,1,0,0
+"CA5400761",NA,"transient non-community","non_public",1,1,0,0
+"CA5400762",NA,"transient non-community","non_public",1,1,0,0
+"CA5400763",NA,"transient non-community","non_public",1,1,0,0
+"CA5400767",NA,"community","non_public",1,1,0,0
+"CA5400772",NA,"transient non-community","non_public",1,1,0,0
+"CA5400774",NA,"transient non-community","non_public",2,1,1,0
+"CA5400811",NA,"transient non-community","non_public",1,1,0,0
+"CA5400820",NA,"transient non-community","non_public",1,1,0,0
+"CA5400827",NA,"transient non-community","non_public",1,1,0,0
+"CA5400844",NA,"non-transient non-community","non_public",1,1,0,0
+"CA5400846",NA,"non-transient non-community","non_public",2,1,1,0
+"CA5400873",NA,"non-transient non-community","non_public",1,1,0,0
+"CA5400896",NA,"transient non-community","non_public",1,1,0,0
+"CA5400907",NA,"transient non-community","non_public",1,1,0,0
+"CA5400924",NA,"transient non-community","non_public",1,1,0,0
+"CA5400975",NA,"transient non-community","non_public",1,1,0,0
+"CA5401004",NA,"non-transient non-community","non_public",2,1,1,0
+"CA5401024",NA,"transient non-community","non_public",1,1,0,0
+"CA5401025",NA,"transient non-community","non_public",1,1,0,0
+"CA5401080",NA,"transient non-community","non_public",1,1,0,0
+"CA5401092",NA,"transient non-community","non_public",1,1,0,0
+"CA5402008",NA,"non-transient non-community","non_public",1,1,0,0
+"CA5402025",NA,"transient non-community","non_public",1,1,0,0
+"CA5402039",NA,"transient non-community","non_public",1,1,0,0
+"CA5402040",NA,"non-transient non-community","non_public",1,1,0,0
+"CA5402043",NA,"transient non-community","non_public",1,1,0,0
+"CA5403009",NA,"transient non-community","non_public",1,1,0,0
+"CA5403013",NA,"transient non-community","non_public",1,1,0,0
+"CA5403014",NA,"transient non-community","non_public",1,1,0,0
+"CA5403021",NA,"transient non-community","non_public",2,1,1,0
+"CA5403025",NA,"transient non-community","non_public",1,1,0,0
+"CA5403026",NA,"transient non-community","non_public",1,1,0,0
+"CA5403030",NA,"transient non-community","non_public",1,1,0,0
+"CA5403034",NA,"transient non-community","non_public",1,1,0,0
+"CA5403038",NA,"community","non_public",1,1,0,0
+"CA5403040",NA,"transient non-community","non_public",1,1,0,0
+"CA5403049",NA,"transient non-community","non_public",1,1,0,0
+"CA5403055",NA,"non-transient non-community","non_public",1,1,0,0
+"CA5403071",NA,"transient non-community","non_public",1,1,0,0
+"CA5403076",NA,"transient non-community","non_public",2,1,1,0
+"CA5403085",NA,"transient non-community","non_public",2,1,1,0
+"CA5403086",NA,"transient non-community","non_public",1,1,0,0
+"CA5403100",NA,"transient non-community","non_public",1,1,0,0
+"CA5403103",NA,"transient non-community","non_public",1,1,0,0
+"CA5403149",NA,"community","non_public",1,1,0,0
+"CA5403156",NA,"transient non-community","non_public",1,1,0,0
+"CA5403157",NA,"transient non-community","non_public",1,1,0,0
+"CA5403202",NA,"community","non_public",1,1,0,0
+"CA5403206",NA,"non-transient non-community","non_public",1,1,0,0
+"CA5403210",NA,"transient non-community","non_public",1,1,0,0
+"CA5403212",NA,"community","non_public",1,1,0,0
+"CA1500003",NA,"community","non_public",1,0,0,1
+"CA1500006",NA,"transient non-community","non_public",1,0,0,1
+"CA1500014",NA,"community","non_public",1,0,0,1
+"CA1500038",NA,"community","non_public",1,0,0,1
+"CA1500042",NA,"community","non_public",1,0,0,1
+"CA1500051",NA,"community","non_public",1,0,0,1
+"CA1500070",NA,"community","non_public",1,0,0,1
+"CA1500087",NA,"transient non-community","non_public",1,0,0,1
+"CA1500121",NA,"community","non_public",2,0,0,2
+"CA1500190",NA,"community","non_public",1,0,0,1
+"CA1500284",NA,"community","non_public",2,0,0,2
+"CA1500293",NA,"community","non_public",2,0,0,2
+"CA1500299",NA,"community","non_public",1,0,0,1
+"CA1500301",NA,"community","non_public",1,0,0,1
+"CA1500305",NA,"community","non_public",2,0,0,2
+"CA1500313",NA,"transient non-community","non_public",1,0,0,1
+"CA1500323",NA,"community","non_public",1,0,0,1
+"CA1500337",NA,"community","non_public",1,0,0,1
+"CA1500352",NA,"community","non_public",1,0,0,1
+"CA1500376",NA,"community","non_public",1,0,0,1
+"CA1500377",NA,"community","non_public",1,0,0,1
+"CA1500383",NA,"transient non-community","non_public",1,0,0,1
+"CA1500390",NA,"community","non_public",1,0,0,1
+"CA1500395",NA,"transient non-community","non_public",1,0,0,1
+"CA1500402",NA,"community","non_public",1,0,0,1
+"CA1500414",NA,"community","non_public",1,0,0,1
+"CA1500421",NA,"community","non_public",2,0,0,2
+"CA1500425",NA,"community","non_public",1,0,0,1
+"CA1500434",NA,"community","non_public",1,0,1,0
+"CA1500438",NA,"community","non_public",1,0,0,1
+"CA1500462",NA,"community","non_public",3,0,0,3
+"CA1500479",NA,"community","non_public",1,0,0,1
+"CA1500480",NA,"community","non_public",1,0,0,1
+"CA1500484",NA,"community","non_public",2,0,0,2
+"CA1500497",NA,"community","non_public",1,0,0,1
+"CA1500513",NA,"community","non_public",1,0,0,1
+"CA1500515",NA,"community","non_public",1,0,0,1
+"CA1500519",NA,"non-transient non-community","non_public",1,0,0,1
+"CA1500520",NA,"community","non_public",1,0,0,1
+"CA1500523",NA,"community","non_public",1,0,0,1
+"CA1500524",NA,"community","non_public",1,0,0,1
+"CA1500537",NA,"community","non_public",1,0,0,1
+"CA1500562",NA,"non-transient non-community","non_public",2,0,0,2
+"CA1500572",NA,"non-transient non-community","non_public",1,0,0,1
+"CA1500586",NA,"non-transient non-community","non_public",1,0,0,1
+"CA1500592",NA,"non-transient non-community","non_public",1,0,0,1
+"CA1502001",NA,"transient non-community","non_public",1,0,0,1
+"CA1502027",NA,"community","non_public",1,0,0,1
+"CA1502030",NA,"transient non-community","non_public",2,0,0,2
+"CA1502067",NA,"community","non_public",1,0,0,1
+"CA1502088",NA,"non-transient non-community","non_public",1,0,0,1
+"CA1502094",NA,"non-transient non-community","non_public",1,0,0,1
+"CA1502141",NA,"non-transient non-community","non_public",1,0,0,1
+"CA1502143",NA,"non-transient non-community","non_public",1,0,0,1
+"CA1502162",NA,"community","non_public",1,0,0,1
+"CA1502175",NA,"non-transient non-community","non_public",1,0,0,1
+"CA1502183",NA,"transient non-community","non_public",1,0,0,1
+"CA1502187",NA,"non-transient non-community","non_public",2,0,0,2
+"CA1502189",NA,"community","non_public",1,0,0,1
+"CA1502199",NA,"non-transient non-community","non_public",1,0,0,1
+"CA1502209",NA,"non-transient non-community","non_public",1,0,0,1
+"CA1502210",NA,"community","non_public",1,0,0,1
+"CA1502214",NA,"community","non_public",1,0,0,1
+"CA1502239",NA,"transient non-community","non_public",1,0,0,1
+"CA1502245",NA,"transient non-community","non_public",1,0,0,1
+"CA1502252",NA,"non-transient non-community","non_public",3,0,0,3
+"CA1502253",NA,"community","non_public",1,0,0,1
+"CA1502280",NA,"community","non_public",1,0,0,1
+"CA1502281",NA,"transient non-community","non_public",1,0,0,1
+"CA1502288",NA,"non-transient non-community","non_public",1,0,0,1
+"CA1502294",NA,"transient non-community","non_public",1,0,0,1
+"CA1502305",NA,"non-transient non-community","non_public",1,0,0,1
+"CA1502307",NA,"non-transient non-community","non_public",1,0,0,1
+"CA1502311",NA,"non-transient non-community","non_public",1,0,0,1
+"CA1502312",NA,"non-transient non-community","non_public",1,0,0,1
+"CA1502324",NA,"non-transient non-community","non_public",1,0,0,1
+"CA1502357",NA,"transient non-community","non_public",4,0,0,4
+"CA1502419",NA,"non-transient non-community","non_public",1,0,0,1
+"CA1502429",NA,"transient non-community","non_public",1,0,0,1
+"CA1502452",NA,"transient non-community","non_public",1,0,0,1
+"CA1502471",NA,"transient non-community","non_public",1,0,0,1
+"CA1502482",NA,"community","non_public",1,0,0,1
+"CA1502487",NA,"non-transient non-community","non_public",1,0,0,1
+"CA1502534",NA,"community","non_public",1,0,0,1
+"CA1502550",NA,"transient non-community","non_public",1,0,0,1
+"CA1502554",NA,"transient non-community","non_public",1,0,0,1
+"CA1502560",NA,"non-transient non-community","non_public",1,0,0,1
+"CA1502573",NA,"transient non-community","non_public",1,0,0,1
+"CA1502574",NA,"transient non-community","non_public",1,0,0,1
+"CA1502576",NA,"transient non-community","non_public",1,0,0,1
+"CA1502593",NA,"non-transient non-community","non_public",1,0,0,1
+"CA1502606",NA,"non-transient non-community","non_public",1,0,0,1
+"CA1502609",NA,"community","non_public",2,0,0,2
+"CA1502613",NA,"non-transient non-community","non_public",1,0,0,1
+"CA1502632",NA,"transient non-community","non_public",1,0,0,1
+"CA1502633",NA,"community","non_public",1,0,0,1
+"CA1502649",NA,"community","non_public",1,0,0,1
+"CA1502650",NA,"community","non_public",1,0,0,1
+"CA1502656",NA,"non-transient non-community","non_public",1,0,0,1
+"CA1502660",NA,"transient non-community","non_public",1,0,0,1
+"CA1502684",NA,"transient non-community","non_public",1,0,0,1
+"CA1502692",NA,"non-transient non-community","non_public",1,0,0,1
+"CA1502718",NA,"non-transient non-community","non_public",1,0,0,1
+"CA1502735",NA,"transient non-community","non_public",1,0,0,1
+"CA1502739",NA,"community","non_public",1,0,0,1
+"CA1502754",NA,"non-transient non-community","non_public",1,0,0,1
+"CA1502756",NA,"non-transient non-community","non_public",1,0,0,1
+"CA1502773",NA,"non-transient non-community","non_public",1,0,0,1
+"CA1502794",NA,"non-transient non-community","non_public",1,0,0,1
+"CA1503077",NA,"non-transient non-community","non_public",2,0,0,2
+"CA1503082",NA,"transient non-community","non_public",1,0,0,1
+"CA1503091",NA,"transient non-community","non_public",1,0,0,1
+"CA1503100",NA,"non-transient non-community","non_public",3,0,0,3
+"CA1503129",NA,"transient non-community","non_public",1,0,0,1
+"CA1503202",NA,"community","non_public",1,0,0,1
+"CA1503203",NA,"transient non-community","non_public",1,0,0,1
+"CA1503205",NA,"transient non-community","non_public",1,0,0,1
+"CA1503214",NA,"transient non-community","non_public",1,0,0,1
+"CA1503228",NA,"non-transient non-community","non_public",1,0,0,1
+"CA1503244",NA,"community","non_public",1,0,0,1
+"CA1503250",NA,"transient non-community","non_public",1,0,0,1
+"CA1503264",NA,"non-transient non-community","non_public",1,0,0,1
+"CA1503265",NA,"non-transient non-community","non_public",1,0,0,1
+"CA1503304",NA,"non-transient non-community","non_public",2,0,0,2
+"CA1503366",NA,"transient non-community","non_public",1,0,0,1
+"CA1510044",NA,"community","non_public",12,0,0,12
+"CA1600004",NA,"community","non_public",1,0,1,0
+"CA1600006",NA,"non-transient non-community","non_public",2,0,0,2
+"CA1600253",NA,"non-transient non-community","non_public",1,0,0,1
+"CA3610042",NA,"community","non_public",1,0,0,1
+"CA5400518",NA,"transient non-community","non_public",1,0,0,1
+"CA5400545",NA,"community","non_public",1,0,0,1
+"CA5400563",NA,"community","non_public",3,0,0,3
+"CA5400582",NA,"transient non-community","non_public",2,0,0,2
+"CA5400628",NA,"transient non-community","non_public",1,0,0,1
+"CA5400634",NA,"non-transient non-community","non_public",1,0,0,1
+"CA5400652",NA,"non-transient non-community","non_public",1,0,0,1
+"CA5400663",NA,"community","non_public",1,0,0,1
+"CA5400666",NA,"community","non_public",2,0,2,0
+"CA5400687",NA,"transient non-community","non_public",1,0,0,1
+"CA5400692",NA,"transient non-community","non_public",1,0,0,1
+"CA5400742",NA,"transient non-community","non_public",2,0,1,1
+"CA5400775",NA,"transient non-community","non_public",1,0,0,1
+"CA5400805",NA,"community","non_public",1,0,1,0
+"CA5400815",NA,"non-transient non-community","non_public",1,0,0,1
+"CA5400920",NA,"non-transient non-community","non_public",1,0,0,1
+"CA5400957",NA,"community","non_public",2,0,0,2
+"CA5400986",NA,"transient non-community","non_public",1,0,0,1
+"CA5400997",NA,"transient non-community","non_public",1,0,0,1
+"CA5401038",NA,"community","non_public",2,0,2,0
+"CA5401040",NA,"non-transient non-community","non_public",2,0,0,2
+"CA5401041",NA,"transient non-community","non_public",1,0,0,1
+"CA5401053",NA,"transient non-community","non_public",1,0,1,0
+"CA5401076",NA,"non-transient non-community","non_public",1,0,1,0
+"CA5401079",NA,"transient non-community","non_public",1,0,0,1
+"CA5402053",NA,"non-transient non-community","non_public",1,0,0,1
+"CA5403027",NA,"transient non-community","non_public",2,0,1,1
+"CA5403029",NA,"transient non-community","non_public",1,0,0,1
+"CA5403045",NA,"non-transient non-community","non_public",1,0,0,1
+"CA5403115",NA,"transient non-community","non_public",1,0,0,1
+"CA5403117",NA,"transient non-community","non_public",1,0,0,1
+"CA5410005",NA,"community","non_public",2,0,0,2
+"CA5410040",NA,"community","non_public",3,0,0,3
+"CA5410042",NA,"community","non_public",1,0,0,1
+"CA5410046",NA,"community","non_public",2,0,0,2
+"CA5410500",NA,"transient non-community","non_public",1,0,0,1
+"CA1502770",NA,NA,"not_in_sdwis",1,0,0,1
+"CA1503145",NA,NA,"not_in_sdwis",1,0,0,1
+"CA1600024",NA,NA,"not_in_sdwis",1,0,0,1
+"CA1600071",NA,NA,"not_in_sdwis",1,0,0,1
+"CA1600288",NA,NA,"not_in_sdwis",1,0,0,1
+"CA1510003","CWS - BAKERSFIELD","community","service_area",140,68,72,0
+"CA1510031","BAKERSFIELD, CITY OF","community","service_area",73,63,8,2
+"CA5410016","CWS - VISALIA","community","service_area",103,60,43,0
+"CA5410010","PORTERVILLE, CITY OF","community","service_area",62,31,31,0
+"CA5410015","TULARE, CITY OF","community","service_area",47,23,24,0
+"CA1510005","DELANO, CITY OF","community","service_area",26,15,11,0
+"CA1510022","WEST KERN WATER DISTRICT","community","service_area",17,13,3,1
+"CA1510029","VAUGHN WC INC","community","service_area",27,13,14,0
+"CA5410038","TERRA BELLA IRRIGATION DISTRICT - TBT","community","service_area",22,12,10,0
+"CA1510017","INDIAN WELLS VALLEY W.D.","community","service_area",28,11,17,0
+"CA1510055","CWS - NORTH GARDEN","community","service_area",18,11,7,0
+"CA1610003","HANFORD, CITY OF","community","service_area",38,11,27,0
+"CA1610005","LEMOORE, CITY OF","community","service_area",15,11,4,0
+"CA1610004","CORCORAN, CITY OF","community","service_area",17,10,7,0
+"CA5400670","TRIPLE R MUTUAL WATER CO","community","service_area",11,10,1,0
+"CA1510028","MIL POTRERO MWC","community","service_area",9,9,0,0
+"CA5400665","DEL ORO RIVER ISLAND SERV TERR #1","community","service_area",18,9,9,0
+"CA1510015","OILDALE MWC","community","service_area",13,8,5,0
+"CA1510019","SHAFTER, CITY OF","community","service_area",15,8,7,0
+"CA1510045","GOLDEN HILLS CSD","community","service_area",17,8,9,0
+"CA1510001","ARVIN COMMUNITY SERVICES DIST","community","service_area",18,7,11,0
+"CA1510012","LAMONT PUBLIC UTILITY DIST","community","service_area",16,7,9,0
+"CA1510024","GREENFIELD COUNTY WD","community","service_area",8,7,1,0
+"CA1510038","BEAR VALLEY CSD","community","service_area",33,7,26,0
+"CA1510701","EDWARDS AFB - MAIN BASE","community","service_area",12,7,5,0
+"CA5410020","WOODLAKE, CITY OF","community","service_area",10,7,3,0
+"CA1510014","MOJAVE PUD","community","service_area",10,6,4,0
+"CA1510020","TEHACHAPI, CITY OF","community","service_area",8,6,1,1
+"CA1510021","WASCO, CITY OF","community","service_area",12,6,6,0
+"CA1510703","CHINA LAKE NAVAL AIR WEAPONS STATION","community","service_area",18,6,12,0
+"CA5410002","DINUBA, CITY OF","community","service_area",16,6,10,0
+"CA5410003","EXETER, CITY OF","community","service_area",9,6,3,0
+"CA5410004","FARMERSVILLE, CITY OF","community","service_area",7,6,1,0
+"CA5410801","PORTERVILLE DEVELOPMENTAL CENTER","community","service_area",9,6,3,0
+"CA1500341","SIERRA BELLA MUTUAL WATER COMPANY","community","service_area",5,5,0,0
+"CA1510006","EAST NILES CSD","community","service_area",12,5,6,1
+"CA1510023","LAKE OF THE WOODS MWC","community","service_area",7,5,2,0
+"CA1500424","LANDS OF PROMISE MWC","community","service_area",6,4,2,0
+"CA1500466","A.F.P. MUTUAL WATER COMPANY","community","service_area",4,4,0,0
+"CA1500481","RIVERNOOK CAMPGROUND","community","service_area",4,4,0,0
+"CA1500569","VALLEY VIEW ESTATES MUTUAL WATER CO","community","service_area",7,4,3,0
+"CA1502320","LERDO SHERIFF S FACILITY","community","service_area",5,4,1,0
+"CA1502645","MEADOWS OF THE KERN MUTUAL WATER COMPANY","community","service_area",4,4,0,0
+"CA1510011","BUTTONWILLOW CWD","community","service_area",4,4,0,0
+"CA1510025","STALLION SPRINGS CSD","community","service_area",9,4,5,0
+"CA1510032","CALIFORNIA CITY, CITY OF","community","service_area",7,4,3,0
+"CA1510039","CWS SOUTHLAKE SYSTEM","community","service_area",10,4,6,0
+"CA1510049","CWS - LAKELAND","community","service_area",6,4,2,0
+"CA1510054","PINON PINES MWC","community","service_area",6,4,2,0
+"CA5400934","PONDEROSA CSD","community","service_area",4,4,0,0
+"CA5403114","FOSTER FARMS TRAVER FEEDMILL","non-transient non-community","service_area",4,4,0,0
+"CA5410008","OROSI PUBLIC UTILITY DISTRICT","community","service_area",10,4,6,0
+"CA5410009","PIXLEY PUBLIC UTIL DIST","community","service_area",8,4,4,0
+"CA5410017","LONDON COMMUNITY SERV DIST","community","service_area",6,4,2,0
+"CA5410019","IVANHOE PUBLIC UTILITY DIST","community","service_area",8,4,4,0
+"CA5410021","EARLIMART PUD","community","service_area",7,4,3,0
+"CA1500209","ALTA SIERRA MUTUAL WATER CO.","community","service_area",4,3,0,1
+"CA1500211","STOCKDALE ANNEX MUTUAL WATER","community","service_area",3,3,0,0
+"CA1500407","CWS-SPLIT MOUNTAIN WATER SYSTEM","community","service_area",4,3,1,0
+"CA1500436","HUNGRY GULCH MWC","community","service_area",4,3,1,0
+"CA1500443","CANYON MEADOWS MUTUAL WATER","community","service_area",4,3,1,0
+"CA1500449","FOURTH STREET WATER SYSTEM","community","service_area",4,3,1,0
+"CA1500465","OAK KNOLLS MUTUAL WATER COMPANY","community","service_area",3,3,0,0
+"CA1500525","LAKEVIEW RANCHOS MUTUAL WATER COMPANY","community","service_area",5,3,2,0
+"CA1503093","GRIMMWAY ENTERPRISES-MALAGA WATER SYSTEM","non-transient non-community","service_area",3,3,0,0
+"CA1503329","HART CREEK ESTATES MUTUAL WATER CO.","community","service_area",3,3,0,0
+"CA1503349","BOLTHOUSE FRESH FOODS","non-transient non-community","service_area",4,3,0,1
+"CA1503475","WESTERN ACRES MUTUAL WATER COMPANY","community","service_area",3,3,0,0
+"CA1510007","FRAZIER PARK PUD","community","service_area",7,3,2,2
+"CA1510009","ERSKINE CREEK WC","community","service_area",4,3,1,0
+"CA1510013","MCFARLAND, CITY OF","community","service_area",9,3,6,0
+"CA1510033","CWS - KERNVILLE","community","service_area",26,3,23,0
+"CA1510046","LOST HILLS UTILITY DISTRICT","community","service_area",3,3,0,0
+"CA1510051","LEBEC COUNTY WATER DISTRICT","community","service_area",3,3,0,0
+"CA1510056","CWS - LOWER BODFISH WATER SYSTEM","community","service_area",13,3,10,0
+"CA1600249","MORNING STAR KING, LLC","non-transient non-community","service_area",5,3,2,0
+"CA1610001","ARMONA COMMUNITY SERVICES DIST","community","service_area",6,3,3,0
+"CA1610006","STRATFORD PUD","community","service_area",4,3,1,0
+"CA1610007","HOME GARDEN CSD","community","service_area",5,3,2,0
+"CA5400506","NORTH KAWEAH MUTUAL WATER COMPANY","community","service_area",3,3,0,0
+"CA5400526","WESPAK, INC.","non-transient non-community","service_area",3,3,0,0
+"CA5400641","TEVISTON COMMUNITY SERVICES DISTRICT","community","service_area",4,3,1,0
+"CA5400778","SCICON","transient non-community","service_area",4,3,1,0
+"CA5401074","BOB WILEY DETENTION FACILITY","non-transient non-community","service_area",4,3,1,0
+"CA5401093","DOYLE SPRINGS ASSOCIATION","transient non-community","service_area",3,3,0,0
+"CA5403042","CALIFORNIA DAIRIES INC TIPTON","non-transient non-community","service_area",3,3,0,0
+"CA5403113","SOUTH FORK ESTATES MUTUAL WATER CO","community","service_area",3,3,0,0
+"CA5410014","TIPTON COMMUNITY SERVICES DIST","community","service_area",5,3,2,0
+"CA5410024","RICHGROVE COMMUNITY SERVICES DISTRICT","community","service_area",5,3,2,0
+"CA1500050","TEHACHAPI CEMENT LLC","non-transient non-community","service_area",3,2,1,0
+"CA1500231","VICTORY MUTUAL WATER COMPANY","community","service_area",2,2,0,0
+"CA1500251","RIVERKERN MUTUAL WATER COMPANY","community","service_area",4,2,2,0
+"CA1500252","KERN VALLEY MUTUAL WATER COMPANY","community","service_area",2,2,0,0
+"CA1500296","FULLER ACRES MUTUAL WATER COMPANY","community","service_area",2,2,0,0
+"CA1500333","CWS - FREMONT VALLEY","community","service_area",2,2,0,0
+"CA1500336","BURLANDO HEIGHTS MUTUAL WATER CO.","community","service_area",2,2,0,0
+"CA1500349","STOCKDALE MUTUAL WATER CO.","community","service_area",2,2,0,0
+"CA1500374","CWS-GRAND OAKS WATER SYSTEM","community","service_area",2,2,0,0
+"CA1500393","RAINBIRD VALLEY MWC","community","service_area",2,2,0,0
+"CA1500398","FRONTIER TRAILS HOMEOWNERS ASSOC INC.","community","service_area",2,2,0,0
+"CA1500401","METTLER COUNTY WATER DISTRICT","community","service_area",3,2,1,0
+"CA1500404","PINEBROOK COMMUNITY WATER WELL","community","service_area",2,2,0,0
+"CA1500405","AERIAL ACRES WATER COMPANY, INC.","community","service_area",3,2,1,0
+"CA1500406","TRADEWIND WATER ASSOC.","community","service_area",3,2,1,0
+"CA1500409","BROCK MUTUAL WATER COMPANY","community","service_area",2,2,0,0
+"CA1500447","SIERRA BREEZE MUTUAL WATER COMPANY","community","service_area",3,2,1,0
+"CA1500478","VALLEY ESTATES POA, INC.","community","service_area",2,2,0,0
+"CA1500483","ALLEN ROAD MUTUAL WATER SYSTEM","community","service_area",2,2,0,0
+"CA1500485","ANTELOPE VALLEY MOBILE ESTATES","community","service_area",2,2,0,0
+"CA1500489","BRITE LAKE MUTUAL WATER COMPANY","community","service_area",2,2,0,0
+"CA1500491","INTERSTATE 5 UTILITY COMPANY","non-transient non-community","service_area",2,2,0,0
+"CA1500493","EL ADOBE POA, INC.","community","service_area",2,2,0,0
+"CA1500495","AERA ENERGY-LLC","non-transient non-community","service_area",3,2,1,0
+"CA1500516","TUT BROTHERS FARM #96","community","service_area",2,2,0,0
+"CA1500544","ENOS LANE PUBLIC UTILITY DISTRICT","community","service_area",2,2,0,0
+"CA1500546","HARVEST MOON MUTUAL WATER CO","community","service_area",2,2,0,0
+"CA1500550","WEST VALLEY MUTUAL WATER COMPANY","community","service_area",2,2,0,0
+"CA1500553","RANCHOS DEL RIO","community","service_area",5,2,3,0
+"CA1500554","EAST INYOKERN MUTUAL WATER","community","service_area",4,2,2,0
+"CA1500556","HART FLAT BEAR MUTUAL WATER","community","service_area",2,2,0,0
+"CA1500561","ROUND MOUNTAIN WATER COMPANY","community","service_area",2,2,0,0
+"CA1500563","CHINA LAKE ACRES MUTUAL WATER COMPANY","community","service_area",2,2,0,0
+"CA1500578","LONG CANYON WATER COMPANY CORP.","community","service_area",2,2,0,0
+"CA1500585","OASIS PROPERTY OWNERS ASSOCIATION","community","service_area",3,2,1,0
+"CA1500588","SON SHINE PROPERTIES","community","service_area",2,2,0,0
+"CA1500593","UPLANDS OF THE KERN MUTUAL WATER COMPANY","community","service_area",2,2,0,0
+"CA1502012","HECK CELLARS WATER SYSTEM","non-transient non-community","service_area",2,2,0,0
+"CA1502034","CALIFORNIA PORTLAND CEMENT","non-transient non-community","service_area",3,2,0,1
+"CA1502223","WILLOW SPRINGS RACEWAY","transient non-community","service_area",3,2,1,0
+"CA1502231","ROSAMOND SCHOOL WATER SYSTEM","non-transient non-community","service_area",3,2,1,0
+"CA1502277","TEHACHAPI CUMMINGS COUNTY WATER DISTRICT","transient non-community","service_area",2,2,0,0
+"CA1502315","CAMP OWEN WATER SYSTEM","community","service_area",2,2,0,0
+"CA1502323","NORTH KERN GOLF COURSE","transient non-community","service_area",2,2,0,0
+"CA1502422","CALTRANS-BORON REST STOP WATER SYSTEM","transient non-community","service_area",2,2,0,0
+"CA1502449","CYPRESS CANYON WATER SYSTEM","community","service_area",2,2,0,0
+"CA1502607","PIUTE MOUNTAIN SCHOOL WATER","non-transient non-community","service_area",3,2,1,0
+"CA1502608","OWENS PEAK WEST","community","service_area",2,2,0,0
+"CA1502622","GOSFORD ROAD WATER COMPANY","community","service_area",2,2,0,0
+"CA1502653","BELLA VISTA MUTUAL WATER COMPANY","community","service_area",2,2,0,0
+"CA1502663","TOWN & COUNTRY WATER COMPANY","community","service_area",2,2,0,0
+"CA1502673","GATEWAY MARKET WATER SYSTEM","transient non-community","service_area",2,2,0,0
+"CA1502690","DUNE 3 MUTUAL WATER COMPANY, LLC","community","service_area",2,2,0,0
+"CA1503182","SUN PACIFIC SHIPPERS-LERDO","non-transient non-community","service_area",4,2,2,0
+"CA1503226","QVWD-WEST & EAST COMBINED WATER SYSTEM","community","service_area",5,2,3,0
+"CA1503290","THE GARLIC COMPANY","non-transient non-community","service_area",4,2,2,0
+"CA1503341","TEJON CASTAC WD - I5 & LAVAL RD","community","service_area",3,2,1,0
+"CA1503380","J G BOSWELL TOMATO COMPANY LLC","non-transient non-community","service_area",3,2,1,0
+"CA1503664","SOLEDAD MOUNTAIN PROJECT WATER SYSTEM","non-transient non-community","service_area",2,2,0,0
+"CA1503685","CALIFIA FARMS WATER SYSTEM","non-transient non-community","service_area",2,2,0,0
+"CA1503688","GRIMMWAY FARMS - DAVID ROAD","non-transient non-community","service_area",2,2,0,0
+"CA1510016","RAND COMMUNITIES WATER DISTRICT","community","service_area",2,2,0,0
+"CA1510018","ROSAMOND CSD","community","service_area",8,2,6,0
+"CA1510026","CWS - UPPER BODFISH WATER SYSTEM","community","service_area",6,2,4,0
+"CA1510036","INYOKERN CSD","community","service_area",4,2,2,0
+"CA1510042","MOUNTAIN MESA WC","community","service_area",3,2,1,0
+"CA1510043","CWS-ONYX WATER SYSTEM","community","service_area",5,2,3,0
+"CA1510052","NORTH EDWARDS WD","community","service_area",2,2,0,0
+"CA1510702","EDWARDS AFB - AIR FORCE RESEARCH LAB","non-transient non-community","service_area",5,2,3,0
+"CA1510800","CCI - TEHACHAPI","community","service_area",5,2,3,0
+"CA1510801","WASCO ST. PRISON RECEPTION CTR","community","service_area",2,2,0,0
+"CA1510802","KERN VALLEY STATE PRISON","community","service_area",2,2,0,0
+"CA1600011","PIONEER ELEMENTARY SCHOOL","non-transient non-community","service_area",4,2,2,0
+"CA5400536","KINGS RIVER ESTATES MUTUAL WATER COMPANY","community","service_area",2,2,0,0
+"CA5400542","DUCOR CSD","community","service_area",5,2,3,0
+"CA5400544","ALLENSWORTH CSD","community","service_area",2,2,0,0
+"CA5400550","SEVILLE WATER COMPANY","community","service_area",2,2,0,0
+"CA5400553","DEL ORO TRAVER DISTRICT","community","service_area",3,2,1,0
+"CA5400558","SAUCELITO ELEMENTARY SCHOOL","non-transient non-community","service_area",3,2,1,0
+"CA5400567","TOOLEVILLE MUTUAL NON PROFIT WATER ASSN","community","service_area",3,2,1,0
+"CA5400623","WESTERN HOLIDAY LODGE","transient non-community","service_area",2,2,0,0
+"CA5400631","LINNELL FARM LABOR CENTER","community","service_area",2,2,0,0
+"CA5400647","YOKOHL MUTUAL WATER CO","community","service_area",2,2,0,0
+"CA5400701","SEQUOIA CREST MUTUAL WATER COMPANY","transient non-community","service_area",3,2,1,0
+"CA5400710","BADGER HILL ESTATES","community","service_area",2,2,0,0
+"CA5400732","PIERPOINT SPRINGS WATER CO.","community","service_area",2,2,0,0
+"CA5400743","SEQUOIA MOTEL","transient non-community","service_area",2,2,0,0
+"CA5400754","SOUTH KAWEAH MUTUAL WATER COMPANY","community","service_area",3,2,1,0
+"CA5400816","BEDEL MUTUAL WATER COMPANY","community","service_area",3,2,1,0
+"CA5400824","SULTANA COMMUNITY SERVICES DISTRICT","community","service_area",4,2,2,0
+"CA5400880","THE LAKES ASSOCIATION","community","service_area",2,2,0,0
+"CA5400881","SUNRISE MUTUAL WATER CO.","community","service_area",2,2,0,0
+"CA5400903","TRACT 92  COMMUNITY SERVICES DISTRICT","community","service_area",2,2,0,0
+"CA5400919","BUENA VISTA ELEMENTARY SCHOOL","non-transient non-community","service_area",2,2,0,0
+"CA5400929","RIVERLAND RESORT","community","service_area",3,2,1,0
+"CA5400935","CWS - MULLEN WATER COMPANY","community","service_area",2,2,0,0
+"CA5400940","SIERRA KING HOMEOWNERS ASSN","community","service_area",2,2,0,0
+"CA5401003","EAST OROSI COMMUNITY SERVICES DISTRICT","community","service_area",2,2,0,0
+"CA5401006","UC DAVIS-SCHOOL OF VET. MED. CENTER","non-transient non-community","service_area",3,2,1,0
+"CA5401082","VENTURA COASTAL, LLC - VISALIA DIVISION","non-transient non-community","service_area",4,2,2,0
+"CA5401099","SIERRA CHRISTIAN CAMP","transient non-community","service_area",2,2,0,0
+"CA5402027","TULARE COUNTY ROAD YARD 2/3","non-transient non-community","service_area",2,2,0,0
+"CA5402036","R-RANCH IN THE SEQUOIAS","community","service_area",3,2,1,0
+"CA5402038","PATTERSON TRACT CSD","community","service_area",2,2,0,0
+"CA5402047","GLEANINGS FOR THE HUNGRY","community","service_area",3,2,1,0
+"CA5402048","DEL ORO RIVER ISLAND SERV TERR #2","community","service_area",2,2,0,0
+"CA5403023","DELFT COLONY WATER","community","service_area",2,2,0,0
+"CA5403043","YETTEM WATER SYSTEM","community","service_area",2,2,0,0
+"CA5403074","LACTALIS HERITAGE DAIRY","non-transient non-community","service_area",3,2,1,0
+"CA5403084","FAIRWAY MUTUAL WATER CO","community","service_area",3,2,1,0
+"CA5403110","SIERRA MUTUAL WATER COMPANY","community","service_area",2,2,0,0
+"CA5403138","BRANDT FARMS, INC","non-transient non-community","service_area",2,2,0,0
+"CA5403204","FOUR STAR FRUIT","non-transient non-community","service_area",2,2,0,0
+"CA5403215","FRESH SELECT, LLC","non-transient non-community","service_area",2,2,0,0
+"CA5410001","CUTLER PUD","community","service_area",5,2,3,0
+"CA5410006","LINDSAY, CITY OF","community","service_area",7,2,5,0
+"CA5410007","LSID - TONYVILLE","community","service_area",7,2,5,0
+"CA5410025","WOODVILLE PUBLIC UTILITY DIST","community","service_area",4,2,2,0
+"CA5410026","POPLAR COMM SERVICE DIST","community","service_area",5,2,3,0
+"CA5410034","DEL ORO CALIFORNIA PINES DISTRICT","community","service_area",7,2,5,0
+"CA5410048","PORTERVILLE-JONES CORNER","community","service_area",2,2,0,0
+"CA5410800","CAL FIRE - MOUNTAIN HOME CNSRVTN CAMP","community","service_area",2,2,0,0
+"CA1010501","NPS-GRANT GROVE","community","service_area",3,1,0,2
+"CA1500096","OLD RIVER MUTUAL WATER COMPANY","community","service_area",1,1,0,0
+"CA1500152","MIRASOL COMPANY WATER SYSTEM","community","service_area",2,1,1,0
+"CA1500216","OPAL FRY AND SON","non-transient non-community","service_area",1,1,0,0
+"CA1500289","ATHAL MUTUAL WATER SYSTEM","community","service_area",3,1,2,0
+"CA1500290","NORTH MUROC MUTUAL WATER COMPANY","community","service_area",2,1,1,0
+"CA1500314","DEL ORO WC - COUNTRY ESTATES DIST","community","service_area",2,1,1,0
+"CA1500327","RANCHO SECO INC. WATER SYSTEM","community","service_area",1,1,0,0
+"CA1500340","WEST TEHACHAPI MUTUAL","community","service_area",1,1,0,0
+"CA1500344","SOUTH KERN MUTUAL WATER COMPANY","community","service_area",1,1,0,0
+"CA1500378","MAHER MUTUAL WATER COMPANY","community","service_area",1,1,0,0
+"CA1500396","DESERT PARADISE RV PARK WATER SYSTEM","transient non-community","service_area",1,1,0,0
+"CA1500413","TEJON RANCH MAIN HEADQUARTERS","community","service_area",1,1,0,0
+"CA1500415","TEJON RANCH GRAPEVINE WATER","non-transient non-community","service_area",2,1,0,1
+"CA1500448","HILLVIEW ACRES MUTUAL WATER COMPANY","community","service_area",2,1,1,0
+"CA1500452","RIVERDALE VILLAGE","community","service_area",1,1,0,0
+"CA1500458","R.S. MUTUAL WATER COMPANY","community","service_area",1,1,0,0
+"CA1500459","LAKE OF THE WOODS MOBILE VILLAGE","community","service_area",1,1,0,0
+"CA1500464","LAKE ISABELLA KOA CAMPGROUND","transient non-community","service_area",1,1,0,0
+"CA1500475","KRISTA MUTUAL WATER COMPANY","community","service_area",1,1,0,0
+"CA1500494","WILSON ROAD WATER COMMUNITY","community","service_area",1,1,0,0
+"CA1500507","ST. CLAIR RANCHOS MUTUAL WATER CO.","community","service_area",1,1,0,0
+"CA1500518","AGBAYANI VILLAGE WATER SYSTEM","community","service_area",1,1,0,0
+"CA1500535","MANON MANOR MUTUAL WATER COMPANY","community","service_area",2,1,0,1
+"CA1500540","PINON VALLEY WATER COMPANY","community","service_area",1,1,0,0
+"CA1500542","WILLOW SPRINGS MOBILE HOME PARK","community","service_area",1,1,0,0
+"CA1500543","AGAPE MUTUAL WATER SYSTEM","community","service_area",1,1,0,0
+"CA1500555","MUSTANG MUTUAL WATER SYSTEM","community","service_area",1,1,0,0
+"CA1500557","STOCKDALE RANCHOS MUTUAL WATER CO","community","service_area",1,1,0,0
+"CA1500560","KRANENBURG WATER SYSTEM","community","service_area",1,1,0,0
+"CA1500564","HOMETOWN WATER ASSOCIATION","community","service_area",1,1,0,0
+"CA1500571","KERN MOBILE ESTATES LLC","community","service_area",2,1,1,0
+"CA1500575","SAN JOAQUIN ESTATES MUTUAL WATER COMPANY","community","service_area",1,1,0,0
+"CA1500579","LIFE WATER CO-OP","community","service_area",2,1,1,0
+"CA1500584","GOOSELAKE WATER COMPANY","community","service_area",1,1,0,0
+"CA1500591","SWEET WATER CO-OP","community","service_area",1,1,0,0
+"CA1500597","GRIMMWAY FARMS- FROZEN FOODS","non-transient non-community","service_area",3,1,2,0
+"CA1500599","CHOCTAW VALLEY MUTUAL WATER CO.","community","service_area",1,1,0,0
+"CA1500600","J.G. BOSWELL COMPANY WATER SYSTEM","non-transient non-community","service_area",1,1,0,0
+"CA1502042","CAMP LAKOTA WATER SYSTEM","transient non-community","service_area",2,1,1,0
+"CA1502044","CAMP TECUYA WATER SYSTEM","transient non-community","service_area",1,1,0,0
+"CA1502056","CLARK STREET COMMUNITY WELL","community","service_area",1,1,0,0
+"CA1502066","DELANO GROWERS GRAPE PRODUCTS","non-transient non-community","service_area",1,1,0,0
+"CA1502068","DI GIORGIO SCHOOL WATER SYSTEM","non-transient non-community","service_area",2,1,1,0
+"CA1502073","CAMP EL CAMINO PINES","transient non-community","service_area",1,1,0,0
+"CA1502074","EL TEJON MIDDLE SCHOOL","non-transient non-community","service_area",1,1,0,0
+"CA1502133","V LIONS OPS WATER SYSTEM","non-transient non-community","service_area",2,1,1,0
+"CA1502134","JAMESON RANCH CAMP","transient non-community","service_area",2,1,0,1
+"CA1502154","LAKESIDE SCHOOL","non-transient non-community","service_area",2,1,1,0
+"CA1502164","LLANAS CAMP FOUR WATER SYSTEM","community","service_area",1,1,0,0
+"CA1502213","PARADISE COVE LODGE","transient non-community","service_area",1,1,0,0
+"CA1502221","POND SCHOOL WATER SYSTEM","non-transient non-community","service_area",2,1,1,0
+"CA1502225","RANKIN RANCH","transient non-community","service_area",1,1,0,0
+"CA1502229","RIO BRAVO GREELEY SCHOOL WATER SYSTEM","non-transient non-community","service_area",1,1,0,0
+"CA1502249","CAMP ST NICHOLAS WATER SYSTEM","transient non-community","service_area",1,1,0,0
+"CA1502260","SOUTH FORK ELEMENTARY SCHOOL WATER SYS","non-transient non-community","service_area",2,1,1,0
+"CA1502317","KERN CO P&R-GREENHORN MT. PARK WATER","transient non-community","service_area",3,1,1,1
+"CA1502319","KERN CO P&R-LAKE WOOLLOMES WATER SYSTEM","transient non-community","service_area",1,1,0,0
+"CA1502327","KERN VALLEY AIRPORT","transient non-community","service_area",1,1,0,0
+"CA1502383","NORD ROAD WATER ASSOCIATION","community","service_area",1,1,0,0
+"CA1502465","PANAMA ROAD PROPERTY OWNERS ASSOC","community","service_area",2,1,1,0
+"CA1502524","CAMP AREV","transient non-community","service_area",1,1,0,0
+"CA1502545","SCHWEIKART WATER SYSTEM","community","service_area",1,1,0,0
+"CA1502564","SIERRA MEADOWS","community","service_area",1,1,0,0
+"CA1502569","FIRST MUTUAL WATER SYSTEM","community","service_area",1,1,0,0
+"CA1502572","USFS - HAVILAH WORK CENTER","transient non-community","service_area",1,1,0,0
+"CA1502600","WEGIS MUTUAL WATER COMPANY","community","service_area",1,1,0,0
+"CA1502619","SOUTH DESERT MUTUAL WATER COMPANY","community","service_area",1,1,0,0
+"CA1502620","POND MUTUAL WATER COMPANY","community","service_area",1,1,0,0
+"CA1502629","HEATH BRIMHALL P.O.A.","community","service_area",1,1,0,0
+"CA1502659","OWENS PEAK SOUTH","community","service_area",1,1,0,0
+"CA1502667","THE PATCH FRUIT STAND","transient non-community","service_area",1,1,0,0
+"CA1502670","CHANAC CREEK MUTUAL WATER COMPANY","community","service_area",3,1,2,0
+"CA1502680","ORANGE GROVE RV PARK","transient non-community","service_area",1,1,0,0
+"CA1502686","USFS - FRENCH GULCH CAMPGROUND WS","transient non-community","service_area",1,1,0,0
+"CA1502688","USFS- TILLIE CREEK LIVE OAKS CAMPGROUNDS","transient non-community","service_area",1,1,0,0
+"CA1502689","USFS - CAMP 9","transient non-community","service_area",1,1,0,0
+"CA1502695","BUTTERMILK ACRES WATER SYSTEM","transient non-community","service_area",1,1,0,0
+"CA1502699","EAST WILSON ROAD WATER COMPANY","community","service_area",1,1,0,0
+"CA1502717","MOUNTAIN VALLEY AIRPORT","transient non-community","service_area",1,1,0,0
+"CA1502744","60TH STREET ASSOC. WATER SYSTEM","community","service_area",1,1,0,0
+"CA1502750","RIVERVIEW HOMEOWNERS ASSOCIATION","community","service_area",1,1,0,0
+"CA1502753","TEHACHAPI CHURCH OF THE NAZARENE","non-transient non-community","service_area",1,1,0,0
+"CA1503105","USFS -  SANDY FLAT CAMPGROUND WS","transient non-community","service_area",1,1,0,0
+"CA1503140","FRAZIER MOUNTAIN HIGH SCHOOL","non-transient non-community","service_area",1,1,0,0
+"CA1503232","SOUTH KERN INDUSTRIAL CENTER","non-transient non-community","service_area",1,1,0,0
+"CA1503243","HONDA PROVING CENTER","non-transient non-community","service_area",1,1,0,0
+"CA1503319","USFS - OLD ISABELLA AUXILIARY DAM WS","transient non-community","service_area",1,1,0,0
+"CA1503360","DIAMOND JIM S CASINO","non-transient non-community","service_area",1,1,0,0
+"CA1503368","SOUTH FORK MIDDLE SCHOOL","non-transient non-community","service_area",1,1,0,0
+"CA1503378","WIND WOLVES PRESERVE","transient non-community","service_area",2,1,0,1
+"CA1503384","SOUTH VALLEY FARMS-BEECH HULLER/OFFICE","non-transient non-community","service_area",1,1,0,0
+"CA1503392","BAKERSFIELD 420 CLUB","transient non-community","service_area",1,1,0,0
+"CA1503397","CALVARY CHAPEL","transient non-community","service_area",1,1,0,0
+"CA1503509","THE ANNE SIPPI CLINIC-RIVERSIDE RANCH","community","service_area",2,1,1,0
+"CA1503515","SUN PACIFIC SHIPPERS-MARICOPA WATER SYS.","non-transient non-community","service_area",1,1,0,0
+"CA1503526","WINI MUTUAL WATER COMPANY","community","service_area",1,1,0,0
+"CA1503536","GLENNVILLE MUTUAL WATER COMPANY","community","service_area",1,1,0,0
+"CA1503576","ANTHONY VINEYARDS WATER SYSTEM","transient non-community","service_area",2,1,1,0
+"CA1503629","BEAR MOUNTAIN RV PARK WATER SYSTEM","transient non-community","service_area",1,1,0,0
+"CA1503655","BILLINGSLEY DVM WATER SYSTEM","transient non-community","service_area",1,1,0,0
+"CA1503656","BAKERSFIELD NATIONAL CEMETERY WS","transient non-community","service_area",1,1,0,0
+"CA1503657","KIMBERLINA HOUSING UNIT","transient non-community","service_area",1,1,0,0
+"CA1503660","DELTA TRADING WATER SYSTEM","non-transient non-community","service_area",1,1,0,0
+"CA1503661","TRIASSIC LEGACY VINEYARDS WATER SYSTEM","transient non-community","service_area",1,1,0,0
+"CA1503662","ALTA WIND PROJECT O&M FACILITY WATER SYS","non-transient non-community","service_area",1,1,0,0
+"CA1503668","KERN RIVER'S EDGE CAMPGROUND RETREAT","transient non-community","service_area",1,1,0,0
+"CA1503669","NORTH KRANENBURG WS","community","service_area",1,1,0,0
+"CA1503672","CHEVRON TRUCK STOP WATER SYSTEM","transient non-community","service_area",1,1,0,0
+"CA1503677","DORNER FAMILY VINEYARDS","transient non-community","service_area",1,1,0,0
+"CA1503679","CUYAMA ORCHARDS INC","transient non-community","service_area",1,1,0,0
+"CA1503680","SHEPHERD OF THE HILLS - TEHACHAPI","transient non-community","service_area",1,1,0,0
+"CA1503682","REVOL GREENS","non-transient non-community","service_area",1,1,0,0
+"CA1503684","148 EAST WATER SYSTEM","community","service_area",1,1,0,0
+"CA1503687","COSTAJO ARCO AMPM","transient non-community","service_area",1,1,0,0
+"CA1504014","BUTTONWILLOW RACEWAY PARK CIRCUIT","transient non-community","service_area",1,1,0,0
+"CA1510002","BORON CSD","community","service_area",2,1,1,0
+"CA1510027","DESERT LAKE COMM SERV DIST","community","service_area",2,1,1,0
+"CA1510301","CSP - FORT TEJON","transient non-community","service_area",1,1,0,0
+"CA1510302","CSP - TULE ELK","transient non-community","service_area",1,1,0,0
+"CA1600002","SUNSET VISTA ESTATES MHP","community","service_area",2,1,1,0
+"CA1600009","HANFORD CHRISTIAN SCHOOL","non-transient non-community","service_area",1,1,0,0
+"CA1600013","LAKESIDE ELEMENTARY SCHOOL","non-transient non-community","service_area",1,1,0,0
+"CA1600015","KINGS RIVER HARDWICK SCHOOL","non-transient non-community","service_area",1,1,0,0
+"CA1600017","ISLAND UNION SCHOOL","non-transient non-community","service_area",3,1,2,0
+"CA1600293","15TH AVENUE","community","service_area",2,1,1,0
+"CA1600507","HARDWICK WATER COMPANY","community","service_area",2,1,1,0
+"CA1610009","KETTLEMAN CITY CSD","community","service_area",3,1,2,0
+"CA5400504","PORTERVILLE MOBILE VILLAGE","community","service_area",1,1,0,0
+"CA5400505","HARTLAND CHRISTIAN CAMP","community","service_area",1,1,0,0
+"CA5400519","PALO VERDE UNION ELEMENTARY SCHOOL","non-transient non-community","service_area",1,1,0,0
+"CA5400529","SHADY GROVE  MOBILE HOME PARK, LLC","community","service_area",1,1,0,0
+"CA5400537","LINDY'S LANDING","community","service_area",1,1,0,0
+"CA5400538","ACCELERATED CHARTER HIGH SCHOOL","non-transient non-community","service_area",1,1,0,0
+"CA5400548","KINGS INN MOTEL","transient non-community","service_area",2,1,1,0
+"CA5400556","RIVER RETREAT MUTUAL WATER COMPANY","community","service_area",2,1,1,0
+"CA5400583","CUTLER PARK","transient non-community","service_area",3,1,2,0
+"CA5400602","EAGLE'S NEST RESORT","community","service_area",1,1,0,0
+"CA5400604","MOUNTAIN VIEW DUPLEXES","community","service_area",2,1,1,0
+"CA5400616","LEMON COVE WATER COMPANY","community","service_area",1,1,0,0
+"CA5400620","GRAND VIEW SCHOOL","non-transient non-community","service_area",1,1,0,0
+"CA5400624","KINGS RIVER ELEMENTARY SCHOOL","non-transient non-community","service_area",2,1,1,0
+"CA5400629","SEQUOIA RV RANCH","transient non-community","service_area",2,1,1,0
+"CA5400660","LAKE SUCCESS MOBILE LODGE","community","service_area",1,1,0,0
+"CA5400679","MADSON GARDENS APARTMENTS","community","service_area",1,1,0,0
+"CA5400682","PLAINVIEW MWC - CENTRAL WATER","community","service_area",1,1,0,0
+"CA5400696","USACE - TULE RECREATION AREA","transient non-community","service_area",2,1,1,0
+"CA5400704","THREE RIVERS ELEMENTARY SCHOOL","non-transient non-community","service_area",1,1,0,0
+"CA5400708","ALPINE VILLAGE WATER COMPANY","transient non-community","service_area",2,1,0,1
+"CA5400711","SIERRA VIEW JR ACADEMY","non-transient non-community","service_area",2,1,1,0
+"CA5400713","OAK VALLEY SCHOOL","non-transient non-community","service_area",1,1,0,0
+"CA5400714","SUNDALE UNION SCHOOL","non-transient non-community","service_area",1,1,0,0
+"CA5400718","WILLIAMS MUTUAL  WATER COMPANY","community","service_area",2,1,1,0
+"CA5400728","GRIER MUTUAL WATER COMPANY","community","service_area",1,1,0,0
+"CA5400744","EAST THREE RIVERS MUTUAL WATER CORP","community","service_area",1,1,0,0
+"CA5400750","AUTOCAMP SEQUOIA","transient non-community","service_area",3,1,2,0
+"CA5400755","USACE-KAWEAH RECREATION AREA","transient non-community","service_area",2,1,1,0
+"CA5400757","USACE-HORSE CREEK CAMPGROUND","transient non-community","service_area",1,1,0,0
+"CA5400765","USFS-PEPPERMINT WORK CENTER","transient non-community","service_area",1,1,0,0
+"CA5400769","FOOTHILL APARTMENTS","community","service_area",1,1,0,0
+"CA5400783","USFS-LOWER PEPPERMINT","transient non-community","service_area",1,1,0,0
+"CA5400792","WOODVILLE FARM LABOR CENTER","community","service_area",2,1,1,0
+"CA5400795","WAUKENA ELEMENTARY SCHOOL","non-transient non-community","service_area",1,1,0,0
+"CA5400797","TULARE CO CORRECTIONAL CENTER ROAD CAMP","non-transient non-community","service_area",2,1,1,0
+"CA5400810","AKAL TRAVEL PLAZA","transient non-community","service_area",1,1,0,0
+"CA5400819","MOUNTAIN VIEW MHP","community","service_area",2,1,1,0
+"CA5400826","USFS-FISH CREEK CAMPGROUND","transient non-community","service_area",1,1,0,0
+"CA5400850","PACKWOOD SCHOOL","non-transient non-community","service_area",2,1,1,0
+"CA5400875","VILLAGE APARTMENTS","community","service_area",2,1,1,0
+"CA5400882","PLEASANT VIEW  WEST SCHOOL","non-transient non-community","service_area",2,1,1,0
+"CA5400884","ROCKFORD SCHOOL","non-transient non-community","service_area",1,1,0,0
+"CA5400886","COLUMBINE SCHOOL","non-transient non-community","service_area",1,1,0,0
+"CA5400917","SHOP N GO","transient non-community","service_area",2,1,1,0
+"CA5400922","BARTLETT PARK","transient non-community","service_area",1,1,0,0
+"CA5400928","VISALIA SALES YARD","transient non-community","service_area",2,1,1,0
+"CA5400964","SIERRA VISTA ASSOCIATION","community","service_area",1,1,0,0
+"CA5400968","IMPROVEMENT DISTRICT NO. 1","community","service_area",4,1,3,0
+"CA5400972","OUTSIDE CREEK SCHOOL","non-transient non-community","service_area",1,1,0,0
+"CA5400985","BOB'S TINY MART","transient non-community","service_area",1,1,0,0
+"CA5400994","HOPE ELEMENTARY SCHOOL DISTRICT","non-transient non-community","service_area",2,1,1,0
+"CA5401001","MARISCOS LA LANGOSTA WATER SYSTEM","transient non-community","service_area",2,1,1,0
+"CA5401026","DEER MEADOW MUTUAL WATER COMPANY","community","service_area",1,1,0,0
+"CA5401044","CALTRANS - VISALIA MAINTENANCE STATION","non-transient non-community","service_area",1,1,0,0
+"CA5401045","CALTRANS PHILLIP S. RAINE SFTY RSRA NB","transient non-community","service_area",2,1,1,0
+"CA5401047","CALTRANS PHILLIP S. RAINE SFTY RSRA SB","transient non-community","service_area",2,1,1,0
+"CA5401084","SUG'S MOUNTAIN HOUSE","transient non-community","service_area",1,1,0,0
+"CA5401094","RJ'S TRAVEL CENTER","transient non-community","service_area",2,1,1,0
+"CA5402019","THABIT","transient non-community","service_area",2,1,1,0
+"CA5402022","BRAVO FARMS TRAVER","transient non-community","service_area",2,1,1,0
+"CA5402026","USFS-TROY MEADOW CAMPGROUND","transient non-community","service_area",2,1,1,0
+"CA5402030","WAUKENA MARKET","transient non-community","service_area",2,1,1,0
+"CA5402041","BIG B'S TRAVEL CENTER #2","transient non-community","service_area",3,1,2,0
+"CA5402057","DEER CREEK RV PARK","transient non-community","service_area",1,1,0,0
+"CA5403007","E.M. THARP, INC.","non-transient non-community","service_area",1,1,0,0
+"CA5403011","USA PETRO SUPER STOP","transient non-community","service_area",1,1,0,0
+"CA5403020","USFS-HORSE MEADOW CAMPGROUND","transient non-community","service_area",1,1,0,0
+"CA5403022","APTCO LLC","non-transient non-community","service_area",2,1,1,0
+"CA5403041","FAMILY TREE FARMS","non-transient non-community","service_area",3,1,2,0
+"CA5403047","CASILLAS WATER SYSTEM","transient non-community","service_area",1,1,0,0
+"CA5403048","JDH","non-transient non-community","service_area",2,1,1,0
+"CA5403050","TULARE COUNTY HAULING","non-transient non-community","service_area",2,1,1,0
+"CA5403051","FRIENDS RV PARK","transient non-community","service_area",1,1,0,0
+"CA5403062","COMFORT INN & SUITES","transient non-community","service_area",1,1,0,0
+"CA5403083","KING FRESH PACKING & COOLING","non-transient non-community","service_area",1,1,0,0
+"CA5403089","GRUMPY BEARS RETREAT","transient non-community","service_area",1,1,0,0
+"CA5403106","CALIFORNIA CITRUS ASSOCIATION","non-transient non-community","service_area",1,1,0,0
+"CA5403118","SAPUTO DAIRY FOOD USA","non-transient non-community","service_area",1,1,0,0
+"CA5403119","VENTURA COASTAL, LLC - TIPTON DIVISION","non-transient non-community","service_area",3,1,2,0
+"CA5403121","INTERNATIONAL PAPER - EXETER BULK","non-transient non-community","service_area",1,1,0,0
+"CA5403126","FAMILY EDUCATION CENTER","non-transient non-community","service_area",1,1,0,0
+"CA5403130","ELEANOR ROOSEVELT COMM LEARNING CTR","non-transient non-community","service_area",1,1,0,0
+"CA5403131","SUNNY ACRES PRESCHOOL","non-transient non-community","service_area",2,1,1,0
+"CA5403132","CALGREN RENEWABLE FUELS","non-transient non-community","service_area",2,1,1,0
+"CA5403137","USACE-SLICK ROCK DAY USE","transient non-community","service_area",1,1,0,0
+"CA5403144","ALI MUTUAL WATER CO","community","service_area",1,1,0,0
+"CA5403146","LIBERTY ELEMENTARY SCHOOL","non-transient non-community","service_area",1,1,0,0
+"CA5403147","EXETER KINGDOM HALL","transient non-community","service_area",1,1,0,0
+"CA5403150","HARI'S MARKET","transient non-community","service_area",1,1,0,0
+"CA5403154","WILLITTS EQUIPMENT COMPANY, INC.","non-transient non-community","service_area",1,1,0,0
+"CA5403201","WIEBE FARMS","transient non-community","service_area",1,1,0,0
+"CA5403208","SOULTS PUMP & EQUIPMENT COMPANY","non-transient non-community","service_area",2,1,1,0
+"CA5403211","BOOTH RANCHES LLC","non-transient non-community","service_area",3,1,2,0
+"CA5403213","TEEN CHALLENGE","community","service_area",1,1,0,0
+"CA5403217","OKIEVILLE HIGHLAND ACRES MWC","community","service_area",1,1,0,0
+"CA5410012","STRATHMORE PUBLIC UTIL DIST","community","service_area",5,1,4,0
+"CA5410039","PLAINVIEW MUTUAL WATER COMPANY","community","service_area",3,1,2,0
+"CA5410041","CWS - TULCO WATER COMPANY","community","service_area",4,1,3,0
+"CA5410050","ALPAUGH COMMUNITY SERVICES DISTRICT","community","service_area",2,1,1,0
+"CA5410503","NPS-WOLVERTON","community","service_area",2,1,1,0
+"CA5410513","NPS-ASH MOUNTAIN","community","service_area",2,1,0,1
+"CA1500364","KERNVALE MUTUAL WATER CO","community","service_area",1,0,1,0
+"CA1500371","UNION PACIFIC RAILROAD CO.-KEENE WATER","community","service_area",6,0,6,0
+"CA1500566","SPRING MOUNTAIN MUTUAL WATER COMPANY","community","service_area",2,0,2,0
+"CA1502325","KERN CO P&R-TEHACHAPI MT PARK WATER","transient non-community","service_area",2,0,0,2
+"CA1502418","INDIAN WELLS LODGE","transient non-community","service_area",1,0,0,1
+"CA1502757","SKI WEST VILLAGE WATER SYSTEM","transient non-community","service_area",1,0,1,0
+"CA1503230","LDS CHURCH - FRAZIER PARK","transient non-community","service_area",1,0,1,0
+"CA1503270","LAKE ISABELLA COMMUNITY SERVICES DIST","community","service_area",4,0,4,0
+"CA1610700","LEMOORE NAVAL AIR STATION","community","service_area",4,0,4,0
+"CA5400709","SEQUOIA UNION ELEMENTARY SCHOOL","non-transient non-community","service_area",2,0,2,0
+"CA5401071","SILVER CITY WATER CO.","transient non-community","service_area",1,0,0,1
+"CA5402046","MCWANE PLANT AND INDUSTRIAL, LLC","non-transient non-community","service_area",1,0,1,0
+"CA5403151","ARCO AM PM - PIXLEY","transient non-community","service_area",1,0,1,0

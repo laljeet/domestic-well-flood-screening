@@ -1,0 +1,17 @@
+"asset_type","county","assets","population","domestic_wells"
+"service_area","Kern",260,980155,NA
+"service_area","Kings",20,143552,NA
+"service_area","Tulare",194,450664,NA
+"public_well","Kern",768,NA,NA
+"public_well","Kings",78,NA,NA
+"public_well","Tulare",560,NA,NA
+"state_small_system","Kern",95,1525,NA
+"state_small_system","Kings",3,54,NA
+"state_small_system","Tulare",29,446,NA
+"domestic_section","Kern",1312,NA,5680
+"domestic_section","Kings",343,NA,2009
+"domestic_section","Tulare",1254,NA,6318
+"service_area","All",474,1574371,NA
+"public_well","All",1406,NA,NA
+"state_small_system","All",127,2025,NA
+"domestic_section","All",2909,NA,14007

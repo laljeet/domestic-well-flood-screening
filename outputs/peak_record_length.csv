@@ -1,0 +1,9 @@
+"site_no","name","peak_site_no","n_peaks","first_peak_wy","last_peak_wy","missing_peak_wy","n_usable_daily_wy","usable_daily_spans","peak_wy_without_usable_daily"
+"11199500","White River near Ducor","11199500",44,1943,2005,"1944, 1954-1971",46,"1943-1953, 1972-2005, 2026",NA
+"11200800","Deer Creek near Fountain Springs","11200800",59,1967,2025,NA,58,"1969-2026","1967-1968"
+"11211300","Dry Creek near Lemoncove","11211300",37,1956,1997,"1957-1959, 1995-1996",35,"1960-1994","1956, 1997"
+"11197800","Poso Creek near Oildale","11197800",28,1958,1985,NA,26,"1960-1985","1958-1959"
+"11196400","Caliente Creek above Tehachapi Creek","11196400",22,1962,1983,NA,21,"1962-1982","1983"
+"11186001","Kern River near Kernville, combined flow","11186000",114,1912,2025,NA,114,"1912-2025",NA
+"11192501","Kern River near Democrat Springs, total flow","11192501",38,1988,2025,NA,74,"1951-2019, 2021-2025","2020"
+"11204900","Tule River below Success Dam","11204900",36,1951,1988,"1952-1953",30,"1961-1990","1951, 1954-1960"

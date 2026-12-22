@@ -1,0 +1,557 @@
+"asset_id","asset_type","pwsid","name","county","population","domestic_wells"
+"SA_CA1500096","service_area","CA1500096","OLD RIVER MUTUAL WATER COMPANY","Kern",130,NA
+"SA_CA1500344","service_area","CA1500344","SOUTH KERN MUTUAL WATER COMPANY","Kern",32,NA
+"SA_CA1502653","service_area","CA1502653","BELLA VISTA MUTUAL WATER COMPANY","Kern",150,NA
+"SA_CA1502699","service_area","CA1502699","EAST WILSON ROAD WATER COMPANY","Kern",46,NA
+"SA_CA1503380","service_area","CA1503380","J G BOSWELL TOMATO COMPANY LLC","Kern",38,NA
+"SA_CA1503384","service_area","CA1503384","SOUTH VALLEY FARMS-BEECH HULLER/OFFICE","Kern",75,NA
+"SA_CA1503397","service_area","CA1503397","CALVARY CHAPEL","Kern",107,NA
+"SA_CA1503509","service_area","CA1503509","THE ANNE SIPPI CLINIC-RIVERSIDE RANCH","Kern",51,NA
+"SA_CA1503576","service_area","CA1503576","ANTHONY VINEYARDS WATER SYSTEM","Kern",60,NA
+"SA_CA1503687","service_area","CA1503687","COSTAJO ARCO AMPM","Kern",505,NA
+"SA_CA1504014","service_area","CA1504014","BUTTONWILLOW RACEWAY PARK CIRCUIT","Kern",350,NA
+"SA_CA1510019","service_area","CA1510019","SHAFTER, CITY OF","Kern",21915,NA
+"SA_CA1510701","service_area","CA1510701","EDWARDS AFB - MAIN BASE","Kern",12692,NA
+"SA_CA1510702","service_area","CA1510702","EDWARDS AFB - AIR FORCE RESEARCH LAB","Kern",446,NA
+"SA_CA1600249","service_area","CA1600249","MORNING STAR KING, LLC","Kings",80,NA
+"SA_CA1610001","service_area","CA1610001","ARMONA COMMUNITY SERVICES DIST","Kings",4143,NA
+"SA_CA1610003","service_area","CA1610003","HANFORD, CITY OF","Kings",62127,NA
+"SA_CA1610007","service_area","CA1610007","HOME GARDEN CSD","Kings",1750,NA
+"SA_CA5400884","service_area","CA5400884","ROCKFORD SCHOOL","Tulare",321,NA
+"SA_CA5402026","service_area","CA5402026","USFS-TROY MEADOW CAMPGROUND","Tulare",18,NA
+"SA_CA5403146","service_area","CA5403146","LIBERTY ELEMENTARY SCHOOL","Tulare",818,NA
+"SA_CA5403204","service_area","CA5403204","FOUR STAR FRUIT","Tulare",80,NA
+"SA_CA5410025","service_area","CA5410025","WOODVILLE PUBLIC UTILITY DIST","Tulare",1740,NA
+"SA_CA5410026","service_area","CA5410026","POPLAR COMM SERVICE DIST","Tulare",2200,NA
+"SA_CA5410503","service_area","CA5410503","NPS-WOLVERTON","Tulare",165,NA
+"PW_CA1510022_019_019","public_well","CA1510022","WEST KERN WATER DISTRICT","Kern",NA,NA
+"PW_CA5403204_001_001","public_well","CA5403204","FOUR STAR FRUIT","Tulare",NA,NA
+"PW_CA1510025_014_014","public_well","CA1510025","STALLION SPRINGS CSD","Kern",NA,NA
+"PW_CA5400884_003_003","public_well","CA5400884","ROCKFORD SCHOOL","Tulare",NA,NA
+"PW_CA1500478_002_002","public_well","CA1500478","VALLEY ESTATES POA, INC.","Kern",NA,NA
+"PW_CA1502699_001_001","public_well","CA1502699","EAST WILSON ROAD WATER COMPANY","Kern",NA,NA
+"PW_CA1600249_001_001","public_well","CA1600249","MORNING STAR KING, LLC","Kings",NA,NA
+"PW_CA1503687_001_001","public_well","CA1503687","COSTAJO ARCO AMPM","Kern",NA,NA
+"PW_CA1510702_002_002","public_well","CA1510702","EDWARDS AFB - AIR FORCE RESEARCH LAB","Kern",NA,NA
+"PW_CA1503397_001_001","public_well","CA1503397","CALVARY CHAPEL","Kern",NA,NA
+"PW_CA1610006_001_001","public_well","CA1610006","STRATFORD PUD","Kings",NA,NA
+"PW_CA1500475_001_001","public_well","CA1500475","KRISTA MUTUAL WATER COMPANY","Kern",NA,NA
+"PW_CA1610006_002_002","public_well","CA1610006","STRATFORD PUD","Kings",NA,NA
+"PW_CA1503576_005_005","public_well","CA1503576","ANTHONY VINEYARDS WATER SYSTEM","Kern",NA,NA
+"PW_CA1504014_001_001","public_well","CA1504014","BUTTONWILLOW RACEWAY PARK CIRCUIT","Kern",NA,NA
+"PW_CA5400536_002_002","public_well","CA5400536","KINGS RIVER ESTATES MUTUAL WATER COMPANY","Tulare",NA,NA
+"PW_CA1510701_012_012","public_well","CA1510701","EDWARDS AFB - MAIN BASE","Kern",NA,NA
+"PW_CA1510019_027_027","public_well","CA1510019","SHAFTER, CITY OF","Kern",NA,NA
+"PW_CA1504001_002_002","public_well","CA1504001","WONDERFUL NURSERIES, LLC","Kern",NA,NA
+"PW_CA1504000_001_001","public_well","CA1504000","FAMOSO NUT COMPANY","Kern",NA,NA
+"PW_CA5403204_003_003","public_well","CA5403204","FOUR STAR FRUIT","Tulare",NA,NA
+"PW_CA5410801_009_009","public_well","CA5410801","PORTERVILLE DEVELOPMENTAL CENTER","Tulare",NA,NA
+"PW_CA1610001_007_007","public_well","CA1610001","ARMONA COMMUNITY SERVICES DIST","Kings",NA,NA
+"PW_CA1610003_036_036","public_well","CA1610003","HANFORD, CITY OF","Kings",NA,NA
+"PW_CA1510022_017_017","public_well","CA1510022","WEST KERN WATER DISTRICT","Kern",NA,NA
+"PW_CA1600249_005_005","public_well","CA1600249","MORNING STAR KING, LLC","Kings",NA,NA
+"PW_CA1510032_006_006","public_well","CA1510032","CALIFORNIA CITY, CITY OF","Kern",NA,NA
+"PW_CA5410503_001_001","public_well","CA5410503","NPS-WOLVERTON","Tulare",NA,NA
+"PW_CA5410025_004_004","public_well","CA5410025","WOODVILLE PUBLIC UTILITY DIST","Tulare",NA,NA
+"PW_CA1510038_049_049","public_well","CA1510038","BEAR VALLEY CSD","Kern",NA,NA
+"PW_CA1510022_020_020","public_well","CA1510022","WEST KERN WATER DISTRICT","Kern",NA,NA
+"PW_CA1510014_015_015","public_well","CA1510014","MOJAVE PUD","Kern",NA,NA
+"PW_CA1503509_005_005","public_well","CA1503509","THE ANNE SIPPI CLINIC-RIVERSIDE RANCH","Kern",NA,NA
+"PW_CA5402026_002_002","public_well","CA5402026","USFS-TROY MEADOW CAMPGROUND","Tulare",NA,NA
+"PW_CA1510025_018_018","public_well","CA1510025","STALLION SPRINGS CSD","Kern",NA,NA
+"PW_CA1510005_019_019","public_well","CA1510005","DELANO, CITY OF","Kern",NA,NA
+"PW_CA1510045_045_045","public_well","CA1510045","GOLDEN HILLS CSD","Kern",NA,NA
+"PW_CA1503666_001_001","public_well","CA1503666","NEW LEGEND LOGISTICS","Kern",NA,NA
+"PW_CA1600264_002_002","public_well","CA1600264","WESTSIDE LOCKERS","Kings",NA,NA
+"PW_CA1610003_044_044","public_well","CA1610003","HANFORD, CITY OF","Kings",NA,NA
+"PW_CA1510031_145_145","public_well","CA1510031","BAKERSFIELD, CITY OF","Kern",NA,NA
+"PW_CA1610005_021_021","public_well","CA1610005","LEMOORE, CITY OF","Kings",NA,NA
+"PW_CA1610005_010_010","public_well","CA1610005","LEMOORE, CITY OF","Kings",NA,NA
+"PW_CA1503380_001_001","public_well","CA1503380","J G BOSWELL TOMATO COMPANY LLC","Kern",NA,NA
+"PW_CA5403146_001_001","public_well","CA5403146","LIBERTY ELEMENTARY SCHOOL","Tulare",NA,NA
+"PW_CA1503686_001_001","public_well","CA1503686","MILLENNIUM PACIFIC GREENHOUSES","Kern",NA,NA
+"PW_CA1510022_016_016","public_well","CA1510022","WEST KERN WATER DISTRICT","Kern",NA,NA
+"PW_CA1502653_002_002","public_well","CA1502653","BELLA VISTA MUTUAL WATER COMPANY","Kern",NA,NA
+"PW_CA1502653_001_001","public_well","CA1502653","BELLA VISTA MUTUAL WATER COMPANY","Kern",NA,NA
+"PW_CA5410801_006_006","public_well","CA5410801","PORTERVILLE DEVELOPMENTAL CENTER","Tulare",NA,NA
+"PW_CA5410801_010_010","public_well","CA5410801","PORTERVILLE DEVELOPMENTAL CENTER","Tulare",NA,NA
+"PW_CA1503623_002_002","public_well","CA1503623","JAKOV DULCICH & SONS WATER SYSTEM","Kern",NA,NA
+"SS_CA1502609","state_small_system","CA1502609","NORTHEAST LELITER CO-OP","Kern",0,NA
+"DS_KingsM17S21E34","domestic_section",NA,"M17S21E34","Kings",NA,12
+"DS_KingsM17S22E25","domestic_section",NA,"M17S22E25","Kings",NA,3
+"DS_KingsM17S22E26","domestic_section",NA,"M17S22E26","Kings",NA,6
+"DS_KingsM17S22E33","domestic_section",NA,"M17S22E33","Kings",NA,6
+"DS_KingsM17S22E34","domestic_section",NA,"M17S22E34","Kings",NA,3
+"DS_KingsM17S22E35","domestic_section",NA,"M17S22E35","Kings",NA,3
+"DS_KingsM17S22E36","domestic_section",NA,"M17S22E36","Kings",NA,1
+"DS_KingsM18S20E13","domestic_section",NA,"M18S20E13","Kings",NA,4
+"DS_KingsM18S20E25","domestic_section",NA,"M18S20E25","Kings",NA,6
+"DS_KingsM18S20E35","domestic_section",NA,"M18S20E35","Kings",NA,1
+"DS_KingsM18S20E36","domestic_section",NA,"M18S20E36","Kings",NA,18
+"DS_KingsM18S21E01","domestic_section",NA,"M18S21E01","Kings",NA,15
+"DS_KingsM18S21E03","domestic_section",NA,"M18S21E03","Kings",NA,11
+"DS_KingsM18S21E04","domestic_section",NA,"M18S21E04","Kings",NA,10
+"DS_KingsM18S21E06","domestic_section",NA,"M18S21E06","Kings",NA,7
+"DS_KingsM18S21E07","domestic_section",NA,"M18S21E07","Kings",NA,3
+"DS_KingsM18S21E08","domestic_section",NA,"M18S21E08","Kings",NA,5
+"DS_KingsM18S21E09","domestic_section",NA,"M18S21E09","Kings",NA,5
+"DS_KingsM18S21E10","domestic_section",NA,"M18S21E10","Kings",NA,4
+"DS_KingsM18S21E12","domestic_section",NA,"M18S21E12","Kings",NA,20
+"DS_KingsM18S21E15","domestic_section",NA,"M18S21E15","Kings",NA,19
+"DS_KingsM18S21E17","domestic_section",NA,"M18S21E17","Kings",NA,5
+"DS_KingsM18S21E18","domestic_section",NA,"M18S21E18","Kings",NA,3
+"DS_KingsM18S21E19","domestic_section",NA,"M18S21E19","Kings",NA,5
+"DS_KingsM18S21E20","domestic_section",NA,"M18S21E20","Kings",NA,45
+"DS_KingsM18S21E21","domestic_section",NA,"M18S21E21","Kings",NA,76
+"DS_KingsM18S21E22","domestic_section",NA,"M18S21E22","Kings",NA,13
+"DS_KingsM18S21E27","domestic_section",NA,"M18S21E27","Kings",NA,9
+"DS_KingsM18S21E28","domestic_section",NA,"M18S21E28","Kings",NA,41
+"DS_KingsM18S21E29","domestic_section",NA,"M18S21E29","Kings",NA,11
+"DS_KingsM18S21E31","domestic_section",NA,"M18S21E31","Kings",NA,6
+"DS_KingsM18S21E32","domestic_section",NA,"M18S21E32","Kings",NA,19
+"DS_KingsM18S22E02","domestic_section",NA,"M18S22E02","Kings",NA,2
+"DS_KingsM18S22E03","domestic_section",NA,"M18S22E03","Kings",NA,1
+"DS_KingsM18S22E04","domestic_section",NA,"M18S22E04","Kings",NA,3
+"DS_KingsM18S22E05","domestic_section",NA,"M18S22E05","Kings",NA,4
+"DS_KingsM18S22E06","domestic_section",NA,"M18S22E06","Kings",NA,14
+"DS_KingsM18S22E07","domestic_section",NA,"M18S22E07","Kings",NA,7
+"DS_KingsM18S22E08","domestic_section",NA,"M18S22E08","Kings",NA,10
+"DS_KingsM18S22E09","domestic_section",NA,"M18S22E09","Kings",NA,4
+"DS_KingsM18S22E10","domestic_section",NA,"M18S22E10","Kings",NA,7
+"DS_KingsM18S22E11","domestic_section",NA,"M18S22E11","Kings",NA,3
+"DS_KingsM18S22E14","domestic_section",NA,"M18S22E14","Kings",NA,1
+"DS_KingsM18S22E15","domestic_section",NA,"M18S22E15","Kings",NA,6
+"DS_KingsM18S22E16","domestic_section",NA,"M18S22E16","Kings",NA,3
+"DS_KingsM18S22E17","domestic_section",NA,"M18S22E17","Kings",NA,3
+"DS_KingsM18S22E20","domestic_section",NA,"M18S22E20","Kings",NA,22
+"DS_KingsM18S22E21","domestic_section",NA,"M18S22E21","Kings",NA,10
+"DS_KingsM18S22E22","domestic_section",NA,"M18S22E22","Kings",NA,9
+"DS_KingsM18S22E27","domestic_section",NA,"M18S22E27","Kings",NA,3
+"DS_KingsM18S22E29","domestic_section",NA,"M18S22E29","Kings",NA,16
+"DS_KingsM18S22E31","domestic_section",NA,"M18S22E31","Kings",NA,36
+"DS_KingsM18S22E32","domestic_section",NA,"M18S22E32","Kings",NA,8
+"DS_KingsM18S22E33","domestic_section",NA,"M18S22E33","Kings",NA,12
+"DS_KingsM18S22E34","domestic_section",NA,"M18S22E34","Kings",NA,7
+"DS_KingsM18S23E33","domestic_section",NA,"M18S23E33","Kings",NA,2
+"DS_KingsM19S20E01","domestic_section",NA,"M19S20E01","Kings",NA,10
+"DS_KingsM19S20E11","domestic_section",NA,"M19S20E11","Kings",NA,13
+"DS_KingsM19S20E12","domestic_section",NA,"M19S20E12","Kings",NA,11
+"DS_KingsM19S20E13","domestic_section",NA,"M19S20E13","Kings",NA,9
+"DS_KingsM19S20E14","domestic_section",NA,"M19S20E14","Kings",NA,16
+"DS_KingsM19S20E15","domestic_section",NA,"M19S20E15","Kings",NA,19
+"DS_KingsM19S20E16","domestic_section",NA,"M19S20E16","Kings",NA,1
+"DS_KingsM19S20E20","domestic_section",NA,"M19S20E20","Kings",NA,1
+"DS_KingsM19S20E21","domestic_section",NA,"M19S20E21","Kings",NA,2
+"DS_KingsM19S20E22","domestic_section",NA,"M19S20E22","Kings",NA,2
+"DS_KingsM19S20E23","domestic_section",NA,"M19S20E23","Kings",NA,8
+"DS_KingsM19S20E24","domestic_section",NA,"M19S20E24","Kings",NA,8
+"DS_KingsM19S20E25","domestic_section",NA,"M19S20E25","Kings",NA,4
+"DS_KingsM19S20E26","domestic_section",NA,"M19S20E26","Kings",NA,4
+"DS_KingsM19S20E27","domestic_section",NA,"M19S20E27","Kings",NA,10
+"DS_KingsM19S20E28","domestic_section",NA,"M19S20E28","Kings",NA,6
+"DS_KingsM19S20E29","domestic_section",NA,"M19S20E29","Kings",NA,2
+"DS_KingsM19S20E32","domestic_section",NA,"M19S20E32","Kings",NA,2
+"DS_KingsM19S21E01","domestic_section",NA,"M19S21E01","Kings",NA,5
+"DS_KingsM19S21E03","domestic_section",NA,"M19S21E03","Kings",NA,8
+"DS_KingsM19S21E04","domestic_section",NA,"M19S21E04","Kings",NA,22
+"DS_KingsM19S21E05","domestic_section",NA,"M19S21E05","Kings",NA,12
+"DS_KingsM19S21E07","domestic_section",NA,"M19S21E07","Kings",NA,12
+"DS_KingsM19S21E08","domestic_section",NA,"M19S21E08","Kings",NA,6
+"DS_KingsM19S21E09","domestic_section",NA,"M19S21E09","Kings",NA,14
+"DS_KingsM19S21E10","domestic_section",NA,"M19S21E10","Kings",NA,17
+"DS_KingsM19S21E12","domestic_section",NA,"M19S21E12","Kings",NA,5
+"DS_KingsM19S21E13","domestic_section",NA,"M19S21E13","Kings",NA,4
+"DS_KingsM19S21E14","domestic_section",NA,"M19S21E14","Kings",NA,8
+"DS_KingsM19S21E15","domestic_section",NA,"M19S21E15","Kings",NA,3
+"DS_KingsM19S21E17","domestic_section",NA,"M19S21E17","Kings",NA,5
+"DS_KingsM19S21E18","domestic_section",NA,"M19S21E18","Kings",NA,8
+"DS_KingsM19S21E19","domestic_section",NA,"M19S21E19","Kings",NA,3
+"DS_KingsM19S21E20","domestic_section",NA,"M19S21E20","Kings",NA,6
+"DS_KingsM19S21E23","domestic_section",NA,"M19S21E23","Kings",NA,1
+"DS_KingsM19S21E24","domestic_section",NA,"M19S21E24","Kings",NA,3
+"DS_KingsM19S21E25","domestic_section",NA,"M19S21E25","Kings",NA,2
+"DS_KingsM19S21E26","domestic_section",NA,"M19S21E26","Kings",NA,1
+"DS_KingsM19S21E28","domestic_section",NA,"M19S21E28","Kings",NA,2
+"DS_KingsM19S21E31","domestic_section",NA,"M19S21E31","Kings",NA,1
+"DS_KingsM19S21E34","domestic_section",NA,"M19S21E34","Kings",NA,2
+"DS_KingsM19S22E03","domestic_section",NA,"M19S22E03","Kings",NA,6
+"DS_KingsM19S22E04","domestic_section",NA,"M19S22E04","Kings",NA,6
+"DS_KingsM19S22E05","domestic_section",NA,"M19S22E05","Kings",NA,18
+"DS_KingsM19S22E06","domestic_section",NA,"M19S22E06","Kings",NA,13
+"DS_KingsM19S22E07","domestic_section",NA,"M19S22E07","Kings",NA,7
+"DS_KingsM19S22E08","domestic_section",NA,"M19S22E08","Kings",NA,7
+"DS_KingsM19S22E09","domestic_section",NA,"M19S22E09","Kings",NA,6
+"DS_KingsM19S22E10","domestic_section",NA,"M19S22E10","Kings",NA,5
+"DS_KingsM19S22E15","domestic_section",NA,"M19S22E15","Kings",NA,4
+"DS_KingsM19S22E16","domestic_section",NA,"M19S22E16","Kings",NA,2
+"DS_KingsM19S22E17","domestic_section",NA,"M19S22E17","Kings",NA,6
+"DS_KingsM19S22E18","domestic_section",NA,"M19S22E18","Kings",NA,8
+"DS_KingsM19S22E21","domestic_section",NA,"M19S22E21","Kings",NA,4
+"DS_KingsM19S22E22","domestic_section",NA,"M19S22E22","Kings",NA,1
+"DS_KingsM19S22E27","domestic_section",NA,"M19S22E27","Kings",NA,1
+"DS_KingsM19S22E28","domestic_section",NA,"M19S22E28","Kings",NA,3
+"DS_KingsM19S22E29","domestic_section",NA,"M19S22E29","Kings",NA,2
+"DS_KingsM19S22E30","domestic_section",NA,"M19S22E30","Kings",NA,1
+"DS_KingsM19S22E31","domestic_section",NA,"M19S22E31","Kings",NA,4
+"DS_KingsM19S22E32","domestic_section",NA,"M19S22E32","Kings",NA,1
+"DS_KingsM19S23E04","domestic_section",NA,"M19S23E04","Kings",NA,1
+"DS_KingsM19S23E05","domestic_section",NA,"M19S23E05","Kings",NA,2
+"DS_KingsM20S20E01","domestic_section",NA,"M20S20E01","Kings",NA,1
+"DS_KingsM20S20E12","domestic_section",NA,"M20S20E12","Kings",NA,3
+"DS_KingsM20S20E13","domestic_section",NA,"M20S20E13","Kings",NA,4
+"DS_KingsM20S20E16","domestic_section",NA,"M20S20E16","Kings",NA,2
+"DS_KingsM20S20E22","domestic_section",NA,"M20S20E22","Kings",NA,1
+"DS_KingsM20S21E01","domestic_section",NA,"M20S21E01","Kings",NA,6
+"DS_KingsM20S21E02","domestic_section",NA,"M20S21E02","Kings",NA,1
+"DS_KingsM20S21E04","domestic_section",NA,"M20S21E04","Kings",NA,1
+"DS_KingsM20S21E05","domestic_section",NA,"M20S21E05","Kings",NA,1
+"DS_KingsM20S21E08","domestic_section",NA,"M20S21E08","Kings",NA,2
+"DS_KingsM20S21E09","domestic_section",NA,"M20S21E09","Kings",NA,2
+"DS_KingsM20S21E12","domestic_section",NA,"M20S21E12","Kings",NA,2
+"DS_KingsM20S21E13","domestic_section",NA,"M20S21E13","Kings",NA,1
+"DS_KingsM20S21E17","domestic_section",NA,"M20S21E17","Kings",NA,1
+"DS_KingsM20S22E05","domestic_section",NA,"M20S22E05","Kings",NA,2
+"DS_KingsM20S22E06","domestic_section",NA,"M20S22E06","Kings",NA,7
+"DS_KingsM20S22E07","domestic_section",NA,"M20S22E07","Kings",NA,3
+"DS_KingsM20S22E08","domestic_section",NA,"M20S22E08","Kings",NA,1
+"DS_KingsM20S22E12","domestic_section",NA,"M20S22E12","Kings",NA,3
+"DS_KingsM20S22E36","domestic_section",NA,"M20S22E36","Kings",NA,1
+"DS_KingsM21S21E01","domestic_section",NA,"M21S21E01","Kings",NA,1
+"DS_KingsM21S22E01","domestic_section",NA,"M21S22E01","Kings",NA,1
+"DS_KingsM21S22E02","domestic_section",NA,"M21S22E02","Kings",NA,6
+"DS_KingsM21S22E10","domestic_section",NA,"M21S22E10","Kings",NA,1
+"DS_KingsM21S22E11","domestic_section",NA,"M21S22E11","Kings",NA,4
+"DS_KernM25S18E33","domestic_section",NA,"M25S18E33","Kern",NA,1
+"DS_KernM25S22E16","domestic_section",NA,"M25S22E16","Kern",NA,1
+"DS_KernM25S25E09","domestic_section",NA,"M25S25E09","Kern",NA,19
+"DS_KernM25S25E33","domestic_section",NA,"M25S25E33","Kern",NA,1
+"DS_KernM25S26E10","domestic_section",NA,"M25S26E10","Kern",NA,1
+"DS_KernM25S26E20","domestic_section",NA,"M25S26E20","Kern",NA,1
+"DS_KernM25S26E33","domestic_section",NA,"M25S26E33","Kern",NA,1
+"DS_KernM25S26E34","domestic_section",NA,"M25S26E34","Kern",NA,1
+"DS_KernM25S33E35","domestic_section",NA,"M25S33E35","Kern",NA,5
+"DS_KernM25S36E27","domestic_section",NA,"M25S36E27","Kern",NA,8
+"DS_KernM25S36E28","domestic_section",NA,"M25S36E28","Kern",NA,8
+"DS_KernM25S36E34","domestic_section",NA,"M25S36E34","Kern",NA,2
+"DS_KernM25S40E14","domestic_section",NA,"M25S40E14","Kern",NA,1
+"DS_KernM25S40E31","domestic_section",NA,"M25S40E31","Kern",NA,1
+"DS_KernM26S18E36","domestic_section",NA,"M26S18E36","Kern",NA,1
+"DS_KernM26S23E32","domestic_section",NA,"M26S23E32","Kern",NA,2
+"DS_KernM26S24E36","domestic_section",NA,"M26S24E36","Kern",NA,2
+"DS_KernM26S25E02","domestic_section",NA,"M26S25E02","Kern",NA,3
+"DS_KernM26S32E16","domestic_section",NA,"M26S32E16","Kern",NA,5
+"DS_KernM26S34E01","domestic_section",NA,"M26S34E01","Kern",NA,1
+"DS_KernM26S35E01","domestic_section",NA,"M26S35E01","Kern",NA,5
+"DS_KernM26S35E15","domestic_section",NA,"M26S35E15","Kern",NA,1
+"DS_KernM26S35E31","domestic_section",NA,"M26S35E31","Kern",NA,1
+"DS_KernM26S36E06","domestic_section",NA,"M26S36E06","Kern",NA,5
+"DS_KernM26S38E26","domestic_section",NA,"M26S38E26","Kern",NA,9
+"DS_KernM26S38E27","domestic_section",NA,"M26S38E27","Kern",NA,1
+"DS_KernM26S39E02","domestic_section",NA,"M26S39E02","Kern",NA,1
+"DS_KernM26S39E23","domestic_section",NA,"M26S39E23","Kern",NA,1
+"DS_KernM26S39E31","domestic_section",NA,"M26S39E31","Kern",NA,10
+"DS_KernM26S40E04","domestic_section",NA,"M26S40E04","Kern",NA,1
+"DS_KernM26S40E05","domestic_section",NA,"M26S40E05","Kern",NA,1
+"DS_KernM26S40E07","domestic_section",NA,"M26S40E07","Kern",NA,3
+"DS_KernM27S22E13","domestic_section",NA,"M27S22E13","Kern",NA,1
+"DS_KernM27S23E04","domestic_section",NA,"M27S23E04","Kern",NA,1
+"DS_KernM27S23E10","domestic_section",NA,"M27S23E10","Kern",NA,1
+"DS_KernM27S24E03","domestic_section",NA,"M27S24E03","Kern",NA,3
+"DS_KernM27S24E08","domestic_section",NA,"M27S24E08","Kern",NA,2
+"DS_KernM27S24E14","domestic_section",NA,"M27S24E14","Kern",NA,1
+"DS_KernM27S24E22","domestic_section",NA,"M27S24E22","Kern",NA,5
+"DS_KernM27S24E23","domestic_section",NA,"M27S24E23","Kern",NA,1
+"DS_KernM27S24E32","domestic_section",NA,"M27S24E32","Kern",NA,1
+"DS_KernM27S24E33","domestic_section",NA,"M27S24E33","Kern",NA,1
+"DS_KernM27S24E36","domestic_section",NA,"M27S24E36","Kern",NA,1
+"DS_KernM27S25E28","domestic_section",NA,"M27S25E28","Kern",NA,1
+"DS_KernM27S25E31","domestic_section",NA,"M27S25E31","Kern",NA,3
+"DS_KernM27S25E34","domestic_section",NA,"M27S25E34","Kern",NA,1
+"DS_KernM27S27E05","domestic_section",NA,"M27S27E05","Kern",NA,1
+"DS_KernM27S38E01","domestic_section",NA,"M27S38E01","Kern",NA,5
+"DS_KernM27S39E04","domestic_section",NA,"M27S39E04","Kern",NA,1
+"DS_KernM27S39E09","domestic_section",NA,"M27S39E09","Kern",NA,1
+"DS_KernM27S39E16","domestic_section",NA,"M27S39E16","Kern",NA,1
+"DS_KernM28S22E10","domestic_section",NA,"M28S22E10","Kern",NA,2
+"DS_KernM28S22E23","domestic_section",NA,"M28S22E23","Kern",NA,1
+"DS_KernM28S23E03","domestic_section",NA,"M28S23E03","Kern",NA,2
+"DS_KernM28S23E07","domestic_section",NA,"M28S23E07","Kern",NA,1
+"DS_KernM28S23E08","domestic_section",NA,"M28S23E08","Kern",NA,1
+"DS_KernM28S23E17","domestic_section",NA,"M28S23E17","Kern",NA,1
+"DS_KernM28S23E21","domestic_section",NA,"M28S23E21","Kern",NA,1
+"DS_KernM28S23E32","domestic_section",NA,"M28S23E32","Kern",NA,1
+"DS_KernM28S24E04","domestic_section",NA,"M28S24E04","Kern",NA,1
+"DS_KernM28S24E08","domestic_section",NA,"M28S24E08","Kern",NA,1
+"DS_KernM28S25E02","domestic_section",NA,"M28S25E02","Kern",NA,2
+"DS_KernM28S25E05","domestic_section",NA,"M28S25E05","Kern",NA,1
+"DS_KernM28S25E08","domestic_section",NA,"M28S25E08","Kern",NA,1
+"DS_KernM28S25E22","domestic_section",NA,"M28S25E22","Kern",NA,1
+"DS_KernM28S25E23","domestic_section",NA,"M28S25E23","Kern",NA,1
+"DS_KernM28S25E32","domestic_section",NA,"M28S25E32","Kern",NA,2
+"DS_KernM28S25E33","domestic_section",NA,"M28S25E33","Kern",NA,1
+"DS_KernM28S25E34","domestic_section",NA,"M28S25E34","Kern",NA,1
+"DS_KernM28S26E05","domestic_section",NA,"M28S26E05","Kern",NA,1
+"DS_KernM28S26E10","domestic_section",NA,"M28S26E10","Kern",NA,1
+"DS_KernM28S26E23","domestic_section",NA,"M28S26E23","Kern",NA,1
+"DS_KernM28S27E06","domestic_section",NA,"M28S27E06","Kern",NA,3
+"DS_KernM28S27E18","domestic_section",NA,"M28S27E18","Kern",NA,1
+"DS_KernM28S28E08","domestic_section",NA,"M28S28E08","Kern",NA,5
+"DS_KernM28S29E30","domestic_section",NA,"M28S29E30","Kern",NA,4
+"DS_KernM28S29E32","domestic_section",NA,"M28S29E32","Kern",NA,2
+"DS_KernM28S38E31","domestic_section",NA,"M28S38E31","Kern",NA,1
+"DS_KernM28S40E09","domestic_section",NA,"M28S40E09","Kern",NA,2
+"DS_KernM29S23E03","domestic_section",NA,"M29S23E03","Kern",NA,2
+"DS_KernM29S23E05","domestic_section",NA,"M29S23E05","Kern",NA,1
+"DS_KernM29S23E11","domestic_section",NA,"M29S23E11","Kern",NA,1
+"DS_KernM29S24E01","domestic_section",NA,"M29S24E01","Kern",NA,1
+"DS_KernM29S24E02","domestic_section",NA,"M29S24E02","Kern",NA,1
+"DS_KernM29S24E08","domestic_section",NA,"M29S24E08","Kern",NA,1
+"DS_KernM29S24E11","domestic_section",NA,"M29S24E11","Kern",NA,1
+"DS_KernM29S24E16","domestic_section",NA,"M29S24E16","Kern",NA,4
+"DS_KernM29S24E35","domestic_section",NA,"M29S24E35","Kern",NA,2
+"DS_KernM29S25E04","domestic_section",NA,"M29S25E04","Kern",NA,1
+"DS_KernM29S25E29","domestic_section",NA,"M29S25E29","Kern",NA,1
+"DS_KernM29S25E32","domestic_section",NA,"M29S25E32","Kern",NA,2
+"DS_KernM29S25E33","domestic_section",NA,"M29S25E33","Kern",NA,1
+"DS_KernM29S25E34","domestic_section",NA,"M29S25E34","Kern",NA,1
+"DS_KernM29S25E36","domestic_section",NA,"M29S25E36","Kern",NA,7
+"DS_KernM29S26E11","domestic_section",NA,"M29S26E11","Kern",NA,1
+"DS_KernM29S26E15","domestic_section",NA,"M29S26E15","Kern",NA,1
+"DS_KernM29S26E30","domestic_section",NA,"M29S26E30","Kern",NA,9
+"DS_KernM29S26E32","domestic_section",NA,"M29S26E32","Kern",NA,13
+"DS_KernM29S27E08","domestic_section",NA,"M29S27E08","Kern",NA,3
+"DS_KernM29S29E16","domestic_section",NA,"M29S29E16","Kern",NA,1
+"DS_KernM29S29E20","domestic_section",NA,"M29S29E20","Kern",NA,2
+"DS_KernM29S39E34","domestic_section",NA,"M29S39E34","Kern",NA,1
+"DS_KernM30S24E02","domestic_section",NA,"M30S24E02","Kern",NA,3
+"DS_KernM30S24E05","domestic_section",NA,"M30S24E05","Kern",NA,1
+"DS_KernM30S24E11","domestic_section",NA,"M30S24E11","Kern",NA,2
+"DS_KernM30S25E01","domestic_section",NA,"M30S25E01","Kern",NA,2
+"DS_KernM30S25E02","domestic_section",NA,"M30S25E02","Kern",NA,2
+"DS_KernM30S26E13","domestic_section",NA,"M30S26E13","Kern",NA,2
+"DS_KernM30S27E19","domestic_section",NA,"M30S27E19","Kern",NA,1
+"DS_KernM30S27E30","domestic_section",NA,"M30S27E30","Kern",NA,1
+"DS_KernM30S27E32","domestic_section",NA,"M30S27E32","Kern",NA,4
+"DS_KernM30S27E33","domestic_section",NA,"M30S27E33","Kern",NA,1
+"DS_KernM30S27E34","domestic_section",NA,"M30S27E34","Kern",NA,2
+"DS_KernM30S28E03","domestic_section",NA,"M30S28E03","Kern",NA,1
+"DS_KernM30S28E09","domestic_section",NA,"M30S28E09","Kern",NA,1
+"DS_KernM30S28E11","domestic_section",NA,"M30S28E11","Kern",NA,4
+"DS_KernM30S28E12","domestic_section",NA,"M30S28E12","Kern",NA,11
+"DS_KernM30S28E13","domestic_section",NA,"M30S28E13","Kern",NA,6
+"DS_KernM30S28E16","domestic_section",NA,"M30S28E16","Kern",NA,1
+"DS_KernM30S28E21","domestic_section",NA,"M30S28E21","Kern",NA,2
+"DS_KernM30S28E29","domestic_section",NA,"M30S28E29","Kern",NA,1
+"DS_KernM30S28E32","domestic_section",NA,"M30S28E32","Kern",NA,1
+"DS_KernM30S29E06","domestic_section",NA,"M30S29E06","Kern",NA,1
+"DS_KernM30S29E14","domestic_section",NA,"M30S29E14","Kern",NA,1
+"DS_KernM30S29E16","domestic_section",NA,"M30S29E16","Kern",NA,1
+"DS_KernM30S29E18","domestic_section",NA,"M30S29E18","Kern",NA,3
+"DS_KernM30S29E21","domestic_section",NA,"M30S29E21","Kern",NA,2
+"DS_KernM30S30E06","domestic_section",NA,"M30S30E06","Kern",NA,1
+"DS_KernM30S38E19","domestic_section",NA,"M30S38E19","Kern",NA,1
+"DS_KernM30S38E32","domestic_section",NA,"M30S38E32","Kern",NA,1
+"DS_KernM30S39E05","domestic_section",NA,"M30S39E05","Kern",NA,2
+"DS_KernM31S25E02","domestic_section",NA,"M31S25E02","Kern",NA,3
+"DS_KernM31S26E25","domestic_section",NA,"M31S26E25","Kern",NA,1
+"DS_KernM31S27E01","domestic_section",NA,"M31S27E01","Kern",NA,5
+"DS_KernM31S27E03","domestic_section",NA,"M31S27E03","Kern",NA,2
+"DS_KernM31S27E06","domestic_section",NA,"M31S27E06","Kern",NA,2
+"DS_KernM31S27E08","domestic_section",NA,"M31S27E08","Kern",NA,3
+"DS_KernM31S27E12","domestic_section",NA,"M31S27E12","Kern",NA,1
+"DS_KernM31S27E15","domestic_section",NA,"M31S27E15","Kern",NA,2
+"DS_KernM31S27E16","domestic_section",NA,"M31S27E16","Kern",NA,19
+"DS_KernM31S27E24","domestic_section",NA,"M31S27E24","Kern",NA,3
+"DS_KernM31S27E27","domestic_section",NA,"M31S27E27","Kern",NA,1
+"DS_KernM31S27E28","domestic_section",NA,"M31S27E28","Kern",NA,1
+"DS_KernM31S27E30","domestic_section",NA,"M31S27E30","Kern",NA,1
+"DS_KernM31S27E32","domestic_section",NA,"M31S27E32","Kern",NA,2
+"DS_KernM31S27E36","domestic_section",NA,"M31S27E36","Kern",NA,1
+"DS_KernM31S28E07","domestic_section",NA,"M31S28E07","Kern",NA,6
+"DS_KernM31S28E17","domestic_section",NA,"M31S28E17","Kern",NA,2
+"DS_KernM31S28E18","domestic_section",NA,"M31S28E18","Kern",NA,24
+"DS_KernM31S28E19","domestic_section",NA,"M31S28E19","Kern",NA,9
+"DS_KernM31S28E30","domestic_section",NA,"M31S28E30","Kern",NA,5
+"DS_KernM31S28E31","domestic_section",NA,"M31S28E31","Kern",NA,3
+"DS_KernM31S30E16","domestic_section",NA,"M31S30E16","Kern",NA,1
+"DS_KernM31S30E27","domestic_section",NA,"M31S30E27","Kern",NA,1
+"DS_KernM31S37E10","domestic_section",NA,"M31S37E10","Kern",NA,4
+"DS_KernM31S37E14","domestic_section",NA,"M31S37E14","Kern",NA,1
+"DS_KernM31S37E15","domestic_section",NA,"M31S37E15","Kern",NA,4
+"DS_KernM31S37E21","domestic_section",NA,"M31S37E21","Kern",NA,1
+"DS_KernM31S37E27","domestic_section",NA,"M31S37E27","Kern",NA,2
+"DS_KernM31S37E28","domestic_section",NA,"M31S37E28","Kern",NA,1
+"DS_KernM32S27E02","domestic_section",NA,"M32S27E02","Kern",NA,1
+"DS_KernM32S27E36","domestic_section",NA,"M32S27E36","Kern",NA,1
+"DS_KernM32S29E18","domestic_section",NA,"M32S29E18","Kern",NA,1
+"DS_KernM32S31E24","domestic_section",NA,"M32S31E24","Kern",NA,10
+"DS_KernM32S31E25","domestic_section",NA,"M32S31E25","Kern",NA,1
+"DS_KernM32S31E26","domestic_section",NA,"M32S31E26","Kern",NA,9
+"DS_KernM32S31E36","domestic_section",NA,"M32S31E36","Kern",NA,2
+"DS_KernM32S32E19","domestic_section",NA,"M32S32E19","Kern",NA,6
+"DS_KernM32S32E30","domestic_section",NA,"M32S32E30","Kern",NA,1
+"DS_KernM32S33E26","domestic_section",NA,"M32S33E26","Kern",NA,6
+"DS_KernS08N19W09","domestic_section",NA,"S08N19W09","Kern",NA,1
+"DS_KernS09N15W28","domestic_section",NA,"S09N15W28","Kern",NA,2
+"DS_KernS09N15W30","domestic_section",NA,"S09N15W30","Kern",NA,4
+"DS_KernS09N15W31","domestic_section",NA,"S09N15W31","Kern",NA,3
+"DS_KernS09N15W33","domestic_section",NA,"S09N15W33","Kern",NA,5
+"DS_KernS09N15W34","domestic_section",NA,"S09N15W34","Kern",NA,2
+"DS_KernS09N16W21","domestic_section",NA,"S09N16W21","Kern",NA,1
+"DS_KernS09N16W25","domestic_section",NA,"S09N16W25","Kern",NA,11
+"DS_KernS09N16W26","domestic_section",NA,"S09N16W26","Kern",NA,3
+"DS_KernS09N16W28","domestic_section",NA,"S09N16W28","Kern",NA,4
+"DS_KernS09N16W29","domestic_section",NA,"S09N16W29","Kern",NA,6
+"DS_KernS09N16W31","domestic_section",NA,"S09N16W31","Kern",NA,4
+"DS_KernS09N16W32","domestic_section",NA,"S09N16W32","Kern",NA,1
+"DS_KernS10N08W02","domestic_section",NA,"S10N08W02","Kern",NA,1
+"DS_KernS10N11W05","domestic_section",NA,"S10N11W05","Kern",NA,1
+"DS_KernS10N12W11","domestic_section",NA,"S10N12W11","Kern",NA,51
+"DS_KernS10N12W12","domestic_section",NA,"S10N12W12","Kern",NA,25
+"DS_KernS10N13W09","domestic_section",NA,"S10N13W09","Kern",NA,1
+"DS_KernS10N13W10","domestic_section",NA,"S10N13W10","Kern",NA,1
+"DS_KernS10N13W11","domestic_section",NA,"S10N13W11","Kern",NA,2
+"DS_KernS10N13W14","domestic_section",NA,"S10N13W14","Kern",NA,12
+"DS_KernS10N13W15","domestic_section",NA,"S10N13W15","Kern",NA,13
+"DS_KernS10N13W24","domestic_section",NA,"S10N13W24","Kern",NA,14
+"DS_KernS11N10W13","domestic_section",NA,"S11N10W13","Kern",NA,3
+"DS_KernS11N14W07","domestic_section",NA,"S11N14W07","Kern",NA,4
+"DS_TulareM14S29E09","domestic_section",NA,"M14S29E09","Tulare",NA,5
+"DS_TulareM15S25E22","domestic_section",NA,"M15S25E22","Tulare",NA,3
+"DS_TulareM16S22E34","domestic_section",NA,"M16S22E34","Tulare",NA,5
+"DS_TulareM16S23E14","domestic_section",NA,"M16S23E14","Tulare",NA,6
+"DS_TulareM16S23E15","domestic_section",NA,"M16S23E15","Tulare",NA,6
+"DS_TulareM16S23E18","domestic_section",NA,"M16S23E18","Tulare",NA,3
+"DS_TulareM16S23E23","domestic_section",NA,"M16S23E23","Tulare",NA,11
+"DS_TulareM16S23E28","domestic_section",NA,"M16S23E28","Tulare",NA,18
+"DS_TulareM16S23E32","domestic_section",NA,"M16S23E32","Tulare",NA,11
+"DS_TulareM16S23E33","domestic_section",NA,"M16S23E33","Tulare",NA,2
+"DS_TulareM16S23E34","domestic_section",NA,"M16S23E34","Tulare",NA,9
+"DS_TulareM16S23E35","domestic_section",NA,"M16S23E35","Tulare",NA,3
+"DS_TulareM16S25E31","domestic_section",NA,"M16S25E31","Tulare",NA,11
+"DS_TulareM16S26E26","domestic_section",NA,"M16S26E26","Tulare",NA,2
+"DS_TulareM16S26E34","domestic_section",NA,"M16S26E34","Tulare",NA,2
+"DS_TulareM17S23E01","domestic_section",NA,"M17S23E01","Tulare",NA,1
+"DS_TulareM17S23E02","domestic_section",NA,"M17S23E02","Tulare",NA,3
+"DS_TulareM17S23E08","domestic_section",NA,"M17S23E08","Tulare",NA,4
+"DS_TulareM17S23E18","domestic_section",NA,"M17S23E18","Tulare",NA,1
+"DS_TulareM17S23E28","domestic_section",NA,"M17S23E28","Tulare",NA,3
+"DS_TulareM17S24E05","domestic_section",NA,"M17S24E05","Tulare",NA,16
+"DS_TulareM17S25E14","domestic_section",NA,"M17S25E14","Tulare",NA,1
+"DS_TulareM17S25E28","domestic_section",NA,"M17S25E28","Tulare",NA,16
+"DS_TulareM17S25E29","domestic_section",NA,"M17S25E29","Tulare",NA,17
+"DS_TulareM17S25E30","domestic_section",NA,"M17S25E30","Tulare",NA,3
+"DS_TulareM17S25E32","domestic_section",NA,"M17S25E32","Tulare",NA,12
+"DS_TulareM17S25E34","domestic_section",NA,"M17S25E34","Tulare",NA,34
+"DS_TulareM18S23E36","domestic_section",NA,"M18S23E36","Tulare",NA,2
+"DS_TulareM18S26E08","domestic_section",NA,"M18S26E08","Tulare",NA,2
+"DS_TulareM19S23E36","domestic_section",NA,"M19S23E36","Tulare",NA,1
+"DS_TulareM19S24E20","domestic_section",NA,"M19S24E20","Tulare",NA,3
+"DS_TulareM19S24E25","domestic_section",NA,"M19S24E25","Tulare",NA,9
+"DS_TulareM19S24E26","domestic_section",NA,"M19S24E26","Tulare",NA,2
+"DS_TulareM19S24E29","domestic_section",NA,"M19S24E29","Tulare",NA,9
+"DS_TulareM19S24E30","domestic_section",NA,"M19S24E30","Tulare",NA,1
+"DS_TulareM19S24E31","domestic_section",NA,"M19S24E31","Tulare",NA,2
+"DS_TulareM19S25E30","domestic_section",NA,"M19S25E30","Tulare",NA,6
+"DS_TulareM20S23E01","domestic_section",NA,"M20S23E01","Tulare",NA,1
+"DS_TulareM20S23E02","domestic_section",NA,"M20S23E02","Tulare",NA,2
+"DS_TulareM20S23E03","domestic_section",NA,"M20S23E03","Tulare",NA,4
+"DS_TulareM20S23E07","domestic_section",NA,"M20S23E07","Tulare",NA,1
+"DS_TulareM20S23E09","domestic_section",NA,"M20S23E09","Tulare",NA,2
+"DS_TulareM20S23E10","domestic_section",NA,"M20S23E10","Tulare",NA,16
+"DS_TulareM20S23E16","domestic_section",NA,"M20S23E16","Tulare",NA,1
+"DS_TulareM20S23E18","domestic_section",NA,"M20S23E18","Tulare",NA,1
+"DS_TulareM20S23E23","domestic_section",NA,"M20S23E23","Tulare",NA,5
+"DS_TulareM20S23E30","domestic_section",NA,"M20S23E30","Tulare",NA,1
+"DS_TulareM20S24E07","domestic_section",NA,"M20S24E07","Tulare",NA,1
+"DS_TulareM20S24E16","domestic_section",NA,"M20S24E16","Tulare",NA,1
+"DS_TulareM20S24E21","domestic_section",NA,"M20S24E21","Tulare",NA,1
+"DS_TulareM20S25E06","domestic_section",NA,"M20S25E06","Tulare",NA,28
+"DS_TulareM20S25E32","domestic_section",NA,"M20S25E32","Tulare",NA,3
+"DS_TulareM20S25E34","domestic_section",NA,"M20S25E34","Tulare",NA,3
+"DS_TulareM20S25E35","domestic_section",NA,"M20S25E35","Tulare",NA,5
+"DS_TulareM20S26E02","domestic_section",NA,"M20S26E02","Tulare",NA,12
+"DS_TulareM20S26E08","domestic_section",NA,"M20S26E08","Tulare",NA,2
+"DS_TulareM20S26E09","domestic_section",NA,"M20S26E09","Tulare",NA,7
+"DS_TulareM20S26E14","domestic_section",NA,"M20S26E14","Tulare",NA,2
+"DS_TulareM20S26E16","domestic_section",NA,"M20S26E16","Tulare",NA,4
+"DS_TulareM20S26E17","domestic_section",NA,"M20S26E17","Tulare",NA,3
+"DS_TulareM20S26E20","domestic_section",NA,"M20S26E20","Tulare",NA,3
+"DS_TulareM20S27E18","domestic_section",NA,"M20S27E18","Tulare",NA,4
+"DS_TulareM20S27E19","domestic_section",NA,"M20S27E19","Tulare",NA,2
+"DS_TulareM21S23E01","domestic_section",NA,"M21S23E01","Tulare",NA,1
+"DS_TulareM21S23E03","domestic_section",NA,"M21S23E03","Tulare",NA,2
+"DS_TulareM21S23E04","domestic_section",NA,"M21S23E04","Tulare",NA,1
+"DS_TulareM21S23E17","domestic_section",NA,"M21S23E17","Tulare",NA,3
+"DS_TulareM21S24E31","domestic_section",NA,"M21S24E31","Tulare",NA,1
+"DS_TulareM21S24E32","domestic_section",NA,"M21S24E32","Tulare",NA,2
+"DS_TulareM21S24E34","domestic_section",NA,"M21S24E34","Tulare",NA,2
+"DS_TulareM21S24E36","domestic_section",NA,"M21S24E36","Tulare",NA,3
+"DS_TulareM21S25E05","domestic_section",NA,"M21S25E05","Tulare",NA,3
+"DS_TulareM21S25E21","domestic_section",NA,"M21S25E21","Tulare",NA,1
+"DS_TulareM21S25E27","domestic_section",NA,"M21S25E27","Tulare",NA,3
+"DS_TulareM21S25E28","domestic_section",NA,"M21S25E28","Tulare",NA,2
+"DS_TulareM21S25E31","domestic_section",NA,"M21S25E31","Tulare",NA,3
+"DS_TulareM21S25E34","domestic_section",NA,"M21S25E34","Tulare",NA,2
+"DS_TulareM21S25E35","domestic_section",NA,"M21S25E35","Tulare",NA,1
+"DS_TulareM21S25E36","domestic_section",NA,"M21S25E36","Tulare",NA,2
+"DS_TulareM21S26E04","domestic_section",NA,"M21S26E04","Tulare",NA,8
+"DS_TulareM21S26E05","domestic_section",NA,"M21S26E05","Tulare",NA,2
+"DS_TulareM21S26E06","domestic_section",NA,"M21S26E06","Tulare",NA,6
+"DS_TulareM21S26E19","domestic_section",NA,"M21S26E19","Tulare",NA,2
+"DS_TulareM21S26E20","domestic_section",NA,"M21S26E20","Tulare",NA,5
+"DS_TulareM21S26E21","domestic_section",NA,"M21S26E21","Tulare",NA,4
+"DS_TulareM21S26E22","domestic_section",NA,"M21S26E22","Tulare",NA,3
+"DS_TulareM21S26E29","domestic_section",NA,"M21S26E29","Tulare",NA,1
+"DS_TulareM21S26E30","domestic_section",NA,"M21S26E30","Tulare",NA,1
+"DS_TulareM21S26E31","domestic_section",NA,"M21S26E31","Tulare",NA,1
+"DS_TulareM21S26E32","domestic_section",NA,"M21S26E32","Tulare",NA,1
+"DS_TulareM21S26E33","domestic_section",NA,"M21S26E33","Tulare",NA,2
+"DS_TulareM21S26E34","domestic_section",NA,"M21S26E34","Tulare",NA,2
+"DS_TulareM21S26E35","domestic_section",NA,"M21S26E35","Tulare",NA,1
+"DS_TulareM21S26E36","domestic_section",NA,"M21S26E36","Tulare",NA,4
+"DS_TulareM21S27E11","domestic_section",NA,"M21S27E11","Tulare",NA,6
+"DS_TulareM21S27E12","domestic_section",NA,"M21S27E12","Tulare",NA,2
+"DS_TulareM21S28E07","domestic_section",NA,"M21S28E07","Tulare",NA,1
+"DS_TulareM21S28E16","domestic_section",NA,"M21S28E16","Tulare",NA,1
+"DS_TulareM21S29E07","domestic_section",NA,"M21S29E07","Tulare",NA,4
+"DS_TulareM21S34E03","domestic_section",NA,"M21S34E03","Tulare",NA,1
+"DS_TulareM21S35E30","domestic_section",NA,"M21S35E30","Tulare",NA,3
+"DS_TulareM22S23E08","domestic_section",NA,"M22S23E08","Tulare",NA,1
+"DS_TulareM22S23E23","domestic_section",NA,"M22S23E23","Tulare",NA,4
+"DS_TulareM22S23E25","domestic_section",NA,"M22S23E25","Tulare",NA,1
+"DS_TulareM22S24E14","domestic_section",NA,"M22S24E14","Tulare",NA,1
+"DS_TulareM22S24E15","domestic_section",NA,"M22S24E15","Tulare",NA,1
+"DS_TulareM22S24E16","domestic_section",NA,"M22S24E16","Tulare",NA,2
+"DS_TulareM22S24E18","domestic_section",NA,"M22S24E18","Tulare",NA,2
+"DS_TulareM22S24E20","domestic_section",NA,"M22S24E20","Tulare",NA,1
+"DS_TulareM22S24E21","domestic_section",NA,"M22S24E21","Tulare",NA,2
+"DS_TulareM22S24E23","domestic_section",NA,"M22S24E23","Tulare",NA,1
+"DS_TulareM22S24E29","domestic_section",NA,"M22S24E29","Tulare",NA,1
+"DS_TulareM22S25E04","domestic_section",NA,"M22S25E04","Tulare",NA,1
+"DS_TulareM22S25E12","domestic_section",NA,"M22S25E12","Tulare",NA,1
+"DS_TulareM22S25E16","domestic_section",NA,"M22S25E16","Tulare",NA,2
+"DS_TulareM22S26E01","domestic_section",NA,"M22S26E01","Tulare",NA,3
+"DS_TulareM22S26E02","domestic_section",NA,"M22S26E02","Tulare",NA,4
+"DS_TulareM22S26E03","domestic_section",NA,"M22S26E03","Tulare",NA,3
+"DS_TulareM22S26E11","domestic_section",NA,"M22S26E11","Tulare",NA,2
+"DS_TulareM22S26E24","domestic_section",NA,"M22S26E24","Tulare",NA,2
+"DS_TulareM22S27E04","domestic_section",NA,"M22S27E04","Tulare",NA,14
+"DS_TulareM22S27E06","domestic_section",NA,"M22S27E06","Tulare",NA,5
+"DS_TulareM22S27E09","domestic_section",NA,"M22S27E09","Tulare",NA,1
+"DS_TulareM22S27E16","domestic_section",NA,"M22S27E16","Tulare",NA,1
+"DS_TulareM22S28E24","domestic_section",NA,"M22S28E24","Tulare",NA,2
+"DS_TulareM22S28E32","domestic_section",NA,"M22S28E32","Tulare",NA,1
+"DS_TulareM23S24E01","domestic_section",NA,"M23S24E01","Tulare",NA,3
+"DS_TulareM23S24E13","domestic_section",NA,"M23S24E13","Tulare",NA,2
+"DS_TulareM23S25E03","domestic_section",NA,"M23S25E03","Tulare",NA,5
+"DS_TulareM23S25E06","domestic_section",NA,"M23S25E06","Tulare",NA,1
+"DS_TulareM23S25E17","domestic_section",NA,"M23S25E17","Tulare",NA,7
+"DS_TulareM23S25E29","domestic_section",NA,"M23S25E29","Tulare",NA,23
+"DS_TulareM23S25E30","domestic_section",NA,"M23S25E30","Tulare",NA,13
+"DS_TulareM23S25E36","domestic_section",NA,"M23S25E36","Tulare",NA,4
+"DS_TulareM23S27E04","domestic_section",NA,"M23S27E04","Tulare",NA,2
+"DS_TulareM23S28E32","domestic_section",NA,"M23S28E32","Tulare",NA,1
+"DS_TulareM23S28E33","domestic_section",NA,"M23S28E33","Tulare",NA,1
+"DS_TulareM24S25E32","domestic_section",NA,"M24S25E32","Tulare",NA,1
+"DS_TulareM24S26E32","domestic_section",NA,"M24S26E32","Tulare",NA,1

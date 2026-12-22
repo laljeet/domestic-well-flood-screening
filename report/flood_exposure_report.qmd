@@ -1,0 +1,200 @@
+---
+title: "Drinking water flood exposure: Kern, Kings and Tulare counties"
+subtitle: "Which drinking water sources warrant testing after a flood, and where the flood maps disagree"
+date: today
+format:
+  html:
+    mainfont: "Times New Roman, Times, serif"
+    embed-resources: true
+    toc: true
+    toc-depth: 2
+execute:
+  echo: false
+  warning: false
+  message: false
+---
+
+```{r setup}
+# Every number, table and figure below comes from the committed outputs (outputs/ and config.yml), so the report
+# rebuilds from a clean clone with: quarto render report/flood_exposure_report.qmd
+library(knitr)
+o <- function(f) read.csv(file.path("..", "outputs", f), check.names = FALSE)
+cfg <- config::get(file = "../config.yml")
+fmt <- function(x, d = 0) vapply(x, function(v) format(round(v, d), big.mark = ",", nsmall = d), "")
+pct <- function(x, d = 0) paste0(fmt(100 * x, d), "%")
+assets <- o("asset_summary.csv"); ag <- o("agreement.csv"); pts <- o("exposure_points.csv")
+sa <- o("exposure_service_areas.csv"); dc <- o("exposure_domestic_county.csv"); ov <- o("hazard_overlap.csv")
+lk <- o("stream_links.csv"); ps <- o("priority_systems.csv"); pz <- o("priority_sections.csv"); hc <- o("hindcast_scores.csv")
+wq <- o("wq_microbial_by_year.csv"); fa <- o("fema_area_by_class.csv"); obs <- o("observed_flood_area.csv")
+tot <- assets[assets$county == "All", ]
+near <- cfg$exposure$near_m
+```
+
+## Summary
+
+This analysis screens every known drinking water source in Kern, Kings and Tulare counties against the flood hazard maps in use (FEMA and DWR). It is a static analysis in the style of the Texas State Flood Plan: assets, hazards, exposure, then a priority index.
+
+```{r summary-numbers}
+dall <- dc[dc$seed == "seed1" & dc$county == "All", ]
+d1 <- dall[dall$layer == "fema_1pct", ]
+gc <- o("ground_check.csv"); sm <- o("well_testing_summary.csv"); sm <- sm[sm$county == "All", ]; tl <- o("well_testing_sections.csv")
+g <- function(unit, guide, col = "found_pct") { v <- gc[[col]][gc$unit == unit & gc$guide == guide]; stopifnot(length(v) == 1); paste0(v, "%") }
+```
+
+- **Assets.** `r fmt(sum(tot$assets))` assets: `r fmt(tot$assets[tot$asset_type == "service_area"])` water system service areas serving `r fmt(tot$population[tot$asset_type == "service_area"])` people, `r fmt(tot$assets[tot$asset_type == "public_well"])` public supply wells in use, `r fmt(tot$assets[tot$asset_type == "state_small_system"])` state small water systems and `r fmt(tot$assets[tot$asset_type == "domestic_section"])` square-mile sections holding `r fmt(tot$domestic_wells[tot$asset_type == "domestic_section"])` domestic wells.
+- **Nearly one in four domestic wells is likely in or near a high-risk flood zone.** An expected `r fmt(sm$near_high)` wells (`r pct(sm$share_near_high)`) are in or within `r near` m of a 1% annual chance zone (FEMA or DWR), and `r fmt(sm$inside_high)` of them are inside it. FEMA's zone alone accounts for `r fmt(d1$exposed_mean)` (5th to 95th percentile `r fmt(d1$exposed_q05)` to `r fmt(d1$exposed_q95)`).
+- **Where to start testing.** `r fmt(sum(tl$tier == "1"))` square-mile sections, holding `r fmt(sum(tl$domestic_wells[tl$tier == "1"]))` domestic wells, lie in or near a 1% annual chance flood zone (`outputs/well_testing_sections.csv`).
+- **Check against the 2023 flood.** Tiers 1 and 2 of that list hold `r g("sections with damage", "testing_tier_1_or_2")` of the Tulare County sections where CAL FIRE inspectors found flood damage, against `r g("sections with damage", "testing_tier_1_or_2", "reference_pct")` of all sections in the county.
+
+## Approach and assumptions
+
+```{r assumptions}
+kable(data.frame(Step = c("Assets", "Hazards", "Observed water", "Exposure", "Domestic wells", "Agreement", "Warning time",
+                           "Priority index", "Validation"),
+                 `Choice` = c(
+  "Clipped to the three counties; public wells in use by active public systems (EPA does not list them inactive); state small systems as geocoded addresses; domestic wells only to the PLSS section (2026 Needs Assessment counts).",
+  "FEMA NFHL 1% and 0.2% floodplains (0.2% includes 1%), DWR awareness 100-year floodplains (BAM's FEMA copy left out); a 20 km buffer around the counties. NOAA categorical maps (CatFIM) have no site here.",
+  "Sentinel-1 change detection against a dry-season baseline; any extra water counts, whatever its cause. Used to compare with the maps, not to rank assets. Permanent water and ground steeper than 5 degrees are excluded.",
+  sprintf("A point is exposed within %d m of a layer; a service area with at least %s of its area inside or any exposed well.", near, pct(cfg$exposure$area_min_share)),
+  sprintf("Each well placed at random in its section (%s draws, two seeds); exposed within %d m.", fmt(cfg$exposure$mc_draws), near),
+  "Four sources counted once each: FEMA, DWR awareness, observed 2023, observed 2017; planning and observed counts kept apart.",
+  sprintf("Nearest named NHDPlus HR stream within %s m; Project 1 rule: flashy (up to %d sq mi), moderate (%d sq mi and up), dam-regulated (below Isabella, Success, Terminus or Pine Flat).", fmt(cfg$streams$link_max_m), cfg$streams$flashy_max_sqmi, cfg$streams$moderate_min_sqmi),
+  "Equal weights on exposure (1 in or near a 1% annual chance zone, 0.5 in FEMA's 0.2% zone only), warning time and a third component, each 0 to 1, none depending on how many people or wells a unit has: for systems, supply exposed (share of sources flagged, which reuses the exposure flags and so measures how much of the supply is exposed, not an independent vulnerability); for sections, well age; disadvantaged-community status shown, not weighted; systems and sections ranked separately; 1,000 Dirichlet weight sets test rank stability.",
+  "CAL FIRE damage inspections of the 2023 Tulare County flood against each source; each planning map also scored against radar water for 2023 and 2017."),
+  check.names = FALSE))
+```
+
+## Assets
+
+```{r assets-table}
+x <- assets[assets$county != "All", ]
+kable(reshape(x[, c("asset_type", "county", "assets")], idvar = "asset_type", timevar = "county", direction = "wide"),
+      col.names = c("Asset type", sort(unique(x$county))), row.names = FALSE, format.args = list(big.mark = ","))
+```
+
+::: {layout-ncol=2}
+![Water system service areas](../outputs/maps/service_areas.png)
+
+![Domestic wells by section](../outputs/maps/domestic_wells.png)
+:::
+
+## Hazard layers
+
+```{r hazard-share}
+f1 <- fa[fa$class == "1pct", ]; fd <- fa[fa$class == "undetermined", ]
+o23 <- obs[obs$event == "wy2023" & obs$class == "flooded", ]
+kable(data.frame(Area = f1$region, `FEMA 1% share` = pct(f1$share_pct / 100, 1), `FEMA zone D share` = pct(fd$share_pct / 100, 1),
+                 `Observed 2023 water, km2` = fmt(o23$area_km2[match(f1$region, o23$region)]), check.names = FALSE), row.names = FALSE)
+```
+
+About half of the water observed in 2023 fell inside FEMA's 1% zone (`r pct(ov$share_of_b_in_a[ov$layer_a == "fema_1pct" & ov$layer_b == "observed_2023"])`), and DWR's awareness floodplains barely overlap FEMA (`r pct(ov$share_of_b_in_a[ov$layer_a == "fema_1pct" & ov$layer_b == "dwr_awareness_100yr"])` of them inside its 1% zone): the maps describe different places.
+
+![The five hazard layers](../outputs/maps/hazard_set_panel.png)
+
+## Exposure
+
+### Public wells and small systems
+
+```{r points}
+lay <- c("fema_1pct", "fema_0.2pct", "dwr_awareness_100yr", "observed_2023", "observed_2017")
+cnt <- t(sapply(lay, function(l) c(inside = sum(pts[[paste0("dist_m_", l)]] == 0), near = sum(pts[[paste0("exposed_", l)]]))))
+kable(data.frame(Layer = lay, Inside = cnt[, "inside"], `Within 100 m` = cnt[, "near"], check.names = FALSE), row.names = FALSE)
+```
+
+Distances to every layer are kept (`outputs/exposure_points.csv`), so the `r near` m rule can be redrawn.
+
+### Service areas
+
+```{r sa}
+kable(data.frame(Layer = lay, `Any area inside` = sapply(lay, function(l) sum(sa[[paste0("share_", l)]] > 0)),
+                 `At least 5%` = sapply(lay, function(l) sum(sa[[paste0("share_", l)]] >= 0.05)),
+                 `With an exposed well` = sapply(lay, function(l) sum(sa[[paste0("exposed_wells_", l)]] > 0)), check.names = FALSE),
+      row.names = FALSE)
+```
+
+### Domestic wells
+
+```{r domestic}
+x <- dc[dc$seed == "seed1", ]
+x$v <- sprintf("%s [%s, %s]", fmt(x$exposed_mean), fmt(x$exposed_q05), fmt(x$exposed_q95))
+kable(reshape(x[, c("county", "layer", "v")], idvar = "county", timevar = "layer", direction = "wide"),
+      col.names = c("County", lay), row.names = FALSE, caption = "Expected domestic wells within 100 m of each layer, mean [5th, 95th percentile]")
+```
+
+### Agreement among the maps
+
+```{r agreement}
+kable(addmargins(table(ag$asset_type, ag$agreement)), caption = "Assets by number of sources that flag them (FEMA, DWR awareness, observed 2023, observed 2017)")
+```
+
+![Agreement by asset](../outputs/maps/agreement.png)
+
+## Warning time
+
+```{r links}
+kable(addmargins(table(lk$asset_type, factor(lk$warning_class, c("flashy uncontrolled", "intermediate", "moderate uncontrolled", "dam-regulated", "unlinked")))),
+      caption = "Flagged assets by the warning-time class of their nearest named stream")
+```
+
+Project 1 found that basin size explains flashiness across the eight gauges and that Isabella Dam damps Kern peaks; the classes above apply that rule. `r fmt(sum(lk$approximate))` links run near canals or managed valley channels and are marked approximate.
+
+![Warning-time class](../outputs/maps/stream_links.png)
+
+## Priority index
+
+```{r priority}
+kable(head(ps[ps$priority_bin == "High", c("pwsid", "name", "county", "population", "sources", "warning_class", "index", "rank", "rank_q05", "rank_q95")], 20),
+      row.names = FALSE, caption = "Top 20 water systems (rank among exposed systems; 5th to 95th percentile rank over 1,000 weight sets)",
+      format.args = list(big.mark = ","))
+kable(head(pz[pz$priority_bin == "High", c("section_id", "county", "domestic_wells", "year_median", "sources", "warning_class", "index", "rank", "rank_q05", "rank_q95")], 20),
+      row.names = FALSE, caption = "Top 20 domestic-well sections")
+```
+
+`r sum(ps$weight_dependent)` systems and `r sum(pz$weight_dependent)` sections move in and out of the top `r cfg$priority$top_n` depending on the weights.
+
+![Priority bins](../outputs/maps/priority_index.png)
+
+## Check against the 2023 flood
+
+CAL FIRE inspectors recorded the condition of structures after the 2023 Tulare County flood. The table gives the share of damaged structures, and of domestic-well sections holding one, that each source reaches, beside a reference group.
+
+```{r ground}
+lab <- c(any_map = "FEMA or DWR flood zone", fema_1pct = "FEMA 1% zone", observed_2023 = "Radar water, 2023", observed_2017 = "Radar water, 2017",
+         testing_tier_1 = "Testing list, tier 1", testing_tier_1_or_2 = "Testing list, tiers 1 and 2")
+x <- gc[gc$guide %in% names(lab), ]
+kable(data.frame(Unit = x$unit, Source = lab[x$guide], `Reached, %` = x$found_pct, `Reference, %` = x$reference_pct,
+                 `Difference [95% interval]` = sprintf("%d [%d, %d]", x$difference, x$low, x$high), Reference = x$reference, check.names = FALSE), row.names = FALSE)
+```
+
+The inspections cover one flood, mainly in Tulare County, and structures stand in for wells. The zones separate heavily damaged structures and damaged sections from their surroundings; for damage of any level the interval includes zero. The radar rows describe the one change-detection method used here, on one flood with a satellite pass every 12 days; they are the reason its water maps set no tier or rank, and they do not rate satellite radar in general.
+
+## Flood maps against radar water
+
+```{r hindcast}
+x <- hc[hc$asset_type == "all", c("event", "planning_layer", "hits", "misses", "false_alarms", "pod", "far", "csi")]
+kable(x, row.names = FALSE, digits = 2, caption = "Asset-level scores of each planning map against observed water")
+```
+
+![2023: assets with observed water, hit or missed by the planning maps](../outputs/maps/hindcast_missed_2023.png)
+
+Sentinel-1 passed every 12 days in 2023 and every 6 in 2017, so short floods between passes are not observed, and observed water includes any extra water (recharge basins, river channels, standing water on fields). Radar also showed extra water in as many domestic-well sections in the winters of 2016, 2018 and 2019 as in the 2023 flood (`scripts/26_guide_check.R`), so these scores compare the maps with wet ground, not with flooding.
+
+## Water quality outcomes
+
+```{r wq}
+kable(wq, row.names = FALSE, caption = "Health-based microbial violations (Total Coliform Rules) in the three counties, EPA SDWIS")
+```
+
+See `report/wq_feasibility_note.md` for whether an outcome analysis is feasible and with which data.
+
+## Limits
+
+- Domestic wells are known only to the section; state small systems are geocoded addresses, not wells.
+- Observed water: wet snow, dry lakebeds and reservoir pools can read as water; a check (MODIS snow above 600 m, NHD playas and the flood-control pools) sets aside flags that rest only on them. Radar under-detects water in towns and under orchards, and passes are 6 to 12 days apart.
+- FEMA maps in Tulare date from 2012 and in Kings from 2015; zone D (not studied) covers 13.5% of Kern.
+- Warning-time classes rank streams by size and regulation; they do not give warning time in hours, and links on the valley floor are approximate.
+- The priority index is a screening tool: its weights are a choice, tested but not fitted.
+
+## Reproducing
+
+Run the numbered scripts in `scripts/` in order (see the README); downloads are logged with checksums in `data-raw/provenance.csv`. The observed flood step needs Google Earth Engine (see the README). This report reads only `outputs/` and `config.yml`.

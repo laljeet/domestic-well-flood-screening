@@ -1,0 +1,322 @@
+default:
+  # Every stored layer is in California Albers (NAD83, metres); R/spatial.R reprojects inputs on read.
+  crs: 3310
+
+  # Study area (P0.2): the three counties, dissolved and buffered.
+  study_area:
+    counties:
+      # pwsid_prefix: "CA" and the DDW county code that starts the IDs of public water systems based in the county.
+      - name: Kern
+        geoid: "06029"
+        pwsid_prefix: CA15
+      - name: Kings
+        geoid: "06031"
+        pwsid_prefix: CA16
+      - name: Tulare
+        geoid: "06107"
+        pwsid_prefix: CA54
+    # Census cartographic boundary file (generalized, 1:500,000), vintage 2025; tigris::counties(cb = TRUE)
+    # downloads this national file. TIGER/Line 2026 (full resolution, 83 MB) is the alternative.
+    boundary_year: 2025
+    boundary_resolution: 500k
+    boundary_url: https://www2.census.gov/geo/tiger/GENZ2025/shp/cb_2025_us_county_500k.zip
+    # Buffer around the dissolved counties, to take in the foothill and valley-floor reaches just outside the
+    # county lines. 20 km reaches Pine Flat Dam (19 km out) and the Kings River below it, but not the Kings basin
+    # above the dam. Decided Oct 15, 2026: water systems and wells are clipped to the three counties; the buffered
+    # area is for flood hazard layers, stream links and the forecast bounding box.
+    buffer_km: 20
+
+  # Asset layer (Phase 1). Assets are kept where they fall in the three counties.
+  assets:
+    # 1.1 SWRCB Division of Drinking Water service area boundaries (SABL): a live ArcGIS layer that DDW keeps editing,
+    # so the access date in provenance.csv fixes the version. Active systems only; maxRecordCount 10000.
+    service_areas_url: https://gispublic.waterboards.ca.gov/portalserver/rest/services/Drinking_Water/California_Drinking_Water_System_Area_Boundaries/FeatureServer/0
+    # Keep a system if at least this share of its service area lies inside the three counties. Smaller overlaps are
+    # slivers along the generalised county lines (on Dec 16, 2026 the largest was 3%, the smallest kept 23%).
+    min_share_in_counties: 0.1
+    # EPA's federal inventory of public water systems (SDWIS, Envirofacts), for the coverage check: active systems
+    # whose PWSID starts with a study county's pwsid_prefix.
+    sdwis_url: https://data.epa.gov/efservice/WATER_SYSTEM
+    # 1.2 GAMA (Water Board) well locations, all datasets, updated quarterly; public water system wells are the DDW
+    # dataset, with IDs <PWSID>_<source number>_<source number>. Status (active or inactive) comes from SDWIS well
+    # facilities, matched on PWSID and state facility ID.
+    gama_wells_url: https://gispublic.waterboards.ca.gov/portalserver/rest/services/Hosted/GAMA_GIS_Wells/FeatureServer/4
+    sdwis_facility_url: https://data.epa.gov/efservice/WATER_SYSTEM_FACILITY
+    # 1.3 State small water systems (5 to 14 connections, regulated by counties): the SSWS point layer of the Water
+    # Board's 2026 Combined Risk Assessment (2026 Needs Assessment, June 2026), 1,222 systems statewide. Points are
+    # geocoded system addresses from the DDW SAFER Clearinghouse, not well locations. A fixed annual edition.
+    state_small_url: https://gispublic.waterboards.ca.gov/portalserver/rest/services/Hosted/CombinedRiskAnalysis2026/FeatureServer/0
+    # 1.4 Domestic wells by PLSS section (about one square mile, split at county lines): the Domestic Wells layer of
+    # the same 2026 Combined Risk Assessment, with the Needs Assessment's well count (new domestic well completion
+    # reports from 1977 on; 269,027 statewide). Sections with no wells are blank there and are dropped.
+    domestic_sections_url: https://gispublic.waterboards.ca.gov/portalserver/rest/services/Hosted/CombinedRiskAnalysis2026/FeatureServer/1
+    # DWR well completion reports (CKAN datastore on data.cnra.ca.gov, updated daily), for completion years per
+    # section: new domestic wells in the three counties, section and date fields only.
+    wcr_sql_url: https://data.cnra.ca.gov/api/3/action/datastore_search_sql
+    wcr_resource_id: 8da7b93b-4e69-495d-9caa-335691a1896b
+
+  # Flood hazard layers (Phase 2). Hazards cover the buffered study area (see study_area above).
+  hazards:
+    # 2.1 FEMA National Flood Hazard Layer: Flood Hazard Zones (layer 28, S_FLD_HAZ_AR) and FIRM Panels (layer 3,
+    # effective dates). maxRecordCount 2000; the effective maps change only by FEMA revision.
+    nfhl_url: https://hazards.fema.gov/arcgis/rest/services/public/NFHL/MapServer
+    # 2.2 DWR Best Available Maps (BAM), on the State Geoportal; DWR's own BAM service (gis.water.ca.gov) is gone.
+    # The 100-, 200- and 500-year layers (0, 1, 2) return the same composite on query, so layer 0 is downloaded:
+    # FloodZone gives the return period and Group_ the source (FEMA effective or preliminary, DWR awareness, USACE).
+    # maxRecordCount 1000.
+    bam_url: https://services.gis.ca.gov/arcgis/rest/services/InlandWaters/Flood_Risk_State/MapServer/0
+    # 2.3 NWS CatFIM: skipped Dec 20, 2026 (no mapped site in the study area).
+    # 2.4 Observed flood extents from Sentinel-1 in Earth Engine: a pixel is flooded if, in at least one image of
+    # the event, VV backscatter is below vv_max_db and at least change_db below the dry-season baseline from the
+    # same relative orbit. The Earth Engine part runs in Python (conda env flood_ee, earthengine-api); its Cloud
+    # project comes from `earthengine set_project`, not from this file.
+    observed:
+      python: /opt/anaconda3/envs/flood_ee/bin/python
+      scale_m: 20
+      tile_px: 1000              # tile size in pixels; a tile that exceeds Earth Engine's memory is split into quarters
+      workers: 6                 # tiles downloaded at once
+      vv_max_db: -18
+      change_db: -3
+      max_slope_deg: 5           # steeper ground is not assessed (radar shadow and layover)
+      permanent_water_pct: 80    # JRC Global Surface Water occurrence at or above this is permanent water
+      min_pixels: 10             # flooded patches smaller than this are dropped as speckle
+      # Assumption (decided Dec 20, 2026): any water beyond the baseline counts, whatever its cause (overbank flooding,
+      # a filled lakebed, a dry channel running, recharge basins, standing water on fields). The question is which
+      # drinking water sources had extra surface water nearby after the event and so warrant testing. Only permanent
+      # water is excluded. Known limit: likely wet snow on the high Sierra and Kern Plateau reads as water (in 2023 it
+      # touches Ponderosa CSD and 7 mountain domestic-well sections); Phase 3's agreement score shows such assets as
+      # flagged by this layer alone.
+      events:
+        - name: wy2023
+          flood: ["2023-01-01", "2023-06-01"]      # January to May 2023 (end date exclusive)
+          baseline: ["2022-08-01", "2022-11-01"]   # August to October 2022
+        - name: wy2017
+          flood: ["2017-01-01", "2017-04-01"]      # January to March 2017
+          baseline: ["2016-08-01", "2016-11-01"]
+      # Done-when check for 2.4: flooded area in 2023 within radius_km of each place.
+      checks:
+        - {name: Tulare Lake bed, lon: -119.72, lat: 36.03, radius_km: 10, min_flooded_km2: 100}
+        - {name: Alpaugh, lon: -119.4868, lat: 35.8877, radius_km: 5, min_flooded_km2: 1}
+        - {name: Allensworth, lon: -119.3893, lat: 35.8644, radius_km: 5, min_flooded_km2: 1}
+
+  # Exposure (Phase 3).
+  exposure:
+    # 3.1 A public supply well or state small system counts as exposed to a hazard layer if it lies within near_m of
+    # it (decided Dec 20, 2026: distance rather than inside only, since sources near water also warrant testing).
+    # 100 m covers the radar's 20 m pixels and 50 m smoothing and typical error in the point locations; distances to
+    # every layer are kept, so the flag can be redrawn.
+    near_m: 100
+    # 3.3 Domestic wells are known only to the section: each well is placed uniformly at random in its section, so the
+    # number within near_m of a layer is binomial with p = the share of the section within near_m. mc_draws draws per
+    # section and layer; two seeds check stability.
+    mc_draws: 1000
+    seeds: [1, 2]
+    # 3.4 Agreement: a layer flags a point asset within near_m; a service area with at least area_min_share of its area
+    # inside or any exposed well; a domestic-well section with at least area_min_share of its area within near_m.
+    # Sources counted once each: FEMA (the 0.2% layer, which includes the 1% zone; fema_level keeps which zone), DWR
+    # awareness, observed 2023, observed 2017. Planning and observed counts are kept apart (the observed 2023 layer is
+    # also the reference in the 7.1 hindcast).
+    area_min_share: 0.05
+
+  # Asset to stream links and warning-time class (4.5), from the Project 1 rule (report/project1_note.qmd).
+  streams:
+    # NHDPlus HR network flowlines (named only): natural streams (ftype 460 stream/river, 558 artificial path) for links;
+    # named canals (336) only to mark a link approximate when a canal is nearer than the stream. totdasqkm is the
+    # drainage area at the reach. NHDPlus HR is no longer updated (release 2, Feb 2025); 3DHP has no new data here.
+    nhdplus_url: https://hydro.nationalmap.gov/arcgis/rest/services/NHDPlus_HR/MapServer/3
+    tile_deg: 0.5
+    link_max_m: 3000           # assets farther than this from a named natural stream are "unlinked"
+    flashy_max_sqmi: 230       # up to the largest Project 1 creek: flashy uncontrolled
+    moderate_min_sqmi: 846     # Kern above Isabella and larger: moderate uncontrolled; in between: intermediate
+    # Flood-control dams: a reach of the named river with at least the drainage area at the dam is below it and
+    # dam-regulated. Dam coordinates are snapped to the nearest reach of that river (within 5 km).
+    dams:
+      - {name: Isabella, river: Kern River, lon: -118.4806, lat: 35.6464}
+      - {name: Success, river: Tule River, lon: -118.9214, lat: 36.0589}
+      - {name: Terminus, river: Kaweah River, lon: -119.0028, lat: 36.4150}
+      - {name: Pine Flat, river: Kings River, lon: -119.3236, lat: 36.8317}
+    # Distributaries fed by a regulated river, taken as dam-regulated wherever they run (NHD spelling).
+    regulated_distributaries: [Saint Johns River]
+    # Named canals that NHDPlus HR codes as streams: any flowline whose name matches is treated as a canal.
+    canal_name_pattern: "Canal|Ditch|Aqueduct|Lateral|Drain"
+    # Valley-floor channels that carry Kaweah River water but have small NHDPlus drainage areas: links to them keep
+    # their class but are marked approximate.
+    managed_channels: [Mill Creek, Packwood Creek, Cameron Creek, Deep Creek, Outside Creek, Elk Bayou]
+
+  # Priority index (Phase 5), per water system (PWSID) and per domestic-well section; the two are ranked separately.
+  priority:
+    # Components on 0 to 1. Exposure: 1 in or near a 1% annual chance flood zone (FEMA 1% or DWR awareness),
+    # zone_02_score in FEMA's 0.2% zone only, 0 outside both; a system takes the highest of its parts (service area,
+    # wells, small-system point). Radar water left the index on Dec 21, 2026 (26, 27). Warning: score of the most severe
+    # warning class among the unit's flagged parts (4.5), 0 if nothing is flagged. Third component (supply_or_age),
+    # independent of how many people or wells a unit has (decided Dec 21, 2026, so small communities are not ranked
+    # down for being small): systems, supply exposed = the share of their sources in or near a flood zone (wells
+    # in use; a state small system's point is its one source), built from the same flags as exposure, so it measures
+    # how much of the supply is exposed, not an independent vulnerability; sections, well age = the percentile rank of
+    # the median completion year, older higher. Missing values take 0.5. Renamed from "vulnerability" Dec 21, 2026.
+    # Disadvantaged-community status (dac below) is shown beside the index, never weighted.
+    zone_02_score: 0.5
+    weights: {exposure: 0.3333, warning: 0.3333, supply_or_age: 0.3333}
+    warning_scores: {flashy uncontrolled: 1.0, intermediate: 0.75, moderate uncontrolled: 0.5, unlinked: 0.5, dam-regulated: 0.25}
+    # Bins among exposed units by rank: top high_share High, up to medium_share Medium, the rest Low; unexposed units
+    # are Not exposed. Tied units share a bin, set by the average of their tied ranks.
+    high_share: 0.10
+    medium_share: 0.30
+    # 5.2 Weight sensitivity: weights drawn from a flat Dirichlet; a unit's top-n status depends on the weights if it is
+    # in the top n in between the two shares of draws.
+    dirichlet_draws: 1000
+    seed: 1
+    top_n: 20
+    weight_dependent: [0.05, 0.95]
+    # 5.3 Communities known to have flooded in 2023 (plan), for the sanity check: system name pattern and town point.
+    check_radius_km: 5
+    check_communities:
+      - {name: Allensworth, system: ALLENSWORTH, lon: -119.3893, lat: 35.8644}
+      - {name: Alpaugh, system: ALPAUGH, lon: -119.4868, lat: 35.8877}
+      - {name: Corcoran, system: CORCORAN, lon: -119.5604, lat: 36.0980}
+      - {name: Lamont, system: LAMONT, lon: -118.9143, lat: 35.2597}
+
+  # Domestic well testing list for a future flood (scripts/23_well_testing_list.R). Domestic wells only: water systems
+  # treat and monitor their water. Sections tier by flood zone: 1% annual chance first (FEMA 1% or DWR awareness), then
+  # FEMA's 0.2% zone. Until Dec 21, 2026 radar water in 2017 and 2023 came first; that was dropped because ordinary
+  # winters look as wet on it (26_guide_check.R) and it was near 4% of the structures damaged in 2023, against 62% for
+  # the maps (27_ground_check.R). Each section is named by the nearest Census place. Within a tier, sections and areas
+  # are ordered by the share of their wells near the zone, never by well counts.
+  testing:
+    places_url: https://www2.census.gov/geo/tiger/GENZ2025/shp/cb_2025_06_place_500k.zip
+    top_areas: 15
+    # Sensitivity of the testing list to the distance rule (scripts/24_testing_distance_sensitivity.R): the tiers are
+    # rebuilt with the flood zones taken within each of these distances instead of exposure$near_m.
+    sensitivity_m: [50, 250]
+    # Why radar water is not a guide (scripts/26_guide_check.R): the 2017 water, the flood maps and the earlier tiers built
+    # on radar water, scored against winters. The check winters (January to May, against the August to October before) were not used to build
+    # those tiers. All nine such Sentinel-1 winters were requested (2016, 2018 to 2022, 2024 to 2026); these three finished
+    # before the Earth Engine project's noncommercial compute quota ran out on Dec 21, 2026. Add the others here when the
+    # quota renews. Scores use sections the radar could mostly see (min_seen): elsewhere "no water" may only mean "not
+    # visible", which would count against the maps.
+    guide_check:
+      winters: [2016, 2018, 2019]
+      min_seen: 0.5
+      block_km: 10             # block bootstrap, since neighboring sections are not independent
+      draws: 2000
+    # Ground check (scripts/27_ground_check.R): CAL FIRE damage inspections of the 2023 Tulare County flood, public
+    # layer, CC BY. Only location, damage level and structure type are kept.
+    ground_check:
+      service_url: https://services1.arcgis.com/jUJYIo9tSA7EHvfZ/arcgis/rest/services/2023TulareFloodingIncident_2023_DINS_Public_View/FeatureServer/0
+      n_expected: 2162
+      block_km: 5
+
+  # Results app (scripts/25_app_data.R): hazard layers are simplified for drawing only; the tiers come from outputs/.
+  app:
+    simplify_m: 50
+    # Radar water is a background layer only; patches smaller than this are not drawn (about 6% of the area).
+    min_patch_ha: 1
+    max_bundle_mb: 15
+
+  # Checks on the observed water (scripts/17_observed_checks.R, Dec 21, 2026): radar water that may not be water
+  # reaching homes, namely wet snow, dry lakebeds (NHD playas) and the pools of the flood-control reservoirs. An
+  # asset's observed flag for an event is marked "confirm first" when it does not survive removing these areas under
+  # the 3.4 rules. The flags themselves are unchanged: any extra water counts.
+  checks:
+    snow_collection: MODIS/061/MOD10A1      # Terra daily snow, 500 m, band NDSI_Snow_Cover (0 to 100)
+    snow_min_ndsi: 40                       # NDSI 0.4, the long-standing MODIS binary snow threshold
+    snow_min_days: 2                        # snow seen on at least this many days in the event's flood window
+    snow_scale_m: 500
+    # Snow counts only at or above this SRTM elevation. MODIS reads new flood water outside its static water mask as
+    # snow: in Jan-May 2023, 2+ day "snow" below 600 m was ~560 scattered pixels (median 2 days), mostly on the flooded
+    # Tulare Lake bed, while real snowpack lay above 1,000 m (79,000 pixels, median 3 to 24 days). Checked Dec 21, 2026.
+    snow_min_elev_m: 600
+    nhd_url: https://hydro.nationalmap.gov/arcgis/rest/services/nhd/MapServer/12
+    playa_ftype: 361                        # NHD Playa; Tulare Lake is not an NHD feature, so its water is untouched
+    reservoir_pools: [Isabella Lake, Lake Isabella, Lake Success, Lake Kaweah, Pine Flat Lake]
+
+  # DWR disadvantaged communities, 2023 (IRWM DAC layers: ACS 2019-2023 median household income below 80% of the
+  # statewide figure; DAC23 is Y, N or Data Not Available). Block groups for sections and systems, places for the
+  # named areas of the testing list. Shown as a flag, never as a weight (decided Dec 21, 2026).
+  dac:
+    blockgroup_url: https://utility.arcgis.com/usrsvcs/servers/71c73d8379a346c7b8711e50875fb15f/rest/services/Society/i16_Census_BlockGroup_DisadvantagedCommunities_2023/MapServer/0
+    place_url: https://utility.arcgis.com/usrsvcs/servers/32c8a60de56645b48e592ef570d59ce4/rest/services/Society/i16_Census_Place_DisadvantagedCommunities_2023/MapServer/0
+
+  # NWS flood inundation mapping (FIM) forecasts from the HydroVIS ArcGIS services (6.1), experimental. Dropped
+  # Dec 16, 2026 (static analysis); kept for scripts/fim_snapshot.R, the record of the saved snapshots.
+  # Confirmed Oct 15, 2026. Every layer: polygons in EPSG:3857, maxRecordCount 2000, pagination supported;
+  # one reference_time (UTC, "YYYY-MM-DD HH:MM:SS") and one update_time (publication, "... UTC") per layer
+  # nationwide; id_field orders the pages. scripts/fim_snapshot.R archives each issue time once, under
+  # archive_dir/<name>/, or each publication of it where key_on_update_time is true. skip_unchanged: save a new
+  # issue time only if its polygons or flows differ from the layer's last forecast (decided Oct 15, 2026).
+  fim:
+    archive_dir: data-raw/fim_archive
+    layers:
+      # NWM analysis and assimilation, updated hourly; reference_time is the analysis time.
+      - name: nwm_ana
+        url: https://maps.water.noaa.gov/server/rest/services/nwm/ana_inundation_extent/MapServer
+        layer_id: 0
+        issue_time_field: reference_time
+        update_time_field: update_time
+        id_field: oid
+        skip_unchanged: true
+      # NWM medium range, GFS forcing, 5-day maximum; reference_time is the model cycle (00/06/12/18 UTC).
+      # nwm/mrf_nbm_5day_max_inundation_extent (NBM forcing) has the same schema and could be added as a fourth layer.
+      - name: nwm_mrf_gfs_5day_max
+        url: https://maps.water.noaa.gov/server/rest/services/nwm/mrf_gfs_5day_max_inundation_extent/MapServer
+        layer_id: 0
+        issue_time_field: reference_time
+        update_time_field: update_time
+        id_field: oid
+        skip_unchanged: true
+      # RFC forecasts routed through the NWM network, 5-day maximum ("Updated Hourly"); reference_time is the
+      # HydroVIS run, not each RFC forecast's issuance. On Oct 15 the 16:00 run was published at 17:05 and
+      # republished at 17:48 under the same reference_time, so every publication is archived.
+      - name: rfc_5day_max
+        url: https://maps.water.noaa.gov/server/rest/services/rfc/rfc_based_5day_max_inundation_extent/MapServer
+        layer_id: 0
+        issue_time_field: reference_time
+        update_time_field: update_time
+        key_on_update_time: true
+        id_field: oid
+
+  thresholds:
+    # Keep a water year (Oct to Sep) only if at least this share of days has a daily value.
+    min_complete_fraction: 0.95
+    # High pulse threshold: this quantile of each site's daily flow.
+    high_pulse_quantile: 0.75
+
+  # USGS gauges for Project 1. Usable years checked Oct 14, 2026; P1.2 recomputes them.
+  # peak_site_no: gauge whose annual peak file to use, when it differs from site_no.
+  # dam_completed: year the upstream dam was completed; that water year and earlier are pre-regulation.
+  sites:
+    - site_no: "11199500"
+      name: White River near Ducor
+      group: uncontrolled
+      status: pilot
+    - site_no: "11200800"
+      name: Deer Creek near Fountain Springs
+      group: uncontrolled
+      status: pilot
+    - site_no: "11211300"
+      name: Dry Creek near Lemoncove
+      group: uncontrolled
+      status: discontinued
+    - site_no: "11197800"
+      name: Poso Creek near Oildale
+      group: uncontrolled
+      status: discontinued
+    - site_no: "11196400"
+      name: Caliente Creek above Tehachapi Creek
+      group: uncontrolled
+      status: discontinued
+    - site_no: "11186001"
+      name: Kern River near Kernville, combined flow
+      group: above_dam
+      dam: Isabella
+      peak_site_no: "11186000"
+    - site_no: "11192501"
+      name: Kern River near Democrat Springs, total flow
+      group: below_dam
+      dam: Isabella
+      dam_completed: 1953
+    - site_no: "11204900"
+      name: Tule River below Success Dam
+      group: below_dam
+      dam: Success
+      dam_completed: 1961

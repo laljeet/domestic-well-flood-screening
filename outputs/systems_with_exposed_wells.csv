@@ -1,0 +1,292 @@
+"pwsid","name","system_type","county","has_service_area","population","wells_in_use","exposed_wells_fema_1pct","exposed_wells_fema_0.2pct","exposed_wells_dwr_awareness_100yr","exposed_wells_observed_2023","exposed_wells_observed_2017"
+"CA1510022","WEST KERN WATER DISTRICT","community","Kern",TRUE,20585,14,9,9,0,13,11
+"CA1510031","BAKERSFIELD, CITY OF","community","Kern",TRUE,171108,65,6,14,0,5,3
+"CA1610005","LEMOORE, CITY OF","community","Kings",TRUE,27185,11,6,6,0,4,2
+"CA5410801","PORTERVILLE DEVELOPMENTAL CENTER","community","Tulare",TRUE,176,6,0,0,0,3,3
+"CA1510039","CWS SOUTHLAKE SYSTEM","community","Kern",TRUE,1015,4,0,4,0,4,0
+"CA1600249","MORNING STAR KING, LLC","non-transient non-community","Kings",TRUE,80,3,0,0,0,2,2
+"CA1510005","DELANO, CITY OF","community","Kern",TRUE,51428,15,1,1,0,2,1
+"CA1610003","HANFORD, CITY OF","community","Kings",TRUE,62127,11,0,0,0,2,1
+"CA1610004","CORCORAN, CITY OF","community","Tulare",TRUE,22808,10,3,3,0,0,3
+"CA1510001","ARVIN COMMUNITY SERVICES DIST","community","Kern",TRUE,19669,7,5,6,0,2,1
+"CA1510040","KERN COUNTY WATER AGENCY","community","Kern",FALSE,NA,5,4,5,0,2,1
+"CA1510025","STALLION SPRINGS CSD","community","Kern",TRUE,4910,4,0,0,1,2,1
+"CA1502277","TEHACHAPI CUMMINGS COUNTY WATER DISTRICT","transient non-community","Kern",TRUE,34,2,2,2,0,1,2
+"CA5403204","FOUR STAR FRUIT","non-transient non-community","Tulare",TRUE,80,2,0,0,0,2,1
+"CA1510003","CWS - BAKERSFIELD","community","Kern",TRUE,268129,68,1,1,0,1,1
+"CA1510038","BEAR VALLEY CSD","community","Kern",TRUE,5592,7,2,2,1,1,1
+"CA5410020","WOODLAKE, CITY OF","community","Tulare",TRUE,7918,7,7,7,0,2,0
+"CA5410002","DINUBA, CITY OF","community","Tulare",TRUE,27641,6,4,5,1,1,1
+"CA1610006","STRATFORD PUD","community","Kings",TRUE,1277,3,0,0,0,2,0
+"CA1500478","VALLEY ESTATES POA, INC.","community","Kern",TRUE,386,2,1,1,0,2,0
+"CA1500550","WEST VALLEY MUTUAL WATER COMPANY","community","Kern",TRUE,70,2,0,2,0,0,2
+"CA1500578","LONG CANYON WATER COMPANY CORP.","community","Kern",TRUE,122,2,0,1,0,1,1
+"CA1502608","OWENS PEAK WEST","community","Kern",TRUE,79,2,0,2,0,2,0
+"CA1502653","BELLA VISTA MUTUAL WATER COMPANY","community","Kern",TRUE,150,2,0,0,0,2,0
+"CA1502673","GATEWAY MARKET WATER SYSTEM","transient non-community","Kern",TRUE,154,2,2,2,0,2,0
+"CA1510042","MOUNTAIN MESA WC","community","Kern",TRUE,777,2,2,2,0,2,0
+"CA1503576","ANTHONY VINEYARDS WATER SYSTEM","transient non-community","Kern",TRUE,60,1,0,0,0,1,1
+"CA1503666","NEW LEGEND LOGISTICS","non-transient non-community","Kern",FALSE,NA,1,0,0,0,1,1
+"CA1503686","MILLENNIUM PACIFIC GREENHOUSES","non-transient non-community","Kern",FALSE,NA,1,0,0,0,1,1
+"CA5410015","TULARE, CITY OF","community","Tulare",TRUE,72241,23,0,2,0,0,1
+"CA1510017","INDIAN WELLS VALLEY W.D.","community","Kern",TRUE,41474,11,4,4,0,1,0
+"CA1510019","SHAFTER, CITY OF","community","Kern",TRUE,21915,8,0,0,0,1,0
+"CA1510045","GOLDEN HILLS CSD","community","Kern",TRUE,9857,8,5,5,0,1,0
+"CA1510020","TEHACHAPI, CITY OF","community","Kern",TRUE,9094,7,0,7,0,1,0
+"CA1510024","GREENFIELD COUNTY WD","community","Kern",TRUE,11590,7,0,0,0,0,1
+"CA1510701","EDWARDS AFB - MAIN BASE","community","Kern",TRUE,12692,7,0,0,0,1,0
+"CA1510014","MOJAVE PUD","community","Kern",TRUE,4699,6,5,5,0,1,0
+"CA1510703","CHINA LAKE NAVAL AIR WEAPONS STATION","community","Kern",TRUE,1000,6,2,2,1,0,1
+"CA1510032","CALIFORNIA CITY, CITY OF","community","Kern",TRUE,14198,4,0,2,0,1,0
+"CA1610001","ARMONA COMMUNITY SERVICES DIST","community","Kings",TRUE,4143,3,0,0,0,1,0
+"CA1500393","RAINBIRD VALLEY MWC","community","Kern",TRUE,238,2,2,2,0,1,0
+"CA1500574","INDIAN HILLS RANCH CAMPGROUND","transient non-community","Kern",FALSE,NA,2,0,0,2,1,0
+"CA1502422","CALTRANS-BORON REST STOP WATER SYSTEM","transient non-community","Kern",TRUE,3000,2,1,2,0,1,0
+"CA1503341","TEJON CASTAC WD - I5 & LAVAL RD","community","Kern",TRUE,1138,2,1,1,0,1,0
+"CA1503378","WIND WOLVES PRESERVE","transient non-community","Kern",TRUE,452,2,1,1,0,1,0
+"CA1503380","J G BOSWELL TOMATO COMPANY LLC","non-transient non-community","Kern",TRUE,38,2,0,0,0,1,0
+"CA1510702","EDWARDS AFB - AIR FORCE RESEARCH LAB","non-transient non-community","Kern",TRUE,446,2,0,0,0,1,0
+"CA1600303","KEENAN FARMS INC.","non-transient non-community","Kings",FALSE,NA,2,2,2,0,1,0
+"CA5400536","KINGS RIVER ESTATES MUTUAL WATER COMPANY","community","Tulare",TRUE,106,2,0,0,0,1,0
+"CA5400756","LAZY J RANCH MOTEL","transient non-community","Tulare",FALSE,NA,2,1,2,0,1,0
+"CA5410025","WOODVILLE PUBLIC UTILITY DIST","community","Tulare",TRUE,1740,2,0,0,0,1,0
+"CA1500396","DESERT PARADISE RV PARK WATER SYSTEM","transient non-community","Kern",TRUE,25,1,0,1,0,1,0
+"CA1500413","TEJON RANCH MAIN HEADQUARTERS","community","Kern",TRUE,132,1,1,1,0,1,0
+"CA1500464","LAKE ISABELLA KOA CAMPGROUND","transient non-community","Kern",TRUE,280,1,1,1,0,1,0
+"CA1500475","KRISTA MUTUAL WATER COMPANY","community","Kern",TRUE,504,1,0,0,0,1,0
+"CA1502217","BETHEL IN THE HILLS - PCG CAMP","transient non-community","Kern",FALSE,NA,1,0,0,0,0,1
+"CA1502260","SOUTH FORK ELEMENTARY SCHOOL WATER SYS","non-transient non-community","Kern",TRUE,154,1,1,1,0,1,0
+"CA1502659","OWENS PEAK SOUTH","community","Kern",TRUE,50,1,1,1,0,1,0
+"CA1502699","EAST WILSON ROAD WATER COMPANY","community","Kern",TRUE,46,1,0,0,0,1,0
+"CA1503319","USFS - OLD ISABELLA AUXILIARY DAM WS","transient non-community","Kern",TRUE,1320,1,1,1,0,1,0
+"CA1503373","SOUTH FORK WOMENS CLUB, INC.","transient non-community","Kern",FALSE,NA,1,1,1,0,1,0
+"CA1503397","CALVARY CHAPEL","transient non-community","Kern",TRUE,107,1,0,0,0,1,0
+"CA1503509","THE ANNE SIPPI CLINIC-RIVERSIDE RANCH","community","Kern",TRUE,51,1,0,0,0,1,0
+"CA1503578","SUNNYGEM HULLING & SHELLING OPERATIONS","transient non-community","Kern",FALSE,NA,1,0,0,0,0,1
+"CA1503623","JAKOV DULCICH & SONS WATER SYSTEM","transient non-community","Kern",FALSE,NA,1,0,0,0,1,0
+"CA1503687","COSTAJO ARCO AMPM","transient non-community","Kern",TRUE,505,1,0,0,0,1,0
+"CA1504000","FAMOSO NUT COMPANY","non-transient non-community","Kern",FALSE,NA,1,0,0,0,1,0
+"CA1504001","WONDERFUL NURSERIES, LLC","non-transient non-community","Kern",FALSE,NA,1,0,0,0,1,0
+"CA1504014","BUTTONWILLOW RACEWAY PARK CIRCUIT","transient non-community","Kern",TRUE,350,1,0,0,0,1,0
+"CA1600264","WESTSIDE LOCKERS","transient non-community","Kings",FALSE,NA,1,0,0,0,1,0
+"CA1600270","KINGSTON-LATON PARK","transient non-community","Kings",FALSE,NA,1,1,1,0,1,0
+"CA1600274","KWIK BREAK DELI MART","transient non-community","Kings",FALSE,NA,1,1,1,0,0,1
+"CA1600282","A & M LIVESTOCK AUCTION","transient non-community","Kings",FALSE,NA,1,0,0,0,0,1
+"CA5400757","USACE-HORSE CREEK CAMPGROUND","transient non-community","Tulare",TRUE,100,1,1,1,0,1,0
+"CA5400884","ROCKFORD SCHOOL","non-transient non-community","Tulare",TRUE,321,1,0,0,0,1,0
+"CA5400987","COWPUNCHERS FOUNTAIN SPRINGS","transient non-community","Tulare",FALSE,NA,1,0,0,1,1,0
+"CA5402026","USFS-TROY MEADOW CAMPGROUND","transient non-community","Tulare",TRUE,18,1,0,0,0,1,0
+"CA5402057","DEER CREEK RV PARK","transient non-community","Tulare",TRUE,114,1,1,1,0,1,0
+"CA5403146","LIBERTY ELEMENTARY SCHOOL","non-transient non-community","Tulare",TRUE,818,1,0,0,0,1,0
+"CA5410503","NPS-WOLVERTON","community","Tulare",TRUE,165,1,0,0,0,1,0
+"CA5410016","CWS - VISALIA","community","Tulare",TRUE,153522,60,25,58,0,0,0
+"CA5410010","PORTERVILLE, CITY OF","community","Tulare",TRUE,63487,31,8,14,2,0,0
+"CA5410038","TERRA BELLA IRRIGATION DISTRICT - TBT","community","Tulare",TRUE,2656,12,10,10,1,0,0
+"CA5400670","TRIPLE R MUTUAL WATER CO","community","Tulare",TRUE,408,10,0,0,4,0,0
+"CA1510028","MIL POTRERO MWC","community","Kern",TRUE,2200,9,0,0,3,0,0
+"CA5400665","DEL ORO RIVER ISLAND SERV TERR #1","community","Tulare",TRUE,1277,9,5,5,0,0,0
+"CA1510015","OILDALE MWC","community","Kern",TRUE,45315,8,1,1,0,0,0
+"CA1510012","LAMONT PUBLIC UTILITY DIST","community","Kern",TRUE,19057,7,6,7,0,0,0
+"CA1510021","WASCO, CITY OF","community","Kern",TRUE,22757,6,1,1,0,0,0
+"CA5410003","EXETER, CITY OF","community","Tulare",TRUE,11169,6,0,6,0,0,0
+"CA5410004","FARMERSVILLE, CITY OF","community","Tulare",TRUE,10243,6,2,6,0,0,0
+"CA1510007","FRAZIER PARK PUD","community","Kern",TRUE,2592,5,1,3,0,0,0
+"CA1510023","LAKE OF THE WOODS MWC","community","Kern",TRUE,875,5,5,5,1,0,0
+"CA3610854",NA,"community","Kern",FALSE,NA,5,1,2,0,0,0
+"CA1500424","LANDS OF PROMISE MWC","community","Kern",TRUE,174,4,4,4,0,0,0
+"CA1500481","RIVERNOOK CAMPGROUND","community","Kern",TRUE,70,4,4,4,0,0,0
+"CA1502645","MEADOWS OF THE KERN MUTUAL WATER COMPANY","community","Kern",TRUE,32,4,4,4,0,0,0
+"CA1510054","PINON PINES MWC","community","Kern",TRUE,908,4,0,0,3,0,0
+"CA5410008","OROSI PUBLIC UTILITY DISTRICT","community","Tulare",TRUE,8300,4,3,4,0,0,0
+"CA5410021","EARLIMART PUD","community","Tulare",TRUE,7679,4,1,2,0,0,0
+"CA1500525","LAKEVIEW RANCHOS MUTUAL WATER COMPANY","community","Kern",TRUE,120,3,2,2,0,0,0
+"CA1502034","CALIFORNIA PORTLAND CEMENT","non-transient non-community","Kern",TRUE,200,3,2,2,0,0,0
+"CA1503093","GRIMMWAY ENTERPRISES-MALAGA WATER SYSTEM","non-transient non-community","Kern",TRUE,1200,3,3,3,0,0,0
+"CA1510009","ERSKINE CREEK WC","community","Kern",TRUE,2500,3,3,3,0,0,0
+"CA1510013","MCFARLAND, CITY OF","community","Kern",TRUE,14161,3,0,1,0,0,0
+"CA1510033","CWS - KERNVILLE","community","Kern",TRUE,2376,3,2,2,0,0,0
+"CA1510051","LEBEC COUNTY WATER DISTRICT","community","Kern",TRUE,1379,3,1,2,0,0,0
+"CA1510056","CWS - LOWER BODFISH WATER SYSTEM","community","Kern",TRUE,689,3,2,2,0,0,0
+"CA5400506","NORTH KAWEAH MUTUAL WATER COMPANY","community","Tulare",TRUE,560,3,3,3,0,0,0
+"CA5400641","TEVISTON COMMUNITY SERVICES DISTRICT","community","Tulare",TRUE,403,3,2,2,0,0,0
+"CA5400778","SCICON","transient non-community","Tulare",TRUE,207,3,0,0,1,0,0
+"CA5401039","TULARE COUNTY CIVIC CENTER","non-transient non-community","Tulare",FALSE,NA,3,3,3,0,0,0
+"CA5401074","BOB WILEY DETENTION FACILITY","non-transient non-community","Tulare",TRUE,1130,3,0,3,3,0,0
+"CA5403145","JIREH PACKING GROUP - CUTLER","non-transient non-community","Tulare",FALSE,NA,3,2,3,0,0,0
+"CA5410024","RICHGROVE COMMUNITY SERVICES DISTRICT","community","Tulare",TRUE,1617,3,2,2,0,0,0
+"CA1500050","TEHACHAPI CEMENT LLC","non-transient non-community","Kern",TRUE,115,2,2,2,1,0,0
+"CA1500251","RIVERKERN MUTUAL WATER COMPANY","community","Kern",TRUE,272,2,2,2,0,0,0
+"CA1500252","KERN VALLEY MUTUAL WATER COMPANY","community","Kern",TRUE,132,2,2,2,0,0,0
+"CA1500296","FULLER ACRES MUTUAL WATER COMPANY","community","Kern",TRUE,545,2,2,2,0,0,0
+"CA1500336","BURLANDO HEIGHTS MUTUAL WATER CO.","community","Kern",TRUE,44,2,2,2,0,0,0
+"CA1500374","CWS-GRAND OAKS WATER SYSTEM","community","Kern",TRUE,173,2,0,0,2,0,0
+"CA1500398","FRONTIER TRAILS HOMEOWNERS ASSOC INC.","community","Kern",TRUE,26,2,2,2,0,0,0
+"CA1500401","METTLER COUNTY WATER DISTRICT","community","Kern",TRUE,90,2,2,2,0,0,0
+"CA1500447","SIERRA BREEZE MUTUAL WATER COMPANY","community","Kern",TRUE,199,2,2,2,0,0,0
+"CA1500489","BRITE LAKE MUTUAL WATER COMPANY","community","Kern",TRUE,89,2,1,1,0,0,0
+"CA1500493","EL ADOBE POA, INC.","community","Kern",TRUE,200,2,2,2,0,0,0
+"CA1500516","TUT BROTHERS FARM #96","community","Kern",TRUE,32,2,1,1,0,0,0
+"CA1500553","RANCHOS DEL RIO","community","Kern",TRUE,62,2,0,2,0,0,0
+"CA1500554","EAST INYOKERN MUTUAL WATER","community","Kern",TRUE,87,2,2,2,0,0,0
+"CA1500561","ROUND MOUNTAIN WATER COMPANY","community","Kern",TRUE,50,2,0,2,0,0,0
+"CA1500588","SON SHINE PROPERTIES","community","Kern",TRUE,438,2,2,2,0,0,0
+"CA1500593","UPLANDS OF THE KERN MUTUAL WATER COMPANY","community","Kern",TRUE,80,2,2,2,0,0,0
+"CA1502012","HECK CELLARS WATER SYSTEM","non-transient non-community","Kern",TRUE,47,2,2,2,0,0,0
+"CA1502231","ROSAMOND SCHOOL WATER SYSTEM","non-transient non-community","Kern",TRUE,940,2,0,2,0,0,0
+"CA1502315","CAMP OWEN WATER SYSTEM","community","Kern",TRUE,35,2,2,2,0,0,0
+"CA1502607","PIUTE MOUNTAIN SCHOOL WATER","non-transient non-community","Kern",TRUE,75,2,2,2,0,0,0
+"CA1502771","KERN ENERGY","non-transient non-community","Kern",FALSE,NA,2,2,2,0,0,0
+"CA1510018","ROSAMOND CSD","community","Kern",TRUE,18150,2,2,2,0,0,0
+"CA1510036","INYOKERN CSD","community","Kern",TRUE,1125,2,0,2,0,0,0
+"CA1510043","CWS-ONYX WATER SYSTEM","community","Kern",TRUE,246,2,2,2,0,0,0
+"CA1510052","NORTH EDWARDS WD","community","Kern",TRUE,1105,2,1,1,0,0,0
+"CA1510802","KERN VALLEY STATE PRISON","community","Kern",TRUE,5000,2,2,2,0,0,0
+"CA1600258","KINGS COUNTRY CLUB","transient non-community","Kings",FALSE,NA,2,2,2,0,0,0
+"CA1600265","HICKEY PARK","transient non-community","Kings",FALSE,NA,2,2,2,0,0,0
+"CA1600602","NICHOLS FARMS","non-transient non-community","Kings",FALSE,NA,2,2,2,0,0,0
+"CA5400513","CALIFORNIA HOT SPRINGS WATER COMPANY","transient non-community","Tulare",FALSE,NA,2,0,0,2,0,0
+"CA5400542","DUCOR CSD","community","Tulare",TRUE,616,2,0,0,2,0,0
+"CA5400544","ALLENSWORTH CSD","community","Tulare",TRUE,531,2,0,2,0,0,0
+"CA5400550","SEVILLE WATER COMPANY","community","Tulare",TRUE,691,2,0,2,0,0,0
+"CA5400553","DEL ORO TRAVER DISTRICT","community","Tulare",TRUE,657,2,2,2,0,0,0
+"CA5400558","SAUCELITO ELEMENTARY SCHOOL","non-transient non-community","Tulare",TRUE,91,2,2,2,0,0,0
+"CA5400567","TOOLEVILLE MUTUAL NON PROFIT WATER ASSN","community","Tulare",TRUE,340,2,0,1,0,0,0
+"CA5400623","WESTERN HOLIDAY LODGE","transient non-community","Tulare",TRUE,25,2,1,2,0,0,0
+"CA5400703","QUAIL VALLEY RECREATIONAL VILLAGE","transient non-community","Tulare",FALSE,NA,2,0,0,1,0,0
+"CA5400710","BADGER HILL ESTATES","community","Tulare",TRUE,278,2,2,2,0,0,0
+"CA5400816","BEDEL MUTUAL WATER COMPANY","community","Tulare",TRUE,155,2,2,2,0,0,0
+"CA5400824","SULTANA COMMUNITY SERVICES DISTRICT","community","Tulare",TRUE,983,2,0,1,0,0,0
+"CA5400880","THE LAKES ASSOCIATION","community","Tulare",TRUE,495,2,2,2,0,0,0
+"CA5400881","SUNRISE MUTUAL WATER CO.","community","Tulare",TRUE,109,2,0,2,0,0,0
+"CA5400903","TRACT 92  COMMUNITY SERVICES DISTRICT","community","Tulare",TRUE,500,2,0,2,0,0,0
+"CA5400929","RIVERLAND RESORT","community","Tulare",TRUE,40,2,2,2,0,0,0
+"CA5400935","CWS - MULLEN WATER COMPANY","community","Tulare",TRUE,138,2,1,1,0,0,0
+"CA5400951","MOONEY GROVE PARK","transient non-community","Tulare",FALSE,NA,2,0,2,0,0,0
+"CA5401003","EAST OROSI COMMUNITY SERVICES DISTRICT","community","Tulare",TRUE,423,2,0,2,0,0,0
+"CA5401006","UC DAVIS-SCHOOL OF VET. MED. CENTER","non-transient non-community","Tulare",TRUE,50,2,0,2,2,0,0
+"CA5401082","VENTURA COASTAL, LLC - VISALIA DIVISION","non-transient non-community","Tulare",TRUE,120,2,0,2,2,0,0
+"CA5402027","TULARE COUNTY ROAD YARD 2/3","non-transient non-community","Tulare",TRUE,75,2,0,2,0,0,0
+"CA5402038","PATTERSON TRACT CSD","community","Tulare",TRUE,550,2,0,2,0,0,0
+"CA5402050","MILK SPECIALTIES GLOBAL","non-transient non-community","Tulare",FALSE,NA,2,2,2,0,0,0
+"CA5403031","SUN PACIFIC - TULARE","non-transient non-community","Tulare",FALSE,NA,2,0,2,0,0,0
+"CA5403074","LACTALIS HERITAGE DAIRY","non-transient non-community","Tulare",TRUE,295,2,0,1,2,0,0
+"CA5403084","FAIRWAY MUTUAL WATER CO","community","Tulare",TRUE,150,2,0,2,0,0,0
+"CA5410001","CUTLER PUD","community","Tulare",TRUE,6200,2,2,2,0,0,0
+"CA5410006","LINDSAY, CITY OF","community","Tulare",TRUE,12659,2,0,1,0,0,0
+"CA5410007","LSID - TONYVILLE","community","Tulare",TRUE,500,2,0,2,0,0,0
+"CA5410048","PORTERVILLE-JONES CORNER","community","Tulare",TRUE,339,2,1,1,0,0,0
+"CA1010029",NA,"community","Tulare",FALSE,NA,1,0,1,1,0,0
+"CA1500090","FAMOSO INN WATER SYSTEM","transient non-community","Kern",FALSE,NA,1,1,1,0,0,0
+"CA1500289","ATHAL MUTUAL WATER SYSTEM","community","Kern",TRUE,150,1,1,1,0,0,0
+"CA1500290","NORTH MUROC MUTUAL WATER COMPANY","community","Kern",TRUE,270,1,1,1,0,0,0
+"CA1500448","HILLVIEW ACRES MUTUAL WATER COMPANY","community","Kern",TRUE,36,1,1,1,0,0,0
+"CA1500459","LAKE OF THE WOODS MOBILE VILLAGE","community","Kern",TRUE,82,1,1,1,0,0,0
+"CA1500540","PINON VALLEY WATER COMPANY","community","Kern",TRUE,112,1,0,0,1,0,0
+"CA1500571","KERN MOBILE ESTATES LLC","community","Kern",TRUE,73,1,0,1,0,0,0
+"CA1500591","SWEET WATER CO-OP","community","Kern",TRUE,47,1,0,1,0,0,0
+"CA1500597","GRIMMWAY FARMS- FROZEN FOODS","non-transient non-community","Kern",TRUE,300,1,1,1,0,0,0
+"CA1500600","J.G. BOSWELL COMPANY WATER SYSTEM","non-transient non-community","Kern",TRUE,63,1,1,1,0,0,0
+"CA1502056","CLARK STREET COMMUNITY WELL","community","Kern",TRUE,90,1,1,1,0,0,0
+"CA1502068","DI GIORGIO SCHOOL WATER SYSTEM","non-transient non-community","Kern",TRUE,268,1,1,1,0,0,0
+"CA1502319","KERN CO P&R-LAKE WOOLLOMES WATER SYSTEM","transient non-community","Kern",TRUE,401,1,1,1,0,0,0
+"CA1502327","KERN VALLEY AIRPORT","transient non-community","Kern",TRUE,2507,1,1,1,0,0,0
+"CA1502418","INDIAN WELLS LODGE","transient non-community","Kern",TRUE,47,1,1,1,0,0,0
+"CA1502465","PANAMA ROAD PROPERTY OWNERS ASSOC","community","Kern",TRUE,45,1,1,1,0,0,0
+"CA1502564","SIERRA MEADOWS","community","Kern",TRUE,68,1,1,1,0,0,0
+"CA1502569","FIRST MUTUAL WATER SYSTEM","community","Kern",TRUE,35,1,1,1,0,0,0
+"CA1502581","SUNVIEW COLD STORAGE WATER SYSTEM","non-transient non-community","Kern",FALSE,NA,1,1,1,0,0,0
+"CA1502619","SOUTH DESERT MUTUAL WATER COMPANY","community","Kern",TRUE,26,1,1,1,0,0,0
+"CA1502667","THE PATCH FRUIT STAND","transient non-community","Kern",TRUE,80,1,1,1,0,0,0
+"CA1502682","USFS - PARADISE COVE CAMPGROUND","transient non-community","Kern",FALSE,NA,1,1,1,0,0,0
+"CA1502683","USFS - SOUTH FORK RECREATION AREA","transient non-community","Kern",FALSE,NA,1,1,1,0,0,0
+"CA1502687","USFS - HUNGRY & BOULDER GULCH CAMPGROUND","transient non-community","Kern",FALSE,NA,1,1,1,0,0,0
+"CA1502744","60TH STREET ASSOC. WATER SYSTEM","community","Kern",TRUE,39,1,1,1,0,0,0
+"CA1502750","RIVERVIEW HOMEOWNERS ASSOCIATION","community","Kern",TRUE,40,1,1,1,0,0,0
+"CA1503105","USFS -  SANDY FLAT CAMPGROUND WS","transient non-community","Kern",TRUE,204,1,0,0,1,0,0
+"CA1503140","FRAZIER MOUNTAIN HIGH SCHOOL","non-transient non-community","Kern",TRUE,270,1,0,1,0,0,0
+"CA1503232","SOUTH KERN INDUSTRIAL CENTER","non-transient non-community","Kern",TRUE,45,1,1,1,0,0,0
+"CA1503310","RANCHO RIO EQUESTRIAN CENTER","transient non-community","Kern",FALSE,NA,1,1,1,0,0,0
+"CA1503368","SOUTH FORK MIDDLE SCHOOL","non-transient non-community","Kern",TRUE,204,1,0,1,0,0,0
+"CA1503374","MARKO ZANINOVICH, INC. - POND ROAD","non-transient non-community","Kern",FALSE,NA,1,1,1,0,0,0
+"CA1503655","BILLINGSLEY DVM WATER SYSTEM","transient non-community","Kern",TRUE,34,1,0,0,1,0,0
+"CA1503661","TRIASSIC LEGACY VINEYARDS WATER SYSTEM","transient non-community","Kern",TRUE,83,1,0,0,1,0,0
+"CA1503668","KERN RIVER'S EDGE CAMPGROUND RETREAT","transient non-community","Kern",TRUE,32,1,1,1,0,0,0
+"CA1503676","COUNTRYSIDE MKT & RESTRNT - BEAR MTN","transient non-community","Kern",FALSE,NA,1,0,1,0,0,0
+"CA1503677","DORNER FAMILY VINEYARDS","transient non-community","Kern",TRUE,150,1,0,0,1,0,0
+"CA1503684","148 EAST WATER SYSTEM","community","Kern",TRUE,36,1,1,1,0,0,0
+"CA1504002","JASMINE VINEYARDS","transient non-community","Kern",FALSE,NA,1,0,1,0,0,0
+"CA1504003","KERN RIDGE GROWERS","non-transient non-community","Kern",FALSE,NA,1,1,1,0,0,0
+"CA1504008","SUN PACIFIC SHIPPERS - DELANO","non-transient non-community","Kern",FALSE,NA,1,1,1,0,0,0
+"CA1510027","DESERT LAKE COMM SERV DIST","community","Kern",TRUE,968,1,1,1,0,0,0
+"CA1600002","SUNSET VISTA ESTATES MHP","community","Kings",TRUE,400,1,1,1,0,0,0
+"CA1600017","ISLAND UNION SCHOOL","non-transient non-community","Kings",TRUE,416,1,1,1,0,0,0
+"CA1600022","WESTSIDE HARVESTING, LLC","non-transient non-community","Kings",FALSE,NA,1,0,0,1,0,0
+"CA1600032","KINGS REST MOTEL","transient non-community","Kings",FALSE,NA,1,1,1,0,0,0
+"CA1600261","FARMERS MINI MART","transient non-community","Kings",FALSE,NA,1,1,1,0,0,0
+"CA5400504","PORTERVILLE MOBILE VILLAGE","community","Tulare",TRUE,205,1,1,1,0,0,0
+"CA5400519","PALO VERDE UNION ELEMENTARY SCHOOL","non-transient non-community","Tulare",TRUE,500,1,1,1,0,0,0
+"CA5400537","LINDY'S LANDING","community","Tulare",TRUE,30,1,1,1,0,0,0
+"CA5400541","PORTERVILLE CITRUS RAYO","non-transient non-community","Tulare",FALSE,NA,1,1,1,0,0,0
+"CA5400549","KINGS RIVER RV RESORT, LLC","transient non-community","Tulare",FALSE,NA,1,1,1,0,0,0
+"CA5400583","CUTLER PARK","transient non-community","Tulare",TRUE,303,1,1,1,0,0,0
+"CA5400598","MCNALLY'S FAIRVIEW LODGE","transient non-community","Tulare",FALSE,NA,1,1,1,0,0,0
+"CA5400602","EAGLE'S NEST RESORT","community","Tulare",TRUE,60,1,1,1,0,0,0
+"CA5400616","LEMON COVE WATER COMPANY","community","Tulare",TRUE,168,1,1,1,0,0,0
+"CA5400629","SEQUOIA RV RANCH","transient non-community","Tulare",TRUE,80,1,1,1,0,0,0
+"CA5400660","LAKE SUCCESS MOBILE LODGE","community","Tulare",TRUE,27,1,1,1,0,0,0
+"CA5400682","PLAINVIEW MWC - CENTRAL WATER","community","Tulare",TRUE,138,1,0,1,1,0,0
+"CA5400696","USACE - TULE RECREATION AREA","transient non-community","Tulare",TRUE,25,1,1,1,0,0,0
+"CA5400714","SUNDALE UNION SCHOOL","non-transient non-community","Tulare",TRUE,930,1,0,1,0,0,0
+"CA5400736","RMRC-LOWER COFFEE CAMP DAY USE","transient non-community","Tulare",FALSE,NA,1,0,0,1,0,0
+"CA5400738","RMRC-WISHON CAMPGROUND","transient non-community","Tulare",FALSE,NA,1,0,0,1,0,0
+"CA5400750","AUTOCAMP SEQUOIA","transient non-community","Tulare",TRUE,246,1,1,1,0,0,0
+"CA5400755","USACE-KAWEAH RECREATION AREA","transient non-community","Tulare",TRUE,200,1,1,1,0,0,0
+"CA5400795","WAUKENA ELEMENTARY SCHOOL","non-transient non-community","Tulare",TRUE,220,1,1,1,0,0,0
+"CA5400797","TULARE CO CORRECTIONAL CENTER ROAD CAMP","non-transient non-community","Tulare",TRUE,500,1,0,1,0,0,0
+"CA5400810","AKAL TRAVEL PLAZA","transient non-community","Tulare",TRUE,88,1,1,1,0,0,0
+"CA5400819","MOUNTAIN VIEW MHP","community","Tulare",TRUE,44,1,0,1,0,0,0
+"CA5400838","THREE RIVERS VILLAGE","non-transient non-community","Tulare",FALSE,NA,1,0,1,0,0,0
+"CA5400848","RMRC-HEADQUARTERS CAMPGROUND","transient non-community","Tulare",FALSE,NA,1,1,1,0,0,0
+"CA5400850","PACKWOOD SCHOOL","non-transient non-community","Tulare",TRUE,105,1,1,1,0,0,0
+"CA5400863","RMRC-CAMP 3 CAMPGROUND","transient non-community","Tulare",FALSE,NA,1,1,1,0,0,0
+"CA5400868","RMRC-FAIRVIEW CAMPGROUND","transient non-community","Tulare",FALSE,NA,1,1,1,0,0,0
+"CA5400886","COLUMBINE SCHOOL","non-transient non-community","Tulare",TRUE,226,1,0,1,0,0,0
+"CA5400928","VISALIA SALES YARD","transient non-community","Tulare",TRUE,500,1,1,1,0,0,0
+"CA5400968","IMPROVEMENT DISTRICT NO. 1","community","Tulare",TRUE,200,1,1,1,0,0,0
+"CA5400972","OUTSIDE CREEK SCHOOL","non-transient non-community","Tulare",TRUE,125,1,0,1,0,0,0
+"CA5400984","SUCCESS MARKET","transient non-community","Tulare",FALSE,NA,1,1,1,0,0,0
+"CA5400985","BOB'S TINY MART","transient non-community","Tulare",TRUE,265,1,0,1,0,0,0
+"CA5401026","DEER MEADOW MUTUAL WATER COMPANY","community","Tulare",TRUE,70,1,0,1,0,0,0
+"CA5401044","CALTRANS - VISALIA MAINTENANCE STATION","non-transient non-community","Tulare",TRUE,41,1,0,1,0,0,0
+"CA5401045","CALTRANS PHILLIP S. RAINE SFTY RSRA NB","transient non-community","Tulare",TRUE,980,1,1,1,0,0,0
+"CA5401047","CALTRANS PHILLIP S. RAINE SFTY RSRA SB","transient non-community","Tulare",TRUE,1000,1,1,1,0,0,0
+"CA5401048","KINGS RIVER GOLF COURSE","transient non-community","Tulare",FALSE,NA,1,1,1,0,0,0
+"CA5402013","SUN PACIFIC SHIPPERS LP - EXETER","non-transient non-community","Tulare",FALSE,NA,1,0,1,0,0,0
+"CA5402016","RMRC-HOSPITAL FLAT CAMPGROUND","transient non-community","Tulare",FALSE,NA,1,1,1,0,0,0
+"CA5402017","RMRC-GOLDLEDGE CAMPGROUND","transient non-community","Tulare",FALSE,NA,1,1,1,0,0,0
+"CA5402019","THABIT","transient non-community","Tulare",TRUE,45,1,1,1,0,0,0
+"CA5402041","BIG B'S TRAVEL CENTER #2","transient non-community","Tulare",TRUE,87,1,1,1,0,0,0
+"CA5403022","APTCO LLC","non-transient non-community","Tulare",TRUE,50,1,1,1,0,0,0
+"CA5403032","MONROVIA NURSERY","non-transient non-community","Tulare",FALSE,NA,1,1,1,0,0,0
+"CA5403047","CASILLAS WATER SYSTEM","transient non-community","Tulare",TRUE,29,1,1,1,0,0,0
+"CA5403050","TULARE COUNTY HAULING","non-transient non-community","Tulare",TRUE,25,1,0,1,0,0,0
+"CA5403062","COMFORT INN & SUITES","transient non-community","Tulare",TRUE,150,1,0,1,0,0,0
+"CA5403090","GAS N GRAB","transient non-community","Tulare",FALSE,NA,1,0,1,0,0,0
+"CA5403105","THE BARN","transient non-community","Tulare",FALSE,NA,1,0,1,0,0,0
+"CA5403106","CALIFORNIA CITRUS ASSOCIATION","non-transient non-community","Tulare",TRUE,96,1,0,1,0,0,0
+"CA5403109","RMRC-UPPER COFFEE CAMP DAY USE","transient non-community","Tulare",FALSE,NA,1,0,0,1,0,0
+"CA5403116","CORRAL CREEK RESORT","transient non-community","Tulare",FALSE,NA,1,1,1,0,0,0
+"CA5403122","GRIFFIN FOOD AND GAS","transient non-community","Tulare",FALSE,NA,1,0,1,0,0,0
+"CA5403126","FAMILY EDUCATION CENTER","non-transient non-community","Tulare",TRUE,50,1,0,1,0,0,0
+"CA5403130","ELEANOR ROOSEVELT COMM LEARNING CTR","non-transient non-community","Tulare",TRUE,295,1,1,1,0,0,0
+"CA5403137","USACE-SLICK ROCK DAY USE","transient non-community","Tulare",TRUE,100,1,0,1,0,0,0
+"CA5403139","TREEHOUSE CALIFORNIA ALMONDS LLC","non-transient non-community","Tulare",FALSE,NA,1,1,1,0,0,0
+"CA5403141","HELLWIG PRODUCTS COMPANY INC","non-transient non-community","Tulare",FALSE,NA,1,0,1,0,0,0
+"CA5403144","ALI MUTUAL WATER CO","community","Tulare",TRUE,39,1,0,1,0,0,0
+"CA5403147","EXETER KINGDOM HALL","transient non-community","Tulare",TRUE,200,1,0,1,0,0,0
+"CA5403205","PENA'S DISPOSAL SERVICES","non-transient non-community","Tulare",FALSE,NA,1,1,1,0,0,0
+"CA5403213","TEEN CHALLENGE","community","Tulare",TRUE,130,1,0,1,0,0,0
+"CA5403214","THREE RIVERS HISTORICAL MUSEUM","transient non-community","Tulare",FALSE,NA,1,1,1,0,0,0
+"CA5410012","STRATHMORE PUBLIC UTIL DIST","community","Tulare",TRUE,2669,1,1,1,0,0,0
+"CA5410039","PLAINVIEW MUTUAL WATER COMPANY","community","Tulare",TRUE,617,1,0,1,1,0,0
+"CA5410041","CWS - TULCO WATER COMPANY","community","Tulare",TRUE,716,1,0,1,0,0,0

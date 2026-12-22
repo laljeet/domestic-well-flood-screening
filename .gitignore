@@ -1,0 +1,25 @@
+.Rhistory
+.RData
+.Rproj.user/
+.DS_Store
+data-raw/*.zip
+data-raw/fim_archive/
+# Hazard layers (Phase 2) are large and rebuilt by scripts/10_* onward; not in git.
+data/hazards.gpkg
+# Sentinel-1 flood tiles from Earth Engine (2.4); resumable download, zipped copy in data-raw.
+data-raw/sentinel1_tiles/
+# Data release GeoPackage (8.2), rebuilt by scripts/22_data_release.R.
+release/*.gpkg
+
+# Figures copied next to the Typst brief at render time
+report/figures/
+# Quarto render cache
+.quarto/
+
+# Raw CAL FIRE inspections: points of single damaged homes. scripts/23_well_testing_list.R downloads them again.
+data-raw/calfire_dins_tulare_2023.geojson
+# Working files
+plan.rtf
+docs/
+.claude/
+report/linkedin_post.md
