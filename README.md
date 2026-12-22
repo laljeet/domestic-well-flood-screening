@@ -1,16 +1,18 @@
-# Which domestic wells to test first after a flood
+# Domestic wells in and near flood zones
 
 A flood screening of domestic wells and drinking water systems in Kern, Kings and Tulare counties, California, by
 Laljeet Sangha, University of California Agriculture and Natural Resources (UC ANR).
 
 Nearly one in four of the 14,007 domestic wells in the three counties, about 3,200, is likely in or within 100 m of a
-high-risk flood zone (1% annual chance, FEMA or DWR). The testing list starts with the 1,497 square-mile sections in or
-near those zones and orders them by the share of their wells near the zone, never by how many wells they have.
+high-risk flood zone (1% annual chance, FEMA or DWR). The screening list has 1,497 square-mile sections in or near
+those zones (tier 1), ordered by the share of their wells near the zone, never by how many wells they have. It is meant to
+help counties, community groups and well owners with their own planning. File names keep the earlier words "testing" and
+"priority".
 
 ## Start here
 
 - **Brief, three pages:** [report/extension_brief.pdf](report/extension_brief.pdf)
-- **Testing list:** [outputs/well_testing_sections.csv](outputs/well_testing_sections.csv), one row per section;
+- **Screening list:** [outputs/well_testing_sections.csv](outputs/well_testing_sections.csv), one row per section;
   [outputs/well_testing_summary.csv](outputs/well_testing_summary.csv), counts by county
 - **App:** <https://lsanghaucanr.shinyapps.io/domestic-well-flood-screening/>, with a map, the list with filters and downloads, and the method
 - **Technical report:** `report/flood_exposure_report.html` (download it and open it in a browser)
@@ -75,14 +77,14 @@ From the project root, in order:
 | `scripts/20_hindcast.R` | 7.1 | Observed water (2023, and 2017) as truth: hits, misses, false alarms, POD, FAR and CSI for each planning map at the asset level, by asset type (outputs/hindcast_scores.csv); assets with 2023 water missed by every planning map (outputs/hindcast_missed_2023.csv, outputs/maps/hindcast_missed_2023.png). Needs 3.4. |
 | `scripts/21_wq_feasibility.R` | 7.3 | EPA SDWIS violations for the three counties: health-based microbial violations by year and, for 2017 and 2023, against systems flagged by observed water (outputs/wq_microbial_by_year.csv, outputs/wq_systems_2023.csv); the feasibility note is report/wq_feasibility_note.md. Needs Phase 5. |
 | `scripts/22_data_release.R` | 8.2 | Data release: assets, hazard set, exposure, agreement, stream links, priority and hindcast layers in release/drinking_water_flood_exposure.gpkg (not in git, about 80 MB) with release/data_dictionary.csv covering every field; see release/README.md. Needs everything above. |
-| `scripts/23_well_testing_list.R` | Testing list | Domestic well sections to test after a future flood, by flood zone: tier 1 in or within 100 m of a 1% annual chance zone (FEMA 1% or DWR awareness), tier 2 FEMA's 0.2% zone only, then sections outside both where inspectors found flood damage in 2023. Sections are ordered within a tier by the share of wells near the zone, and communities by the share of all the wells nearest them, never by well counts; each section named by the nearest Census place, with DWR disadvantaged-community status and the 2023 inspection result shown, not weighted. Downloads the CAL FIRE inspections. Writes outputs/well_testing_sections.csv, outputs/well_testing_areas.csv, outputs/well_testing_summary.csv (expected wells inside and near the zones by county) and outputs/maps/well_testing.png. Needs 1.4, 2.5, 3.3 and Phase 5. |
-| `scripts/24_testing_distance_sensitivity.R` | Testing list check | Sensitivity of the testing list to the distance rule: rebuilds the tiers with the flood zones taken within each of testing$sensitivity_m (50 and 250 m) instead of 100 m, after checking that the same code reproduces the list at 100 m. Writes outputs/well_testing_sensitivity.csv. Needs the testing list. |
+| `scripts/23_well_testing_list.R` | Screening list | Domestic well sections by flood zone exposure: tier 1 in or within 100 m of a 1% annual chance zone (FEMA 1% or DWR awareness), tier 2 FEMA's 0.2% zone only, then sections outside both where inspectors found flood damage in 2023. Sections are ordered within a tier by the share of wells near the zone, and communities by the share of all the wells nearest them, never by well counts; each section named by the nearest Census place, with DWR disadvantaged-community status and the 2023 inspection result shown, not weighted. Downloads the CAL FIRE inspections. Writes outputs/well_testing_sections.csv, outputs/well_testing_areas.csv, outputs/well_testing_summary.csv (expected wells inside and near the zones by county) and outputs/maps/well_testing.png. Needs 1.4, 2.5, 3.3 and Phase 5. |
+| `scripts/24_testing_distance_sensitivity.R` | Screening list check | Sensitivity of the screening list to the distance rule: rebuilds the tiers with the flood zones taken within each of testing$sensitivity_m (50 and 250 m) instead of 100 m, after checking that the same code reproduces the list at 100 m. Writes outputs/well_testing_sensitivity.csv. Needs the screening list. |
 | `report/flood_exposure_report.qmd` | 8.1 | The report: methods, figures and tables read from outputs/ and config.yml only; render with `quarto render report/flood_exposure_report.qmd` (report/flood_exposure_report.html). |
-| `report/extension_brief.qmd` | Brief | Extension brief on which domestic wells to test after a flood, read from outputs/ and config.yml; render with `quarto render report/extension_brief.qmd` (report/extension_brief.pdf, Typst). |
+| `report/extension_brief.qmd` | Brief | Extension brief on domestic wells in and near flood zones, read from outputs/ and config.yml; render with `quarto render report/extension_brief.qmd` (report/extension_brief.pdf, Typst). |
 | `scripts/25_app_data.R` | App | Data for the results app: tiers and shares at 50, 100 and 250 m, water systems and simplified map layers in one file (app/data/app_data.rds, 2 MB), all read from outputs/, data/ and data-raw/, plus a copy of the brief for its download link. Checked by `Rscript tests/test_app_helpers.R`. |
-| `scripts/26_guide_check.R` | Guide check | The checks that took radar water out of the testing list. Scores the 2017 water, the flood maps and the earlier radar-based tiers against 2023 and against winters not used to build the tiers (2016, 2018, 2019; Earth Engine helper scripts/26_guide_check_gee.py), and compares 2023 with each section's ordinary winters (outputs/guide_check.csv, outputs/tier_check.csv, outputs/flood_vs_usual.csv, with a placebo in outputs/flood_vs_usual_placebo.csv). Finding: the check winters look as wet as 2023, so "extra water" is mostly routine, and counting only water above the ordinary winters does not single out 2023 either. |
-| `scripts/27_ground_check.R` | Ground check | Scores the flood maps, the radar water and the testing list against CAL FIRE's inspections of 2,162 structures after the 2023 Tulare County flood (outputs/ground_check.csv, outputs/maps/ground_check.png). Used as a modest check on the list (the flood zones reach 82% of structures with major damage or worse, against 56% of undamaged ones inspected; recorded damage shows no consistent decline down tier 1, outputs/ground_check_order.csv) and as the reason the radar water set no tier: this method saw water within 100 m of 4% of flood-damaged structures. |
-| `app/app.R` | App | The results app (Shiny): a Start here page that explains the tiers and flood zones in plain words, map shaded by the share of each section in or near its flood zone, with tier switches and click cards (coordinates and a Google Maps link), testing list, water systems and method. The 2017 and 2023 radar water are optional background layers and play no part in the tiers or ranks. Display helpers in app/R/helpers.R. |
+| `scripts/26_guide_check.R` | Guide check | The checks that took radar water out of the screening list. Scores the 2017 water, the flood maps and the earlier radar-based tiers against 2023 and against winters not used to build the tiers (2016, 2018, 2019; Earth Engine helper scripts/26_guide_check_gee.py), and compares 2023 with each section's ordinary winters (outputs/guide_check.csv, outputs/tier_check.csv, outputs/flood_vs_usual.csv, with a placebo in outputs/flood_vs_usual_placebo.csv). Finding: the check winters look as wet as 2023, so "extra water" is mostly routine, and counting only water above the ordinary winters does not single out 2023 either. |
+| `scripts/27_ground_check.R` | Ground check | Scores the flood maps, the radar water and the screening list against CAL FIRE's inspections of 2,162 structures after the 2023 Tulare County flood (outputs/ground_check.csv, outputs/maps/ground_check.png). Used as a modest check on the list (the flood zones reach 82% of structures with major damage or worse, against 56% of undamaged ones inspected; recorded damage shows no consistent decline down tier 1, outputs/ground_check_order.csv) and as the reason the radar water set no tier: this method saw water within 100 m of 4% of flood-damaged structures. |
+| `app/app.R` | App | The results app (Shiny): a Start here page that explains the tiers and flood zones in plain words, map shaded by the share of each section in or near its flood zone, with tier switches and click cards (coordinates and a Google Maps link), screening list, water systems and method. The 2017 and 2023 radar water are optional background layers and play no part in the tiers or ranks. Display helpers in app/R/helpers.R. |
 | `scripts/fim_snapshot.R` | 6.1 | Archived NWS inundation forecasts for the study area (data-raw/fim_archive/). Dropped Dec 16, 2026; kept as the record of the saved snapshots. |
 
 ```bash
@@ -149,8 +151,8 @@ The code is under the [MIT License](LICENSE). The data keep the terms of the age
 and access dates are in `data-raw/provenance.csv`. The radar layers contain modified Copernicus Sentinel data (2016,
 2017, 2022, 2023).
 
-Cite as: Sangha, L. (2026). *After the flood: which domestic wells should be tested first? A screening of Kern, Kings
-and Tulare counties.* University of California Agriculture and Natural Resources. https://github.com/laljeet/domestic-well-flood-screening
+Cite as: Sangha, L. (2026). *After the flood: domestic wells in and near flood zones. A screening of Kern, Kings and
+Tulare counties.* University of California Agriculture and Natural Resources. https://github.com/laljeet/domestic-well-flood-screening
 
 ## FIM forecast archive
 

@@ -12,9 +12,9 @@ execute:
 ---
 
 ```{=typst}
-#set document(title: "After the flood: which domestic wells should be tested first?", author: "Laljeet Sangha")
+#set document(title: "After the flood: domestic wells in and near flood zones", author: "Laljeet Sangha")
 #align(center)[
-  #text(size: 17pt, weight: "bold")[After the flood: which domestic wells should be tested first?] \
+  #text(size: 17pt, weight: "bold")[After the flood: domestic wells in and near flood zones] \
   #text(size: 12pt)[A screening of Kern, Kings and Tulare counties] \
   #text(size: 11pt)[Laljeet Sangha, University of California Agriculture and Natural Resources (UC ANR)]
 ]
@@ -41,14 +41,14 @@ invisible(file.copy("../outputs/maps/well_testing.png", "figures", overwrite = T
 
 - About `r fmt(round(sum(sn$domestic_wells), -3))` domestic wells serve homes in Kern, Kings and Tulare counties. Their owners are responsible for testing them after a flood.
 - Nearly one in four of these wells is likely in or near a high-risk flood zone. That is about `r fmt(round(all$near_high, -2))` wells on or beside land with at least a 1 in 100 chance of flooding every year.
-- After a flood, first contact households where floodwater reached the well, whatever the map shows. For the rest of the flooded area, start with the darkest tier 1 sections.
-- Tier 1 is the `r ts("1")` square-mile sections in or near a high-risk zone.
+- Tier 1 of the screening is the `r ts("1")` square-mile sections in or near a high-risk zone.
 - Communities are ordered by the share of their wells near the zone, so a small community counts as much as a large one.
-- A flooded well should be disinfected first, then tested 7 to 10 days later.
+- A well that floodwater reached needs attention right away, whatever the map shows. It should be disinfected, then tested 7 to 10 days later.
+- The screening is meant to help counties, community groups and well owners with their own planning.
 
-## Why a starting list helps
+## Why look at flood exposure
 
-Floodwater can carry bacteria into a well through a submerged wellhead or a leaking casing seal. EPA warns that people who drink or wash with water from a flooded well risk getting sick. The federal Safe Drinking Water Act does not cover domestic wells, so no agency tests them as a matter of course. After a large flood, someone has to choose which of several thousand wells to visit first.
+Floodwater can carry bacteria into a well through a submerged wellhead or a leaking casing seal. EPA warns that people who drink or wash with water from a flooded well risk getting sick. The federal Safe Drinking Water Act does not cover domestic wells, so no agency tests them as a matter of course. Knowing which areas lie in or near a flood zone can help local planning before and after a flood.
 
 ## What a flood zone means
 
@@ -73,7 +73,7 @@ kable(data.frame(County = ifelse(k$county == "All", "All three", k$county), `Dom
 
 "Near" means within `r near` m (330 feet), a margin for error in the mapped boundary. About `r fmt(round(all$inside_high, -1))` of these wells are likely inside the zone itself. Public records place a well only in its one-square-mile section, so the counts treat each well as equally likely to be anywhere in that section. The share is similar in the three counties, which makes flood preparation for domestic wells a regional need.
 
-## Where to start testing
+## How exposure compares across the area
 
 ```{r tiers}
 #| tbl-colwidths: [18, 52, 13, 17]
@@ -83,15 +83,13 @@ kable(data.frame(Group = c("Tier 1", "Tier 2", "Known damage"), Meaning = unname
                  `Domestic wells` = sapply(names(lab), tw), check.names = FALSE), row.names = FALSE)
 ```
 
-The flood itself decides where to go. The list decides where to start within the flooded area, after any well that floodwater is known to have reached.
-
 A section joins a tier when at least `r 100 * cfg$exposure$area_min_share`% of its area is in or near the zone. A tier therefore holds more wells than the zone itself. The last group keeps places with a recent flood on the list. Sections left off the list can still flood, and some contain a small piece of a flood zone.
 
-![Domestic-well sections by tier. Darker sections have more of their area in or near the flood zone, so testing starts there. Labels mark the tier 1 communities with the highest share of all their wells near the zone. Black outlines mark sections where inspectors found flood damage in 2023.](figures/well_testing.png){width=85%}
+![Domestic-well sections by tier. Darker sections have more of their area in or near the flood zone. Labels mark the tier 1 communities with the highest share of all their wells near the zone. Black outlines mark sections where inspectors found flood damage in 2023.](figures/well_testing.png){width=85%}
 
 {{< pagebreak >}}
 
-**First ten communities in tier 1, by the share of all their wells in or near the high-risk zone**
+**The ten communities with the highest share of their wells in or near the high-risk zone**
 
 ```{r places}
 # Communities (sections by nearest Census place) ranked by the share of all their wells near the zone, at each distance.
@@ -107,16 +105,16 @@ Each row counts all the domestic wells in study-area sections nearest the named 
 
 ## A check against the 2023 flood
 
-CAL FIRE inspected `r fmt(app$inspected)` structures after the 2023 Tulare County flood. The flood zones reached `r g("major or destroyed", "any_map")` of those with major damage or worse, against `r g("major or destroyed", "any_map", "reference_pct")` of the undamaged structures inspected nearby. For damage of any level the two figures were close, at `r g("damaged structures", "any_map")` and `r g("damaged structures", "any_map", "reference_pct")`. Recorded damage showed no consistent decline down the tier 1 list. The zones help choose where to start, and local flood reports help choose the homes.
+CAL FIRE inspected `r fmt(app$inspected)` structures after the 2023 Tulare County flood. The flood zones reached `r g("major or destroyed", "any_map")` of those with major damage or worse, against `r g("major or destroyed", "any_map", "reference_pct")` of the undamaged structures inspected nearby. For damage of any level the two figures were close, at `r g("damaged structures", "any_map")` and `r g("damaged structures", "any_map", "reference_pct")`. Recorded damage showed no consistent decline down the tier 1 list. The zones describe exposure over the long run, and local flood reports show what happened in a given flood.
 
 ## Using the list
 
-**Agencies and outreach groups.** Let flood reports set the area, and visit wells that floodwater reached first. Then work through the tier 1 sections in that area from the top of the list. Before a flood, the same list shows where raising and sealing wellheads would help most.
+**Agencies and outreach groups.** The list can be combined with flood reports, local knowledge and each agency's own priorities to plan outreach and testing. Before a flood, it also shows where raised and sealed wellheads may matter most.
 
 **Well owners.** If floodwater reached or covered the wellhead, do not drink or wash with the water, and leave the pump off. Have a well or pump contractor check the wiring, then clean and disinfect the well. Test for coliform bacteria and *E. coli* 7 to 10 days later, once the chlorine has flushed out, and use another source of water until the results are clear. Self-Help Enterprises, the Kings Water Alliance and the Kern Water Collaborative offer free testing to many rural households. Some programs test for nitrate only, so ask about bacteria. If fuel, pesticides or other chemicals may have reached the well, use bottled water and call county environmental health, because disinfection will not make that water safe. The same office can name certified laboratories.
 
 ## Data and limits
 
-The State Water Board's 2026 Drinking Water Needs Assessment reports `r fmt(sum(sn$domestic_wells))` domestic wells completed since 1977 in `r fmt(nrow(sn))` sections. FEMA's newest maps date from 2012 in Tulare County and 2015 in Kings County, and FEMA lists about `r app$kern_unstudied`% of Kern County as unstudied. The 2023 inspections cover one flood, mainly in one county, and structures stand in for wells. The list is a first plan for testing.
+The State Water Board's 2026 Drinking Water Needs Assessment reports `r fmt(sum(sn$domestic_wells))` domestic wells completed since 1977 in `r fmt(nrow(sn))` sections. FEMA's newest maps date from 2012 in Tulare County and 2015 in Kings County, and FEMA lists about `r app$kern_unstudied`% of Kern County as unstudied. The 2023 inspections cover one flood, mainly in one county, and structures stand in for wells. The list is a screening to support planning.
 
-**Sources:** State Water Board 2026 Drinking Water Needs Assessment; FEMA National Flood Hazard Layer; DWR Best Available Maps; CAL FIRE damage inspections, 2023; EPA and CDC guidance on flooded wells. Code, data and the full testing list: <https://github.com/laljeet/domestic-well-flood-screening>.
+**Sources:** State Water Board 2026 Drinking Water Needs Assessment; FEMA National Flood Hazard Layer; DWR Best Available Maps; CAL FIRE damage inspections, 2023; EPA and CDC guidance on flooded wells. Code, data and the full screening list: <https://github.com/laljeet/domestic-well-flood-screening>.

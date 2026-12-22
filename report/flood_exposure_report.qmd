@@ -1,6 +1,6 @@
 ---
 title: "Drinking water flood exposure: Kern, Kings and Tulare counties"
-subtitle: "Which drinking water sources warrant testing after a flood, and where the flood maps disagree"
+subtitle: "Which drinking water sources are in or near a flood zone, and where the flood maps disagree"
 date: today
 format:
   html:
@@ -32,7 +32,7 @@ near <- cfg$exposure$near_m
 
 ## Summary
 
-This analysis screens every known drinking water source in Kern, Kings and Tulare counties against the flood hazard maps in use (FEMA and DWR). It is a static analysis in the style of the Texas State Flood Plan: assets, hazards, exposure, then a priority index.
+This analysis screens every known drinking water source in Kern, Kings and Tulare counties against the flood hazard maps in use (FEMA and DWR). It is a static analysis in the style of the Texas State Flood Plan: assets, hazards, exposure, then a screening index.
 
 ```{r summary-numbers}
 dall <- dc[dc$seed == "seed1" & dc$county == "All", ]
@@ -43,14 +43,14 @@ g <- function(unit, guide, col = "found_pct") { v <- gc[[col]][gc$unit == unit &
 
 - **Assets.** `r fmt(sum(tot$assets))` assets: `r fmt(tot$assets[tot$asset_type == "service_area"])` water system service areas serving `r fmt(tot$population[tot$asset_type == "service_area"])` people, `r fmt(tot$assets[tot$asset_type == "public_well"])` public supply wells in use, `r fmt(tot$assets[tot$asset_type == "state_small_system"])` state small water systems and `r fmt(tot$assets[tot$asset_type == "domestic_section"])` square-mile sections holding `r fmt(tot$domestic_wells[tot$asset_type == "domestic_section"])` domestic wells.
 - **Nearly one in four domestic wells is likely in or near a high-risk flood zone.** An expected `r fmt(sm$near_high)` wells (`r pct(sm$share_near_high)`) are in or within `r near` m of a 1% annual chance zone (FEMA or DWR), and `r fmt(sm$inside_high)` of them are inside it. FEMA's zone alone accounts for `r fmt(d1$exposed_mean)` (5th to 95th percentile `r fmt(d1$exposed_q05)` to `r fmt(d1$exposed_q95)`).
-- **Where to start testing.** `r fmt(sum(tl$tier == "1"))` square-mile sections, holding `r fmt(sum(tl$domestic_wells[tl$tier == "1"]))` domestic wells, lie in or near a 1% annual chance flood zone (`outputs/well_testing_sections.csv`).
+- **Sections in tier 1.** `r fmt(sum(tl$tier == "1"))` square-mile sections, holding `r fmt(sum(tl$domestic_wells[tl$tier == "1"]))` domestic wells, lie in or near a 1% annual chance flood zone (`outputs/well_testing_sections.csv`).
 - **Check against the 2023 flood.** The flood zones reached `r g("major or destroyed", "any_map")` of the structures where CAL FIRE inspectors found major damage or worse, against `r g("major or destroyed", "any_map", "reference_pct")` of the undamaged structures inspected.
 
 ## Approach and assumptions
 
 ```{r assumptions}
 kable(data.frame(Step = c("Assets", "Hazards", "Observed water", "Exposure", "Domestic wells", "Agreement", "Warning time",
-                           "Priority index", "Validation"),
+                           "Screening index", "Validation"),
                  `Choice` = c(
   "Clipped to the three counties; public wells in use by active public systems (EPA does not list them inactive); state small systems as geocoded addresses; domestic wells only to the PLSS section (2026 Needs Assessment counts).",
   "FEMA NFHL 1% and 0.2% floodplains (0.2% includes 1%), DWR awareness 100-year floodplains (BAM's FEMA copy left out); a 20 km buffer around the counties. NOAA categorical maps (CatFIM) have no site here.",
@@ -140,7 +140,7 @@ Project 1 found that basin size explains flashiness across the eight gauges and 
 
 ![Warning-time class](../outputs/maps/stream_links.png)
 
-## Priority index
+## Screening index
 
 ```{r priority}
 kable(head(ps[ps$priority_bin == "High", c("pwsid", "name", "county", "population", "sources", "warning_class", "index", "rank", "rank_q05", "rank_q95")], 20),
@@ -150,9 +150,9 @@ kable(head(ps[ps$priority_bin == "High", c("pwsid", "name", "county", "populatio
 
 `r sum(ps$weight_dependent)` systems move in and out of the top `r cfg$priority$top_n` depending on the weights.
 
-For domestic wells, the testing list (`outputs/well_testing_sections.csv`) sets the order. The index was also computed for sections, with well age as its third part (`outputs/priority_sections.csv`). That version is exploratory: it adds warning time and well age to the flood zones, and the testing list uses the simpler rule that anyone can check.
+For domestic wells, the screening list (`outputs/well_testing_sections.csv`) is the one used. The index was also computed for sections, with well age as its third part (`outputs/priority_sections.csv`). That version is exploratory: it adds warning time and well age to the flood zones, and the screening list uses the simpler rule that anyone can check.
 
-![Priority bins for water systems, with the exploratory section index behind them](../outputs/maps/priority_index.png)
+![Screening groups for water systems, with the exploratory section index behind them](../outputs/maps/priority_index.png)
 
 ## Check against the 2023 flood
 
@@ -160,7 +160,7 @@ CAL FIRE inspectors recorded the condition of structures after the 2023 Tulare C
 
 ```{r ground}
 lab <- c(any_map = "FEMA or DWR flood zone", fema_1pct = "FEMA 1% zone", observed_2023 = "Radar water, 2023", observed_2017 = "Radar water, 2017",
-         testing_tier_1 = "Testing list, tier 1", testing_tier_1_or_2 = "Testing list, tiers 1 and 2")
+         testing_tier_1 = "Screening list, tier 1", testing_tier_1_or_2 = "Screening list, tiers 1 and 2")
 x <- gc[gc$guide %in% names(lab), ]
 kable(data.frame(Unit = x$unit, Source = lab[x$guide], `Reached, %` = x$found_pct, `Reference, %` = x$reference_pct,
                  `Difference [95% interval]` = sprintf("%d [%d, %d]", x$difference, x$low, x$high), Reference = x$reference, check.names = FALSE), row.names = FALSE)
@@ -193,7 +193,7 @@ See `report/wq_feasibility_note.md` for whether an outcome analysis is feasible 
 - Observed water: wet snow, dry lakebeds and reservoir pools can read as water; a check (MODIS snow above 600 m, NHD playas and the flood-control pools) sets aside flags that rest only on them. Radar under-detects water in towns and under orchards, and passes are 6 to 12 days apart.
 - FEMA maps in Tulare date from 2012 and in Kings from 2015; zone D (not studied) covers 13.5% of Kern.
 - Warning-time classes rank streams by size and regulation; they do not give warning time in hours, and links on the valley floor are approximate.
-- The priority index is a screening tool: its weights are a choice, tested but not fitted.
+- The index is a screening tool: its weights are a choice, tested but not fitted.
 
 ## Reproducing
 

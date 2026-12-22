@@ -121,7 +121,7 @@ for (t in names(look$tier_ramp)) { y <- k$text$y[match(t, tiers)]
   rasterImage(as.raster(matrix(look$shade(rep(t, 101), 0:100 / 100), nrow = 1)), x0, y - dy, x1, y + dy) }
 rect(x0, k$text$y[3] - dy, x1, k$text$y[3] + dy, col = look$tier_palette()[["known damage"]], border = NA)
 rect(x0, k$text$y[4] - dy, x1, k$text$y[4] + dy, col = NA, border = ink, lwd = 1.2)
-title("Domestic well sections to test after a flood, by tier", adj = 0, cex.main = 1.05, col.main = ink)
+title("Domestic well sections in and near flood zones, by tier", adj = 0, cex.main = 1.05, col.main = ink)
 mtext("Labels: tier 1 communities with the highest share of all their wells near the zone. Inspections cover parts of Tulare County.",
       side = 3, adj = 0, line = 0.3, cex = 0.8, col = ink2)
 invisible(dev.off())

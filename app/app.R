@@ -1,4 +1,4 @@
-# Results app: which domestic wells to test after a flood in Kern, Kings and Tulare counties. Shows the committed results
+# Results app: domestic wells in and near flood zones in Kern, Kings and Tulare counties. Shows the committed results
 # only; its data file is written by scripts/25_app_data.R and the display helpers are in R/helpers.R (loaded by Shiny).
 # Run from the project root with shiny::runApp("app").
 library(shiny)
@@ -37,7 +37,7 @@ layer_names <- list(
   swatch("Moderate-risk flood zone (FEMA)", "#37474f11", "#37474f", "dashed"),
   swatch("Background: radar water, Jan to May 2023", "#12a5bd"), swatch("Background: radar water, Jan to Mar 2017", "#0b4f86"),
   swatch("Sections with flood damage found in 2023", "transparent", "#d81b9a"),
-  swatch("Water systems, by priority", "#8a63c4"))
+  swatch("Water systems, by screening group", "#8a63c4"))
 
 tier_switches <- lapply(seq_along(tier_palette()), function(i) { t <- names(tier_palette())[i]
   span(class = "tier-switch", tags$i(class = "swatch ramp", style = paste0("background:", tier_key(t))), span(class = "what", unname(tier_label[t])), textOutput(paste0("n_tier_", i), inline = TRUE)) })
@@ -84,13 +84,13 @@ fit_js <- "Shiny.addCustomMessageHandler('fit', function(b) { setTimeout(functio
 }, 150); });"
 
 ui <- page_navbar(
-  title = div("After the flood: which domestic wells to test first", span(class = "place", "Kern, Kings and Tulare counties, California")),
-  window_title = "Which domestic wells to test after a flood", id = "tab", lang = "en",
+  title = div("After the flood: domestic wells in and near flood zones", span(class = "place", "Kern, Kings and Tulare counties, California")),
+  window_title = "Domestic wells in and near flood zones", id = "tab", lang = "en",
   theme = bs_theme(version = 5, primary = "#2b4a6f", base_font = font_collection("Times New Roman", "Times", "serif"), font_scale = 1.08), navbar_options = navbar_options(bg = "#2b4a6f", theme = "dark"),
   header = tags$head(tags$style(HTML(css)), tags$script(HTML(fit_js))),
 
   nav_panel("Start here", start_page(sections, meta, div(class = "go", actionButton("go_map", "Open the map", class = "btn-primary"),
-                                                         actionButton("go_list", "See the testing list")))),
+                                                         actionButton("go_list", "See the screening list")))),
 
   nav_panel("Map", layout_sidebar(
     border = FALSE, fillable = TRUE, padding = 0,
@@ -98,7 +98,7 @@ ui <- page_navbar(
       width = 300, title = NULL,
       selectizeInput("place", "Find a community", choices = c("Type a name" = "", places)),
       distance_input("dist_map"),
-      div(checkboxGroupInput("tiers", "Test after a flood (number of squares)", choiceNames = tier_switches, choiceValues = names(tier_palette()), selected = names(tier_palette())),
+      div(checkboxGroupInput("tiers", "Flood exposure (number of squares)", choiceNames = tier_switches, choiceValues = names(tier_palette()), selected = names(tier_palette())),
           p(class = "hint", "Darker: more of the square is in or near the flood zone.", actionLink("go_start", "What do these mean?"))),
       checkboxGroupInput("layers", "Add to the map", choiceNames = layer_names, choiceValues = c(names(layer_style), "systems")),
       conditionalPanel("input.layers && input.layers.indexOf('systems') >= 0", div(class = "sys-key", unname(Map(swatch, names(bin_palette()), bin_palette(), "#2c1a52")))),
@@ -108,7 +108,7 @@ ui <- page_navbar(
       sidebar = sidebar(position = "right", width = 330, open = list(desktop = "always", mobile = "always"), uiOutput("card")),
       leafletOutput("map", height = "100%")))),
 
-  nav_panel("Testing list", layout_sidebar(
+  nav_panel("Screening list", layout_sidebar(
     border = FALSE,
     sidebar = sidebar(
       width = 300, title = NULL,
@@ -127,9 +127,9 @@ ui <- page_navbar(
     border = FALSE,
     sidebar = sidebar(
       width = 300, title = NULL,
-      p(class = "hint", "Water systems have their own priority list, because an operator monitors their water."),
+      p(class = "hint", "Water systems are on their own list, because an operator monitors their water."),
       selectizeInput("s_county", "County", county_names, multiple = TRUE, options = list(placeholder = "All counties")),
-      selectizeInput("s_bin", "Priority", names(bin_palette()), multiple = TRUE, options = list(placeholder = "All priorities")),
+      selectizeInput("s_bin", "Screening group", names(bin_palette()), multiple = TRUE, options = list(placeholder = "All groups")),
       input_switch("s_dac", "Disadvantaged communities only", FALSE),
       sliderInput("s_share", "Minimum share of wells or sources near a zone", 0, 100, 0, step = 5, post = "%"),
       downloadButton("dl_sys", "Download this list (CSV)", class = "btn-primary"),
@@ -143,12 +143,12 @@ server <- function(input, output, session) {
   # so quick changes cannot bounce between the two.
   dist <- reactiveVal(meta$near_m)
   sync <- function(id, tab) observeEvent(input[[id]], if (input$tab == tab) dist(as.numeric(input[[id]])), ignoreInit = TRUE)
-  sync("dist_map", "Map"); sync("dist_list", "Testing list")
+  sync("dist_map", "Map"); sync("dist_list", "Screening list")
   observeEvent(dist(), updateRadioButtons(session, if (input$tab == "Map") "dist_list" else "dist_map", selected = dist()), ignoreInit = TRUE)
 
   # What is selected (a section, water system or community) drives the card and the outline on the map.
   sel <- reactiveVal(NULL)
-  observeEvent(input$go_map, nav_select("tab", "Map")); observeEvent(input$go_list, nav_select("tab", "Testing list"))
+  observeEvent(input$go_map, nav_select("tab", "Map")); observeEvent(input$go_list, nav_select("tab", "Screening list"))
   observeEvent(input$go_start, nav_select("tab", "Start here"))
   # The map is drawn when its tab first opens; anything sent to it before that would be lost, so it waits for this.
   map_ready <- reactiveVal(FALSE)
@@ -234,7 +234,7 @@ server <- function(input, output, session) {
                                  place = sections[sections$nearest_place == s$id, ])
   output$card <- renderUI({
     s <- sel()
-    if (is.null(s)) return(tagList(tags$h3("Click a square on the map"), p("Each square is about one square mile with private wells. Start with the darkest red, where nearly all of the land is in or near a high-risk flood zone. Then move to the lighter reds, yellow and blue."),
+    if (is.null(s)) return(tagList(tags$h3("Click a square on the map"), p("Each square is about one square mile with private wells. Red squares are in or near a high-risk flood zone and yellow ones a moderate-risk zone. Darker means more of the land is in or near the zone."),
                                    p("Or search for a community by name in the side panel, which also has the color key and map layers (on a phone, open it with the arrow at the top left). The Start here tab explains the tiers and flood zones.")))
     HTML(switch(s$type, section = section_card(selected(s), dist()), system = system_card(selected(s)),
                 place = community_card(communities, sections, s$id, dist())))
@@ -255,7 +255,7 @@ server <- function(input, output, session) {
     go_to(NULL)
   })
 
-  # Testing list.
+  # Screening list.
   listed <- reactive({
     x <- if (input$unit == "sections") testing_list(sections, dist()) else community_list(communities, dist())
     filter_list(x, input$f_county, input$f_tier, input$f_dac, input$f_damage, input$f_share / 100)
@@ -279,7 +279,7 @@ server <- function(input, output, session) {
                   options = list(pageLength = 25, dom = "ftip", scrollX = TRUE, language = empty_text(input$unit)))
   })
   output$dl_list <- downloadHandler(
-    filename = function() sprintf("well_testing_%s_%dm_%s.csv", input$unit, dist(), Sys.Date()),
+    filename = function() sprintf("well_screening_%s_%dm_%s.csv", input$unit, dist(), Sys.Date()),
     content = function(file) {
       x <- listed(); x$damage <- NULL
       names(x)[names(x) == "share"] <- "share_of_wells_near_zone"
@@ -299,19 +299,19 @@ server <- function(input, output, session) {
   output$sys_summary <- renderText({
     x <- sys_listed()
     if (!nrow(x)) "Nothing matches these filters." else
-      sprintf("%s water systems, in priority order. Priority combines the flood zone a system is in, its likely warning time and the share of its supply in or near the zone. Tied systems share a rank.", fmt(nrow(x)))
+      sprintf("%s water systems, in screening order. The order combines the flood zone a system is in, its likely warning time and the share of its supply in or near the zone. Tied systems share a rank.", fmt(nrow(x)))
   })
   output$sys <- DT::renderDT({
     x <- sys_listed(); x$share <- round(100 * x$share); x$damage <- NULL
     DT::datatable(x, rownames = FALSE, selection = "single", class = "compact stripe hover",
-                  colnames = c("Priority", "Rank", "Name", "System ID", "Type", "County", "Flood zone from", "Share of wells or sources near a zone (%)", "Disadvantaged community"),
+                  colnames = c("Screening group", "Rank", "Name", "System ID", "Type", "County", "Flood zone from", "Share of wells or sources near a zone (%)", "Disadvantaged community"),
                   options = list(pageLength = 25, dom = "ftip", scrollX = TRUE, language = empty_text("water systems")))
   })
   output$dl_sys <- downloadHandler(
     filename = function() sprintf("water_systems_%s.csv", Sys.Date()),
     content = function(file) {
       x <- sys_listed(); x$damage <- NULL
-      names(x)[match(c("tier", "share"), names(x))] <- c("priority", "share_of_sources_near_zone")
+      names(x)[match(c("tier", "share"), names(x))] <- c("screening_group", "share_of_sources_near_zone")
       write.csv(x, file, row.names = FALSE)
     })
   observeEvent(input$show_sys, {

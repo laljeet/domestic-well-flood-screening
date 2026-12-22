@@ -13,7 +13,7 @@ stopifnot(has(section_card(r, 100), "In or near a high-risk flood zone", "at lea
 # A section on no list says so instead of failing, at every distance.
 for (d in app$meta$distances) {
   r <- s[which(s[[paste0("tier_", d, "m")]] == "not listed")[1], ]
-  stopifnot(has(section_card(r, d), "not on the testing list at this distance"))
+  stopifnot(has(section_card(r, d), "not on the screening list at this distance"))
 }
 
 # The card follows the distance.
@@ -111,11 +111,14 @@ stopifnot(has(h, "14,007", "2,909", "2,056 structures", "at 856 of them", "exten
 # Owners: disinfect first, then test, on the landing page and nowhere the other way round. The flood sets the area first.
 at <- function(x) regexpr(x, lp, fixed = TRUE)[[1]]
 stopifnot(at("leave the pump off") > 0, at("clean and disinfect the well") > at("leave the pump off"), at("7 to 10 days after disinfection") > at("clean and disinfect the well"),
-          has(h, "should be disinfected", "7 to 10 days later"), has(lp, "The flood decides where to go"), !grepl("If bacteria are found|smells|were sent", paste(h, lp)), has(lp, "use bottled water", "once the chlorine has flushed out", "wells that floodwater reached come first"))
+          has(h, "should be disinfected", "7 to 10 days later"), has(lp, "A well that floodwater reached needs attention right away", "with their own planning"), !grepl("If bacteria are found|smells|were sent", paste(h, lp)), has(lp, "use bottled water", "once the chlorine has flushed out"))
 # An unlisted square may hold a small piece of a zone, so nothing says it lies outside the zones.
 small <- read.csv("outputs/exposure_domestic_sections.csv", check.names = FALSE); small <- small[!small$section_id %in% ws$section_id, ]
 stopifnot(sum(pmax(small[["share_inside_fema_0.2pct"]], small$share_inside_dwr_awareness_100yr) > 0) > 0, has(lp, "Less than 5% of the square"),
           !grepl("outside the (mapped )?(flood )?zones", paste(h, lp, paste(tier_what, tier_label, collapse = " ")), ignore.case = TRUE))
+# Neutral wording: the app describes exposure and leaves decisions on testing and resources to the agencies.
+seen <- paste(h, lp, section_card(s[1, ], 100), system_card(app$systems[1, ]), community_card(app$communities, s, "Allensworth", 100), paste(grep('"', readLines("app/app.R"), value = TRUE), collapse = " "))
+for (bad in c("test first", "tested first", "start with", "where to start", "testing list", "priority list", "Priority:", "\"Priority\"", "What to do")) stopifnot(!grepl(bad, seen, ignore.case = !grepl("Priority", bad), fixed = grepl("Priority", bad)))
 # No draft label, no first person, no em dash, nothing on what the ranking leaves out, nothing left of the radar tiers.
 page <- paste(c(h, lp, readLines("app/app.R")), collapse = "\n")
 for (bad in c("peer review", "for discussion", "never by", "does not use", "How this works", "confirm first", "water in both", "near water", "\u2014"))

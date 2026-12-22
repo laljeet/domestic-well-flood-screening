@@ -196,7 +196,7 @@ plot(st_geometry(counties), col = NA, border = ink2, lwd = 1, add = TRUE)
 legend("topright", bg = "white", box.col = "#9a9893", cex = 0.85, text.col = ink, pch = 15, pt.cex = 1.8, col = bcol,
        legend = sprintf("%s (%d systems, %d sections)", names(bcol), as.vector(table(factor(sys$priority_bin, names(bcol)))),
                         as.vector(table(factor(sec$priority_bin, names(bcol))))))
-title("Flood priority index: water systems and domestic-well sections", adj = 0, cex.main = 1.1, col.main = ink)
+title("Flood screening index: water systems and domestic-well sections", adj = 0, cex.main = 1.1, col.main = ink)
 mtext("Equal weights on exposure, warning time and supply exposed (systems) or well age (sections); sections filled, service areas outlined",
       side = 3, adj = 0, line = 0.3, cex = 0.8, col = ink2)
 invisible(dev.off())

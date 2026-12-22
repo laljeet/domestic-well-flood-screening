@@ -10,8 +10,8 @@ not kept in git (about 80 MB) and is rebuilt by that script.
 |---|---|---|
 | assets | 4,916 | Every drinking water asset: service areas (polygons), public wells in use and state small systems (points), domestic-well sections (polygons) |
 | hazard_set | 5 | FEMA 1% and 0.2% floodplains, DWR awareness 100-year floodplains, water observed by Sentinel-1 in 2023 and 2017 |
-| priority_systems | 784 | Priority index per water system (PWSID), with components, rank, bin and rank interval over weight sets |
-| priority_sections | 2,909 | Priority index per domestic-well section |
+| priority_systems | 784 | Screening index per water system (PWSID), with components, rank, bin and rank interval over weight sets |
+| priority_sections | 2,909 | Screening index per domestic-well section |
 | exposure_points | 1,533 | Distance from each public well and small system to each hazard layer, and exposed flags (within 100 m) |
 | exposure_service_areas | 474 | Share of each service area inside each layer; wells in use and exposed wells |
 | exposure_domestic_sections | 2,909 | Monte Carlo exposure of domestic wells per section and layer (mean, 5th and 95th percentile) |

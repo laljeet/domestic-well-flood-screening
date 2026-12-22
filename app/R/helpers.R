@@ -1,4 +1,4 @@
-# Display helpers for the results app: colors, click cards, the testing list and its filters. Nothing here changes a
+# Display helpers for the results app: colors, click cards, the screening list and its filters. Nothing here changes a
 # tier, share or rank; they are read from app/data/app_data.rds (scripts/25_app_data.R). Tested by tests/test_app_helpers.R.
 esc <- htmltools::htmlEscape
 tier_ids <- c("1", "2", "known damage")
@@ -25,7 +25,7 @@ tier_label <- c("1" = "Tier 1: high-risk flood zone", "2" = "Tier 2: moderate-ri
 tier_what <- c("1" = "In or near a high-risk flood zone, which is land with at least a 1 in 100 chance of flooding each year",
                "2" = "In or near a moderate-risk flood zone, which is land with a 1 in 500 to 1 in 100 chance of flooding each year",
                "known damage" = "Little or none of it is in or near a flood zone, but inspectors found flood damage here in 2023",
-               "not listed" = "Little or none of it is in or near a flood zone, so it is not on the testing list at this distance. It can still flood")
+               "not listed" = "Little or none of it is in or near a flood zone, so it is not on the screening list at this distance. It can still flood")
 tier_name <- function(t) ifelse(t %in% c("1", "2"), paste("Tier", t), ifelse(t == "known damage", "Known damage", "Not listed"))
 damage_text <- function(x) unname(c("damage found" = "Flood damage found", "none found" = "Inspected, no flood damage found", "not inspected" = "Not inspected")[x])
 
@@ -74,14 +74,14 @@ system_name <- function(name) ifelse(is.na(name) | name == "", "name not listed"
 # Card for one water system.
 system_card <- function(row) {
   x <- list("Flagged by" = source_text(row$sources))
-  if (!is.na(row$rank)) x[["Priority rank"]] <- paste0(row$rank, " of ", row$ranked_of, " flagged systems", if (row$tied > 0) sprintf(", tied with %d others", row$tied))
+  if (!is.na(row$rank)) x[["Screening rank"]] <- paste0(row$rank, " of ", row$ranked_of, " flagged systems", if (row$tied > 0) sprintf(", tied with %d others", row$tied))
   x[["Share of its wells or sources in or near a flood zone"]] <- pct(row$supply_exposed)
   if (!is.na(row$warning_class)) x[["Stream nearest its flagged sites"]] <- warning_label[[row$warning_class]]
   x[["People served"]] <- if (is.na(row$population)) "not listed" else format(row$population, big.mark = ",")
   x[["Disadvantaged community"]] <- yes_no(row$dac)
   paste0("<h3>", esc(system_name(row$name)), "</h3><p class='sub'>", esc(row$pwsid), ", ",
-         esc(trimws(paste(or_none(row$system_type, ""), "water system"))), ", ", esc(row$county), " County</p><p class='lead'>", badge(paste("Priority:", row$priority_bin), bin_palette()[[row$priority_bin]]), "</p>",
-         rows(x), "<p class='note'>Water systems have their own priority list, because an operator monitors their water.</p>")
+         esc(trimws(paste(or_none(row$system_type, ""), "water system"))), ", ", esc(row$county), " County</p><p class='lead'>", badge(paste("Screening group:", row$priority_bin), bin_palette()[[row$priority_bin]]), "</p>",
+         rows(x), "<p class='note'>Water systems are on their own list, because an operator monitors their water.</p>")
 }
 
 # Card for one community: all its sections and wells by tier at distance d, its share near the zone and its tier-1 rank at each distance.
@@ -94,7 +94,7 @@ community_card <- function(communities, sections, place, d) {
   }, "")
   head <- paste0("<h3>Near ", esc(place), "</h3><p class='sub'>", nrow(s), " rural sections, ", esc(paste(sort(unique(s$county)), collapse = " and ")),
                  if (length(unique(s$county)) > 1) " counties" else " County", "</p>")
-  body <- if (!nrow(x)) "<p class='lead'>No sections on the testing list at this distance</p>" else
+  body <- if (!nrow(x)) "<p class='lead'>No sections on the screening list at this distance</p>" else
     paste0("<table><tr><th></th><th>Sections</th><th>Wells</th></tr>",
            paste0("<tr><td>", mapply(badge, tier_name(ids), tier_palette()[ids]), "</td><td>", as.vector(table(t)[ids]), "</td><td>",
                   as.vector(tapply(s$domestic_wells, t, sum)[ids]), "</td></tr>", collapse = ""), "</table>",
@@ -105,7 +105,7 @@ community_card <- function(communities, sections, place, d) {
 }
 community_bbox <- function(sections, place) unname(as.numeric(sf::st_bbox(sections[sections$nearest_place == place, ])))
 
-# Testing list at distance d, in the order of scripts/23_well_testing_list.R: tier, share near the zone, older wells, section ID.
+# Screening list at distance d, in the order of scripts/23_well_testing_list.R: tier, share near the zone, older wells, section ID.
 testing_list <- function(sections, d) {
   x <- as.data.frame(sections)
   x <- data.frame(tier = at_dist(x, "tier", d), nearest_place = x$nearest_place, county = x$county, section_id = x$section_id,
@@ -164,21 +164,22 @@ start_page <- function(sections, meta, actions) {
   row <- function(id, name, todo, text) h$tr(h$td(class = "name", htmltools::HTML(key_badge(name, id))), h$td(todo), h$td(text),
                                              h$td(class = "text-end", n(sum(t == id))), h$td(class = "text-end", n(sum(x$domestic_wells[t == id]))))
   htmltools::div(class = "start",
-    h$h1("Which private wells should be tested first after a flood?"),
-    h$p(class = "lead", "Floodwater can carry harmful bacteria into a drinking water well. Private wells, also called domestic wells, supply thousands of homes in Kern, Kings and Tulare counties, and each owner is responsible for testing. This map shows where to start."),
+    h$h1("Which private wells are likely in or near a flood zone?"),
+    h$p(class = "lead", "Floodwater can carry harmful bacteria into a drinking water well. Private wells, also called domestic wells, supply thousands of homes in Kern, Kings and Tulare counties, and each owner is responsible for testing. This map shows which areas are in or near a flood zone."),
     h$ul(
       h$li(sprintf("The state counts %s private wells in the three counties.", n(sum(x$domestic_wells)))),
       h$li(sprintf("About %s of them, nearly 1 in 4, are likely in or near a high-risk flood zone.", n(round(f$wells_near_high, -2)))),
-      h$li("After a flood, wells that floodwater reached come first, whatever their color. For the rest of the flooded area, start with the darkest red squares, where nearly all of the land is in or near a high-risk zone. Each square is about one square mile.")),
+      h$li("Each square on the map is about one square mile. Darker squares have more of their land in or near a flood zone."),
+      h$li("The map and list are meant to help counties, community groups and well owners with their own planning.")),
     actions,
 
     h$h2("What the colors mean"),
-    h$p("The flood decides where to go, and the colors decide where to start there. If floodwater reached a well, that well comes first, whatever its color. Across the rest of the flooded area, start with tier 1 and work down. Within a tier, start with the darkest squares: more of their land is in or near the flood zone, so a well there is more likely to be too."),
-    h$div(class = "table-responsive", h$table(class = "table tier-table", h$thead(h$tr(h$th("Group"), h$th("What to do"), h$th("What it means"), h$th(class = "text-end", "Squares"), h$th(class = "text-end", "Wells"))), h$tbody(
-      row("1", "Tier 1", "Test first", "In or near a high-risk flood zone. Land in that zone has at least a 1 in 100 chance of flooding every year."),
-      row("2", "Tier 2", "Second", "In or near a moderate-risk flood zone. The yearly chance there is lower, from 1 in 500 up to 1 in 100."),
-      row("known damage", "Known damage", "Third", "Little or no mapped flood zone, but state inspectors found flood damage here after the 2023 flood."),
-      row("not listed", "Not on the list", "Only if flooded", sprintf("Less than %s of the square is in or near a mapped flood zone. It can still flood, so test a well here if floodwater reached it.", pct(meta$area_min_share)))))),
+    h$p("The colors show mapped flood exposure. Within tiers 1 and 2, darker squares have more of their land in or near the flood zone, so a well there is more likely to be too. A well that floodwater reached needs attention right away, whatever its color. The steps are at the bottom of this page."),
+    h$div(class = "table-responsive", h$table(class = "table tier-table", h$thead(h$tr(h$th("Group"), h$th("Flood exposure"), h$th("What it means"), h$th(class = "text-end", "Squares"), h$th(class = "text-end", "Wells"))), h$tbody(
+      row("1", "Tier 1", "High", "In or near a high-risk flood zone. Land in that zone has at least a 1 in 100 chance of flooding every year."),
+      row("2", "Tier 2", "Moderate", "In or near a moderate-risk flood zone. The yearly chance there is lower, from 1 in 500 up to 1 in 100."),
+      row("known damage", "Known damage", "Damage in 2023", "Little or no mapped flood zone, but state inspectors found flood damage here after the 2023 flood."),
+      row("not listed", "Not on the list", "Low or none mapped", sprintf("Less than %s of the square is in or near a mapped flood zone. It can still flood.", pct(meta$area_min_share)))))),
     h$p(class = "count", sprintf("A square joins a tier when at least %s of it is in or near the zone. Tier 1 squares therefore hold more wells than the %s likely to be in or near the zone itself.",
                                  pct(meta$area_min_share), n(round(f$wells_near_high, -2)))),
 
@@ -215,7 +216,7 @@ screening_methodology <- function(sections, systems, meta, has_brief) {
   p100 <- function(v) paste0(v, "%")
   link <- function(text, url) h$a(text, href = url, target = "_blank", rel = "noopener", .noWS = "outside")
   wells <- function(t, d) sum(x$domestic_wells[at_dist(x, "tier", d) == t])
-  tiers <- h$table(class = "table table-sm", h$caption(sprintf("Domestic wells in each group of the testing list when flood zones are taken within %s, %s or %s m.", ds[1], ds[2], ds[3])),
+  tiers <- h$table(class = "table table-sm", h$caption(sprintf("Domestic wells in each group of the screening list when flood zones are taken within %s, %s or %s m.", ds[1], ds[2], ds[3])),
                    h$thead(h$tr(h$th("Group"), h$th("Evidence"), lapply(ds, function(d) h$th(class = "text-end", paste(d, "m"))))),
                    h$tbody(lapply(tier_ids, function(t) h$tr(h$td(tier_name(t)), h$td(tier_what[[t]]), lapply(ds, function(d) h$td(class = "text-end", n(wells(t, d))))))))
   al <- vapply(ds, function(d) at_dist(x, "rank_place", d)[x$nearest_place == "Allensworth"][1], 0)
@@ -232,7 +233,7 @@ screening_methodology <- function(sections, systems, meta, has_brief) {
   htmltools::tagList(
     h$p("After a flood, the owner of a domestic well is responsible for having it tested. ",
         sprintf("The State Water Board counts %s of these wells in %s square-mile sections of Kern, Kings and Tulare counties. ", n(sum(x$domestic_wells)), n(nrow(x))),
-        "This screening ranks the sections by the flood zones on official maps, so testing can start where flooding is most likely. ",
+        "This screening compares the sections by how much of each lies in or near a flood zone on official maps, to support local planning. ",
         "The maps come from the Federal Emergency Management Agency (FEMA) and the California Department of Water Resources (DWR)."),
     h$p(sprintf("About %s of the wells, or %s, are likely in or within %s m of a high-risk flood zone. ", n(round(f$wells_near_high, -1)), pct(f$share_near_high), near),
         sprintf("About %s of those are likely inside the zone itself.", n(round(f$wells_inside_high, -1)))),
@@ -250,7 +251,7 @@ screening_methodology <- function(sections, systems, meta, has_brief) {
     h$p(sprintf("FEMA lists about %s of Kern County as unstudied, mostly in the east and along the southern edge. Local knowledge of flooding should fill in the list there. ", p100(f$kern_unstudied)),
         "Elsewhere in the three counties, a FEMA or DWR zone marks the ground most likely to flood."),
 
-    h$h2("Testing tiers"),
+    h$h2("Screening tiers"),
     h$p(sprintf("A section joined a tier when at least %s of its area lay in or within %s m of a flood zone. ", pct(meta$area_min_share), near),
         "Tier 1 is the high-risk zone from either map, and tier 2 is the moderate-risk zone alone. ",
         "Sections below that threshold follow under \u201cknown damage\u201d if inspectors found a flood-damaged structure there in 2023, which keeps places with a recent flood on the list."),
@@ -260,7 +261,7 @@ screening_methodology <- function(sections, systems, meta, has_brief) {
         sprintf("With wells equally likely anywhere in a section, that share is the fraction of the section in or within %s m of the zone. ", near),
         "The map shades each tier by this share, from light to dark. ",
         "A community takes the tier of its highest section, and communities are ordered by the share of all the wells nearest them, listed or not. ",
-        "The number of wells, disadvantaged-community status (DWR, 2023) and the 2023 inspection result are listed beside the order for planning test kits and outreach."),
+        "The number of wells, disadvantaged-community status (DWR, 2023) and the 2023 inspection result are listed beside the order for use in local planning."),
 
     h$h2("Distance to the zone"),
     h$p(sprintf("Floodwater enters a well mainly at a submerged wellhead or along a leaking casing seal, so the screening looks for wells at or close to the flood zone. The %s m margin allows for error in the mapped boundary. ", near),
@@ -275,27 +276,27 @@ screening_methodology <- function(sections, systems, meta, has_brief) {
     h$p("The inspections cover one flood and mainly one county, and structures stand in for wells. ",
         sprintf("Tiers 1 and 2 hold %s of the Tulare County sections with damage and %s of all Tulare County sections. They also hold most of the sections inspectors visited, so that gap says little about the order of the list. ", p100(f$sections_tiers), p100(f$tulare_tiers)),
         sprintf("Recorded damage showed no consistent decline down tier 1: the first quarter of its Tulare County sections holds %d with damage and the last quarter holds %d. ", f$damaged_first_quarter, f$damaged_last_quarter),
-        "The zones help choose neighborhoods, and flood reports from the event itself can then narrow the list to homes."),
+        "The zones describe exposure over the long run, and flood reports from the event itself show which homes were affected."),
 
     h$h2("Background layers"),
     h$p("The map can also show surface water mapped from Sentinel-1 radar images in early 2017 and early 2023, each compared with the dry season before it. ",
         "Buildings, trees and short floods hide water from this method, and routine winter water can look like flood water. ",
         "The layers serve as background to the flood zones, and they trace broad, open water well, such as the refilled Tulare Lake bed in 2023. Patches and gaps under one hectare (2.5 acres) are smoothed out of the drawing."),
 
-    h$h2("Water system priority"),
+    h$h2("Water system screening"),
     h$p(sprintf("Water systems have an operator responsible for monitoring their water, so the %s systems are ranked on a separate list. ", n(nrow(systems))),
         "Each system scored from 0 to 1 on exposure, warning time and supply exposed, with equal weight."),
     h$p(sprintf("Exposure is 1 in or near a high-risk zone, %s in the moderate-risk zone alone and 0 outside both. ", m$zone_02_score),
         sprintf("A zone counts when it covers at least %s of the service area or lies within %s m of a well. State small systems use their mapped location. ", pct(meta$area_min_share), near),
         sprintf("Warning time comes from the nearest named stream within %s km, and the flagged site with the least warning sets the score. It is 1 for undammed streams draining up to %s square miles, 0.25 below a flood-control dam, and 0.5 to 0.75 otherwise. ", m$link_max_m / 1000, m$flashy_max_sqmi),
         "Supply exposed is the share of the system's wells or other sources in or near a flood zone, set to 0.5 where none is mapped."),
-    h$p(sprintf("The average of the three scores sets the rank. High priority is about the top %s of the %s flagged systems and Medium runs to about the top %s. Many systems tie, and tied systems share a rank and a group.", pct(m$high_share), n(sum(!is.na(systems$rank))), pct(m$medium_share))),
+    h$p(sprintf("The average of the three scores sets the rank. The High group is about the top %s of the %s flagged systems and Medium runs to about the top %s. Many systems tie, and tied systems share a rank and a group.", pct(m$high_share), n(sum(!is.na(systems$rank))), pct(m$medium_share))),
 
     h$h2("Using the results"),
-    h$p("After a flood, local reports set the area to respond to, and any well that floodwater reached comes first. ",
-        sprintf("Tier 1 covers %s sections, so the list then sets the order for the rest of the flooded area. ", n(sum(at_dist(x, "tier", near) == "1"))),
-        "Before a flood, the same list shows where raising and sealing wellheads would help most."),
-    h$p("A flooded well should be disinfected, preferably by a contractor, and then tested for bacteria 7 to 10 days later (",
+    h$p("Counties and community groups can combine the list with flood reports, local knowledge and their own priorities to plan outreach and testing. ",
+        sprintf("Tier 1 covers %s sections, and the share for each one shows how much of it is in or near the zone. ", n(sum(at_dist(x, "tier", near) == "1"))),
+        "Before a flood, the list also shows where raised and sealed wellheads may matter most."),
+    h$p("A well that floodwater reached needs attention right away, whatever the map shows. It should be disinfected, preferably by a contractor, and then tested for bacteria 7 to 10 days later (",
         link("EPA", "https://www.epa.gov/privatewells/what-do-your-private-well-after-flood"), ", ",
         link("CDC", "https://www.cdc.gov/water-emergency/about/how-to-disinfect-wells-after-an-emergency.html"), "). The Start here page lists the steps for owners."),
 
