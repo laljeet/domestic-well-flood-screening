@@ -5,8 +5,9 @@
 #   known damage  in neither, but inspectors recorded flood damage there in 2023, so the section is not left off the list
 # A section is in a tier when at least area_min_share of it lies within near_m of the zone. Radar water is not used: it
 # was near 4% of the structures damaged in 2023, and ordinary winters look as wet on it as the flood did (26, 27).
-# Within a tier, sections and areas are ordered by the share of their wells near the zone (the chance a household's well
-# is within near_m of it), never by how many wells they have. Expected wells near the zone is shown only to size the
+# Within a tier, sections are ordered by the share of their wells near the zone (the chance a household's well is within
+# near_m of it), never by how many wells they have. Communities (sections by nearest place) are ordered by the share of all
+# the wells nearest them, on the list or not. Expected wells near the zone is shown only to size the
 # testing effort. Shown beside the order, not weighted: disadvantaged-community status (DWR, 2023) and the 2023 damage
 # inspections, which cover parts of Tulare County only. Each section is named by the nearest Census place.
 # Writes outputs/well_testing_sections.csv, outputs/well_testing_areas.csv, outputs/well_testing_summary.csv (expected wells
@@ -73,15 +74,15 @@ cols <- c("order", "tier", "section_id", "county", "nearest_place", "place_km", 
           "flood_zone", "flood_damage_2023", "domestic_wells", "expected_wells_near_zone", "year_median", "combined_risk")
 write.csv(out[, cols], "outputs/well_testing_sections.csv", row.names = FALSE)
 
-# Areas: sections grouped by tier and nearest place. Share = expected wells near the zone over wells (household chance).
+# Communities: sections grouped by nearest place, ranked by the share of all their wells near the zone (community_table()).
 out$dac_section <- as.integer(out$dac == "yes"); out$damage_section <- as.integer(out$flood_damage_2023 == "damage found")
-areas <- aggregate(cbind(sections = 1, dac_sections = dac_section, sections_with_damage_2023 = damage_section, domestic_wells, expected_wells_near_zone) ~
-                     tier + nearest_place + place_dac + county, data = out, FUN = sum)
-areas$share_of_wells_near_zone <- round(areas$expected_wells_near_zone / pmax(areas$domestic_wells, 1), 3)
-areas <- areas[order(match(areas$tier, tiers), -areas$share_of_wells_near_zone, areas$nearest_place),
-               c("tier", "nearest_place", "county", "place_dac", "share_of_wells_near_zone", "sections", "dac_sections",
-                 "sections_with_damage_2023", "domestic_wells", "expected_wells_near_zone")]
-write.csv(areas, "outputs/well_testing_areas.csv", row.names = FALSE)
+areas <- community_table(data.frame(d[c("nearest_place", "county", "domestic_wells", "dac", "flood_damage_2023")],
+                                    tier = ifelse(is.na(d$tier), "not listed", d$tier), near_high = round(z$near_1pct, 4), near_any = round(z$near_any, 4)))
+areas$place_dac <- d$place_dac[match(areas$nearest_place, d$nearest_place)]
+write.csv(with(areas, data.frame(tier, rank, nearest_place, county, place_dac, share_of_all_wells_near_zone = round(share, 4), all_domestic_wells = wells,
+                                 expected_wells_near_zone = round(wells_near, 1), sections_listed = sections, tier_1_sections, tier_2_sections,
+                                 known_damage_sections, dac_sections, sections_with_damage_2023 = damage_sections)),
+          "outputs/well_testing_areas.csv", row.names = FALSE)
 
 # Checks: every listed section once; every section with recorded damage is on the list; shares are shares.
 stopifnot(!anyDuplicated(out$section_id), all(d$section_id[d$flood_damage_2023 == "damage found"] %in% out$section_id),
@@ -93,11 +94,10 @@ stopifnot(!anyDuplicated(out$section_id), all(d$section_id[d$flood_damage_2023 =
 ink <- "#0b0b0b"; ink2 <- "#52514e"
 look <- new.env(); sys.source("app/R/helpers.R", look)
 fill <- look$shade(out$tier, out$share_of_wells_near_zone)
-lab <- c("1" = "Tier 1: high-risk flood zone", "2" = "Tier 2: moderate-risk flood zone", "known damage" = "Known damage in 2023, outside the zones")
+lab <- c("1" = "Tier 1: high-risk flood zone", "2" = "Tier 2: moderate-risk flood zone", "known damage" = "Known flood damage in 2023")
 g <- st_geometry(sec)[match(out$section_id, sec$section_id)]; dmg <- out$flood_damage_2023 == "damage found"
-# Whole communities, as in the brief and the app: a place's tier-1 sections in every county together.
-top <- aggregate(cbind(domestic_wells, near = share_of_wells_near_zone * domestic_wells) ~ nearest_place, data = out[out$tier == "1", ], FUN = sum)
-top <- head(top[order(-top$near / top$domestic_wells, top$nearest_place), ], cfg$testing$top_areas)
+# The tier-1 communities ranked highest, as in the brief and the app.
+top <- head(areas[areas$tier == "1", ], cfg$testing$top_areas)
 png("outputs/maps/well_testing.png", width = 9, height = 8, units = "in", res = 150)
 par(mar = c(1, 1, 3, 1))
 plot(st_geometry(counties), col = "#f4f3ef", border = ink2, lwd = 1)
@@ -122,7 +122,7 @@ for (t in names(look$tier_ramp)) { y <- k$text$y[match(t, tiers)]
 rect(x0, k$text$y[3] - dy, x1, k$text$y[3] + dy, col = look$tier_palette()[["known damage"]], border = NA)
 rect(x0, k$text$y[4] - dy, x1, k$text$y[4] + dy, col = NA, border = ink, lwd = 1.2)
 title("Domestic well sections to test after a flood, by tier", adj = 0, cex.main = 1.05, col.main = ink)
-mtext("Labels: tier-1 places with the highest share of wells near the zone. Inspections cover parts of Tulare County.",
+mtext("Labels: tier 1 communities with the highest share of all their wells near the zone. Inspections cover parts of Tulare County.",
       side = 3, adj = 0, line = 0.3, cex = 0.8, col = ink2)
 invisible(dev.off())
 
@@ -130,6 +130,6 @@ cat("\nExpected wells inside and near the zones:\n"); print(sm, row.names = FALS
 cat("\nSections by tier (wells; expected wells near the zone, for sizing only; sections in DAC block groups; with 2023 damage):\n")
 print(aggregate(cbind(sections = 1, dac_sections = dac_section, damage_sections = damage_section, domestic_wells, expected_wells_near_zone) ~ tier,
                 data = out, FUN = sum), row.names = FALSE)
-cat("\nTier 1 areas by share of wells near the zone:\n"); print(head(areas[areas$tier == "1", ], 25), row.names = FALSE)
-cat("\nOutside the zones, damage found in 2023:\n"); print(areas[areas$tier == "known damage", ], row.names = FALSE)
+cat("\nTier 1 communities by share of all their wells near the zone:\n"); print(head(areas[areas$tier == "1", ], 25), row.names = FALSE)
+cat("\nCommunities on the list only for damage found in 2023:\n"); print(areas[areas$tier == "known damage", ], row.names = FALSE)
 cat("\nWrote outputs/well_testing_sections.csv, outputs/well_testing_areas.csv and outputs/maps/well_testing.png\n")

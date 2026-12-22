@@ -37,14 +37,14 @@ This analysis screens every known drinking water source in Kern, Kings and Tular
 ```{r summary-numbers}
 dall <- dc[dc$seed == "seed1" & dc$county == "All", ]
 d1 <- dall[dall$layer == "fema_1pct", ]
-gc <- o("ground_check.csv"); sm <- o("well_testing_summary.csv"); sm <- sm[sm$county == "All", ]; tl <- o("well_testing_sections.csv")
+gc <- o("ground_check.csv"); go <- o("ground_check_order.csv"); sm <- o("well_testing_summary.csv"); sm <- sm[sm$county == "All", ]; tl <- o("well_testing_sections.csv")
 g <- function(unit, guide, col = "found_pct") { v <- gc[[col]][gc$unit == unit & gc$guide == guide]; stopifnot(length(v) == 1); paste0(v, "%") }
 ```
 
 - **Assets.** `r fmt(sum(tot$assets))` assets: `r fmt(tot$assets[tot$asset_type == "service_area"])` water system service areas serving `r fmt(tot$population[tot$asset_type == "service_area"])` people, `r fmt(tot$assets[tot$asset_type == "public_well"])` public supply wells in use, `r fmt(tot$assets[tot$asset_type == "state_small_system"])` state small water systems and `r fmt(tot$assets[tot$asset_type == "domestic_section"])` square-mile sections holding `r fmt(tot$domestic_wells[tot$asset_type == "domestic_section"])` domestic wells.
 - **Nearly one in four domestic wells is likely in or near a high-risk flood zone.** An expected `r fmt(sm$near_high)` wells (`r pct(sm$share_near_high)`) are in or within `r near` m of a 1% annual chance zone (FEMA or DWR), and `r fmt(sm$inside_high)` of them are inside it. FEMA's zone alone accounts for `r fmt(d1$exposed_mean)` (5th to 95th percentile `r fmt(d1$exposed_q05)` to `r fmt(d1$exposed_q95)`).
 - **Where to start testing.** `r fmt(sum(tl$tier == "1"))` square-mile sections, holding `r fmt(sum(tl$domestic_wells[tl$tier == "1"]))` domestic wells, lie in or near a 1% annual chance flood zone (`outputs/well_testing_sections.csv`).
-- **Check against the 2023 flood.** Tiers 1 and 2 of that list hold `r g("sections with damage", "testing_tier_1_or_2")` of the Tulare County sections where CAL FIRE inspectors found flood damage, against `r g("sections with damage", "testing_tier_1_or_2", "reference_pct")` of all sections in the county.
+- **Check against the 2023 flood.** The flood zones reached `r g("major or destroyed", "any_map")` of the structures where CAL FIRE inspectors found major damage or worse, against `r g("major or destroyed", "any_map", "reference_pct")` of the undamaged structures inspected.
 
 ## Approach and assumptions
 
@@ -146,13 +146,13 @@ Project 1 found that basin size explains flashiness across the eight gauges and 
 kable(head(ps[ps$priority_bin == "High", c("pwsid", "name", "county", "population", "sources", "warning_class", "index", "rank", "rank_q05", "rank_q95")], 20),
       row.names = FALSE, caption = "Top 20 water systems (rank among exposed systems; 5th to 95th percentile rank over 1,000 weight sets)",
       format.args = list(big.mark = ","))
-kable(head(pz[pz$priority_bin == "High", c("section_id", "county", "domestic_wells", "year_median", "sources", "warning_class", "index", "rank", "rank_q05", "rank_q95")], 20),
-      row.names = FALSE, caption = "Top 20 domestic-well sections")
 ```
 
-`r sum(ps$weight_dependent)` systems and `r sum(pz$weight_dependent)` sections move in and out of the top `r cfg$priority$top_n` depending on the weights.
+`r sum(ps$weight_dependent)` systems move in and out of the top `r cfg$priority$top_n` depending on the weights.
 
-![Priority bins](../outputs/maps/priority_index.png)
+For domestic wells, the testing list (`outputs/well_testing_sections.csv`) sets the order. The index was also computed for sections, with well age as its third part (`outputs/priority_sections.csv`). That version is exploratory: it adds warning time and well age to the flood zones, and the testing list uses the simpler rule that anyone can check.
+
+![Priority bins for water systems, with the exploratory section index behind them](../outputs/maps/priority_index.png)
 
 ## Check against the 2023 flood
 
@@ -166,7 +166,7 @@ kable(data.frame(Unit = x$unit, Source = lab[x$guide], `Reached, %` = x$found_pc
                  `Difference [95% interval]` = sprintf("%d [%d, %d]", x$difference, x$low, x$high), Reference = x$reference, check.names = FALSE), row.names = FALSE)
 ```
 
-The inspections cover one flood, mainly in Tulare County, and structures stand in for wells. The zones separate heavily damaged structures and damaged sections from their surroundings; for damage of any level the interval includes zero. The radar rows describe the one change-detection method used here, on one flood with a satellite pass every 12 days; they are the reason its water maps set no tier or rank, and they do not rate satellite radar in general.
+The inspections cover one flood, mainly in Tulare County, and structures stand in for wells. The records do not say how inspectors chose sites. Tiers 1 and 2 also hold most of the sections they visited, so the gap for sections says little about the order of the list. Recorded damage showed no consistent decline down the list: the first quarter of the Tulare tier 1 sections holds `r go$with_damage[1]` with damage and the last quarter `r go$with_damage[4]` (`outputs/ground_check_order.csv`). The zones separate heavily damaged structures and damaged sections from their surroundings; for damage of any level the interval includes zero. The radar rows describe the one change-detection method used here, on one flood with a satellite pass every 12 days; they are the reason its water maps set no tier or rank, and they do not rate satellite radar in general.
 
 ## Flood maps against radar water
 

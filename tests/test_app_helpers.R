@@ -74,11 +74,16 @@ stopifnot(identical(names(community_list(app$communities, 50)), names(co)), !any
 
 # The community card gives the ranks at 50, 100 and 250 m, recomputed here from the distance table.
 sn <- read.csv("outputs/well_testing_sensitivity.csv")
-rank_of <- function(p) paste(vapply(app$meta$distances, function(d) { x <- sn[sn[[paste0("tier_", d, "m")]] == "1", ]
-  sh <- tapply(x[[paste0("share_", d, "m")]] * x$domestic_wells, x$nearest_place, sum) / tapply(x$domestic_wells, x$nearest_place, sum)
-  rank(-sh, ties.method = "min")[[p]] }, 0), collapse = " / ")
+# The share counts every well nearest the community, listed or not; the ranking is among communities with a tier-1 section.
+share_of <- function(d) { x <- sn[sn$nearest_place %in% sn$nearest_place[sn[[paste0("tier_", d, "m")]] == "1"], ]
+  tapply(x[[paste0("near_high_", d, "m")]] * x$domestic_wells, x$nearest_place, sum) / tapply(x$domestic_wells, x$nearest_place, sum) }
+rank_of <- function(p) paste(vapply(app$meta$distances, function(d) rank(-round(share_of(d), 6), ties.method = "min")[[p]], 0), collapse = " / ")
 for (p in c("Alpaugh", "Allensworth", "Corcoran")) stopifnot(has(community_card(app$communities, s, p, 100), p, rank_of(p)))
 stopifnot(has(community_card(app$communities, s, "Silver City", 100), "Silver City"))
+# Lakeside: 3 of its 66 wells are in tier 1, so its share is of 66, and the card shows the wells that are not listed.
+stopifnot(sum(s$domestic_wells[s$nearest_place == "Lakeside"]) == 66, co$domestic_wells[co$nearest_place == "Lakeside"] == 66, share_of(100)[["Lakeside"]] < 0.05,
+          has(community_card(app$communities, s, "Lakeside", 100), "Tier 1", "Not listed", "Share of all its wells", pct(share_of(100)[["Lakeside"]])),
+          !anyDuplicated(co$nearest_place), all(co$domestic_wells == tapply(s$domestic_wells, s$nearest_place, sum)[co$nearest_place]))
 
 # The landing page explains every tier, both flood zones and the words on the map; its numbers are those of outputs/.
 sm <- read.csv("outputs/well_testing_summary.csv"); all <- sm[sm$county == "All", ]; big <- function(v) format(v, big.mark = ",")
@@ -103,6 +108,14 @@ stopifnot(has(h, "14,007", "2,909", "2,056 structures", "at 856 of them", "exten
               paste("hold", g("sections with damage", "testing_tier_1_or_2"), "of the Tulare County sections with damage"),
               format(sum(ws$domestic_wells[ws$tier == "1"]), big.mark = ","), format(sum(ws$tier == "1"), big.mark = ",")),
           !has(as.character(screening_methodology(s, app$systems, app$meta, FALSE)), "extension_brief.pdf"))
+# Owners: disinfect first, then test, on the landing page and nowhere the other way round. The flood sets the area first.
+at <- function(x) regexpr(x, lp, fixed = TRUE)[[1]]
+stopifnot(at("leave the pump off") > 0, at("clean and disinfect the well") > at("leave the pump off"), at("7 to 10 days after disinfection") > at("clean and disinfect the well"),
+          has(h, "should be disinfected", "7 to 10 days later"), has(lp, "The flood decides where to go"), !grepl("If bacteria are found|smells|were sent", paste(h, lp)), has(lp, "use bottled water", "once the chlorine has flushed out", "wells that floodwater reached come first"))
+# An unlisted square may hold a small piece of a zone, so nothing says it lies outside the zones.
+small <- read.csv("outputs/exposure_domestic_sections.csv", check.names = FALSE); small <- small[!small$section_id %in% ws$section_id, ]
+stopifnot(sum(pmax(small[["share_inside_fema_0.2pct"]], small$share_inside_dwr_awareness_100yr) > 0) > 0, has(lp, "Less than 5% of the square"),
+          !grepl("outside the (mapped )?(flood )?zones", paste(h, lp, paste(tier_what, tier_label, collapse = " ")), ignore.case = TRUE))
 # No draft label, no first person, no em dash, nothing on what the ranking leaves out, nothing left of the radar tiers.
 page <- paste(c(h, lp, readLines("app/app.R")), collapse = "\n")
 for (bad in c("peer review", "for discussion", "never by", "does not use", "How this works", "confirm first", "water in both", "near water", "\u2014"))

@@ -1,7 +1,7 @@
 # Data bundle for the results app (app/app.R): reads the committed tables in outputs/ and the layers in data/ and writes
 # one small file, app/data/app_data.rds, in EPSG:4326. Nothing is re-analysed: tiers, shares and priority ranks are the
-# values in outputs/; communities are the tier-by-nearest-community groups of the extension brief, ordered by the share
-# of their wells near the flood zone. Flood zones and radar water are simplified (app$simplify_m) for drawing;
+# values in outputs/; communities are the sections nearest each Census place, ordered by the share of all
+# their wells near the flood zone, as in the extension brief. Flood zones and radar water are simplified (app$simplify_m) for drawing;
 # radar water is a background layer, drawn without patches or gaps under app$min_patch_ha. Also copies the extension brief to app/www/ for the download link.
 source("R/spatial.R")
 
@@ -52,26 +52,20 @@ pd <- dac_pl$DAC23[match(pl$GEOID, dac_pl$GEOID)]
 s$place_dac <- ifelse(pd %in% "Y", "yes", ifelse(pd %in% "N", "no", "no data"))
 stopifnot(all(s$place_dac[match(ws$section_id, s$section_id)] == ws$place_dac))
 
-# Communities per distance and tier: share = wells-weighted share near the flood zone; rank within the tier, never by well count.
+# Communities at each distance, ranked by the share of all their wells near the zone (community_table(), as in 23).
 communities <- do.call(rbind, lapply(dists, function(d) {
-  x <- data.frame(s[c("nearest_place", "county", "place_dac", "domestic_wells", "dac", "flood_damage_2023")],
-                  tier = s[[sprintf("tier_%dm", d)]], share = s[[sprintf("share_%dm", d)]])
-  x <- x[x$tier %in% tiers, ]
-  do.call(rbind, lapply(split(x, list(x$tier, x$nearest_place), drop = TRUE), function(g)
-    data.frame(distance_m = d, tier = g$tier[1], nearest_place = g$nearest_place[1],
-               county = paste(sort(unique(g$county)), collapse = ", "), place_dac = g$place_dac[1], sections = nrow(g),
-               dac_sections = sum(g$dac == "yes"), damage_sections = sum(g$flood_damage_2023 == "damage found"), wells = sum(g$domestic_wells),
-               share = sum(g$share * g$domestic_wells) / max(sum(g$domestic_wells), 1))))
+  a <- community_table(data.frame(s[c("nearest_place", "county", "domestic_wells", "dac", "flood_damage_2023")], tier = s[[sprintf("tier_%dm", d)]],
+                                  near_high = sn[[sprintf("near_high_%dm", d)]][i], near_any = sn[[sprintf("near_any_%dm", d)]][i]))
+  data.frame(distance_m = d, a, place_dac = s$place_dac[match(a$nearest_place, s$nearest_place)])
 }))
-communities$rank <- ave(-communities$share, communities$distance_m, communities$tier, FUN = function(v) rank(v, ties.method = "min"))
-communities <- communities[order(communities$distance_m, match(communities$tier, tiers), communities$rank, communities$nearest_place), ]
-rownames(communities) <- NULL
+wa <- read.csv("outputs/well_testing_areas.csv"); x <- communities[communities$distance_m == near, ]
+stopifnot(identical(x$nearest_place, wa$nearest_place), identical(as.integer(x$rank), wa$rank), identical(x$tier, wa$tier))   # same as 23
 t1 <- communities[communities$tier == "1", ]
 for (d in dists) {
   x <- t1[t1$distance_m == d, ]
   s[[sprintf("rank_place_%dm", d)]] <- x$rank[match(s$nearest_place, x$nearest_place)]
 }
-communities$share <- round(communities$share, 3)
+communities$share <- round(communities$share, 5)   # rounded once more only for display
 # Middle of each section, for coordinates and a map link; a point inside it where the shape is irregular.
 mid <- st_centroid(st_geometry(sec)); bad <- as.numeric(st_distance(mid, sec, by_element = TRUE)) > 0
 mid[bad] <- st_point_on_surface(st_geometry(sec)[bad])
@@ -113,7 +107,7 @@ gc <- read.csv("outputs/ground_check.csv")
 pick <- function(unit, guide, col = "found_pct") { v <- gc[[col]][gc$unit == unit & gc$guide == guide]; stopifnot(length(v) == 1); v }
 near_sens <- function(d) { a <- communities[communities$tier == "1", ]; x <- a[a$distance_m == near, ]; y <- a[a$distance_m == d, ]
   cor(x$rank, y$rank[match(x$nearest_place, y$nearest_place)], method = "spearman", use = "complete.obs") }
-fa <- read.csv("outputs/fema_area_by_class.csv")
+fa <- read.csv("outputs/fema_area_by_class.csv"); go <- read.csv("outputs/ground_check_order.csv")
 wt <- read.csv("outputs/well_testing_summary.csv"); all <- wt[wt$county == "All", ]
 stopifnot(all$domestic_wells == sum(s$domestic_wells), all$share_near_high > 0.22, all$share_near_high < 0.25)   # "nearly one in four"
 figures <- list(inspected = nrow(insp), damaged = sum(insp$damaged), major = sum(insp$major), homes = sum(insp$damaged & insp$home),
@@ -121,6 +115,8 @@ figures <- list(inspected = nrow(insp), damaged = sum(insp$damaged), major = sum
   major_map = pick("major or destroyed", "any_map"), undamaged_map = pick("damaged structures", "any_map", "reference_pct"),
   damaged_map = pick("damaged structures", "any_map"), sections_tiers = pick("sections with damage", "testing_tier_1_or_2"),
   tulare_tiers = pick("sections with damage", "testing_tier_1_or_2", "reference_pct"),
+  tier1_keeps = with(ws[ws$tier == "1", ], sum(share_of_wells_near_zone * domestic_wells)) / sum(sn[[sprintf("near_high_%dm", near)]] * sn$domestic_wells),
+  damaged_first_quarter = go$with_damage[1], damaged_last_quarter = go$with_damage[4],
   order_agreement = round(vapply(sens, near_sens, 0), 2), kern_unstudied = round(fa$share_pct[fa$region == "Kern" & fa$class == "undetermined"]))
 # Settings quoted in the Screening Methodology tab.
 method <- c(cfg$streams[c("link_max_m", "flashy_max_sqmi")],

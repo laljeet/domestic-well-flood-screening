@@ -84,3 +84,24 @@ png <- function(...) {
   grDevices::png(...)
   graphics::par(family = "Times New Roman")
 }
+
+# Communities: sections grouped by nearest Census place, one row each. x has one row per section with nearest_place, county,
+# domestic_wells, tier, near_high and near_any (share of the section in or near the high-risk zone, or either zone), dac and
+# flood_damage_2023. A community takes the tier of its highest section. Its share counts every well nearest it, on the list
+# or not: expected wells in or near the zone (high-risk for tier 1, either zone otherwise) over all its wells.
+community_table <- function(x) {
+  tiers <- c("1", "2", "known damage")
+  a <- do.call(rbind, lapply(split(x, x$nearest_place), function(g) {
+    t <- tiers[tiers %in% g$tier][1]; on <- g$tier %in% tiers
+    near <- sum((if (t %in% "1") g$near_high else g$near_any) * g$domestic_wells)
+    data.frame(tier = t, nearest_place = g$nearest_place[1], county = paste(sort(unique(g$county)), collapse = ", "),
+               share = near / sum(g$domestic_wells), wells = sum(g$domestic_wells), wells_near = near, sections = sum(on),
+               tier_1_sections = sum(g$tier == "1"), tier_2_sections = sum(g$tier == "2"), known_damage_sections = sum(g$tier == "known damage"),
+               dac_sections = sum(on & g$dac == "yes"), damage_sections = sum(g$flood_damage_2023 == "damage found"))
+  }))
+  a <- a[!is.na(a$tier), ]
+  a$rank <- ave(-a$share, a$tier, FUN = function(v) rank(round(v, 6), ties.method = "min"))
+  a <- a[order(match(a$tier, tiers), a$rank, a$nearest_place), ]
+  rownames(a) <- NULL
+  a
+}

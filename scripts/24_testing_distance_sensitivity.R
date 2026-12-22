@@ -1,7 +1,8 @@
 # Sensitivity of the domestic well testing list (23_well_testing_list.R) to the distance rule. The tiers of 23 are rebuilt
 # with the flood zones taken within each distance in testing$sensitivity_m instead of exposure$near_m. Writes
-# outputs/well_testing_sensitivity.csv (one row per section: tier and share at every distance) and prints how the tiers
-# and the order of tier-1 places change.
+# outputs/well_testing_sensitivity.csv (one row per section and, at every distance, its tier and share, and the share of
+# every section in or near the high-risk zone and either zone, on the list or not) and prints how the tiers and the order
+# of tier-1 communities change.
 source("R/spatial.R")
 options(width = 170)
 
@@ -21,6 +22,7 @@ for (d in dists) {
   tier <- ifelse(z$near_1pct >= min_share, "1", ifelse(z$near_any >= min_share, "2", ifelse(damage, "known damage", "not listed")))
   out[[paste0("tier_", d, "m")]] <- tier
   out[[paste0("share_", d, "m")]] <- ifelse(tier == "not listed", 0, round(ifelse(tier == "1", z$near_1pct, z$near_any), 3))
+  out[[paste0("near_high_", d, "m")]] <- round(z$near_1pct, 4); out[[paste0("near_any_", d, "m")]] <- round(z$near_any, 4)
 }
 # Check: at near_m this is the testing list of 23.
 k <- match(base$section_id, out$section_id)
@@ -35,13 +37,12 @@ print(data.frame(tier = tiers, sapply(setNames(dists, paste0(dists, "m")), funct
   sprintf("%d (%d)", as.vector(tapply(out$domestic_wells, t, sum, default = 0)), as.vector(table(t)))
 }), check.names = FALSE), row.names = FALSE)
 
-# Tier-1 places by share of wells near the zone at each distance (wells-weighted, as in 23 but across county lines).
+# Tier-1 communities by the share of all their wells near the high-risk zone at each distance (community_table(), as in 23).
 top <- function(d) {
-  x <- out[out[[paste0("tier_", d, "m")]] == "1", ]
-  a <- aggregate(cbind(wells = x$domestic_wells, near = x[[paste0("share_", d, "m")]] * x$domestic_wells) ~ nearest_place, data = x, FUN = sum)
-  a[[paste0("share_", d)]] <- round(a$near / pmax(a$wells, 1), 3)
-  a[[paste0("rank_", d)]] <- rank(-a[[paste0("share_", d)]], ties.method = "min")
-  a[, c("nearest_place", paste0("share_", d), paste0("rank_", d))]
+  a <- community_table(data.frame(out[c("nearest_place", "county", "domestic_wells")], dac = "", flood_damage_2023 = "",
+                                  tier = out[[paste0("tier_", d, "m")]], near_high = out[[paste0("near_high_", d, "m")]], near_any = out[[paste0("near_any_", d, "m")]]))
+  a <- a[a$tier == "1", ]
+  setNames(data.frame(a$nearest_place, round(a$share, 3), a$rank), c("nearest_place", paste0("share_", d), paste0("rank_", d)))
 }
 m <- Reduce(function(x, y) merge(x, y, by = "nearest_place", all = TRUE), lapply(dists, top))
 rk <- function(d) m[[paste0("rank_", d)]]

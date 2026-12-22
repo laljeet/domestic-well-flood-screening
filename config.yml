@@ -181,7 +181,8 @@ default:
   # FEMA's 0.2% zone. Until Dec 21, 2026 radar water in 2017 and 2023 came first; that was dropped because ordinary
   # winters look as wet on it (26_guide_check.R) and it was near 4% of the structures damaged in 2023, against 62% for
   # the maps (27_ground_check.R). Each section is named by the nearest Census place. Within a tier, sections and areas
-  # are ordered by the share of their wells near the zone, never by well counts.
+  # are ordered by the share of their wells near the zone, never by well counts; a community's share counts every well
+  # nearest it, on the list or not (decided Dec 22, 2026, after review).
   testing:
     places_url: https://www2.census.gov/geo/tiger/GENZ2025/shp/cb_2025_06_place_500k.zip
     top_areas: 15

@@ -263,8 +263,9 @@ server <- function(input, output, session) {
   output$list_summary <- renderText({
     x <- listed()
     if (!nrow(x)) return("Nothing matches these filters.")
-    sprintf("%s %s with %s domestic wells. Ordered by tier, then by share of wells in or near the flood zone.", fmt(nrow(x)),
-            if (input$unit == "sections") "sections" else "community groups", fmt(sum(x$domestic_wells)))
+    sprintf("%s %s with %s domestic wells. Ordered by tier, then by share of wells in or near the flood zone.%s", fmt(nrow(x)),
+            if (input$unit == "sections") "sections" else "communities", fmt(sum(x$domestic_wells)),
+            if (input$unit == "sections") "" else " A community takes the tier of its highest section, and its share counts every well nearest to it.")
   })
   output$list <- DT::renderDT({
     x <- listed()
@@ -273,7 +274,7 @@ server <- function(input, output, session) {
       x$latitude <- maps_link(x$latitude, x$longitude, "Google Maps"); x$longitude <- NULL }
     head <- if (input$unit == "sections") c("Tier", "Nearest community", "County", "Section", "Share near zone (%)", "Disadvantaged area", "Domestic wells",
                                             "Median year completed", "State water-quality risk", "Flood zone (at 100 m)", "2023 inspections", "Location") else
-      c("Tier", "Rank in tier", "Community", "County", "Share near zone (%)", "Disadvantaged community", "Sections", "Sections in disadvantaged areas", "Sections with 2023 damage", "Domestic wells")
+      c("Tier", "Rank in tier", "Community", "County of wells", "Share of all wells near zone (%)", "Disadvantaged community", "Sections on the list", "Listed sections in disadvantaged areas", "Sections with 2023 damage", "All domestic wells nearby")
     DT::datatable(x, rownames = FALSE, colnames = head, escape = which(names(x) != "latitude"), selection = "single", class = "compact stripe hover",
                   options = list(pageLength = 25, dom = "ftip", scrollX = TRUE, language = empty_text(input$unit)))
   })

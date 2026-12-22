@@ -3,10 +3,11 @@
 #   Structures: share of flood-damaged and of undamaged structures within near_m of each hazard layer.
 #   Sections:   share of domestic-well sections holding a damaged structure that each guide and the testing tiers of 23
 #               flag, beside all Tulare sections.
-# Limits: one flood and, in practice, one county; the inspected neighborhoods were chosen for reported flooding, so the
-# undamaged structures are neighbors of damaged ones, not a random sample. Structures stand in for wells.
+# Limits: one flood and, in practice, one county; the records do not say how inspectors chose sites, so the undamaged
+# structures are not a random sample. Structures stand in for wells.
 # This is the evidence for putting the flood zones, not radar water, first in the testing list.
-# Intervals are from a block bootstrap. Writes outputs/ground_check.csv and outputs/maps/ground_check.png.
+#   Order:      whether damage falls off from the top of tier 1 to the bottom (Tulare County, four equal groups in list order).
+# Intervals are from a block bootstrap. Writes outputs/ground_check.csv, outputs/ground_check_order.csv and outputs/maps/ground_check.png.
 source("R/spatial.R")
 options(width = 160)
 cfg <- config::get(); g <- cfg$testing$ground_check; near <- cfg$exposure$near_m; min_share <- cfg$exposure$area_min_share; set.seed(1)
@@ -44,6 +45,12 @@ out <- rbind(out, do.call(rbind, lapply(colnames(S), function(id) { z <- S[tul, 
   row("sections with damage", id, mean(z[w]), mean(z), q[[1]], q[[2]], "all Tulare County sections") })))
 write.csv(out, "outputs/ground_check.csv", row.names = FALSE); print(out, row.names = FALSE)
 
+# Does the order within tier 1 find damage sooner? Inspected, damaged and heavily damaged sections by quarter of the list.
+q <- ws[ws$tier == "1" & ws$county == "Tulare", ]; q <- q[order(q$order), ]; q$quarter <- ceiling(4 * seq_len(nrow(q)) / nrow(q)); at <- match(q$section_id, sec$section_id)
+in_sec <- function(k) (seq_len(nrow(sec)) %in% i[k])[at]
+ord <- aggregate(cbind(sections = 1, inspected = in_sec(TRUE), with_damage = in_sec(dam), with_major_damage = in_sec(heavy)) ~ quarter, data = q, FUN = sum)
+write.csv(ord, "outputs/ground_check_order.csv", row.names = FALSE); cat("\nTulare tier 1 in list order, by quarter:\n"); print(ord, row.names = FALSE)
+
 # Figure for the brief: damaged homes in or within near_m of each source.
 v <- vapply(c("any_map", "observed_2023", "observed_2017"), function(k) out$found_pct[out$unit == "damaged homes" & out$guide == k], 0)
 png("outputs/maps/ground_check.png", width = 7, height = 2.3, units = "in", res = 200)
@@ -54,4 +61,4 @@ text(rev(v) + 1.5, b, paste0(rev(v), "%"), adj = 0, col = "#0b0b0b", font = 2)
 title(sprintf("Of %d homes damaged in the 2023 Tulare County flood, share in or within %d m of each source", sum(dam & p$home), near),
       adj = 0, cex.main = 0.88, font.main = 1, col.main = "#0b0b0b", outer = TRUE, line = -1.3)
 invisible(dev.off())
-cat("\nWrote outputs/ground_check.csv and outputs/maps/ground_check.png\n")
+cat("\nWrote outputs/ground_check.csv, outputs/ground_check_order.csv and outputs/maps/ground_check.png\n")
